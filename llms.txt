@@ -3,9 +3,25 @@
 
 ## Program hierarchy
 
-The overarching scientific project is the `BOUND_OR_UNBOUND_EVIDENCE_PROGRAM` (Bound-or-Unbound Evidence Program). Its objective is to gather graded evidence about whether the universe is bound or unbound without presuming or prioritizing a selector.
+The scientific program is the `BOUND_OR_UNBOUND_EVIDENCE_PROGRAM` (Bound-or-Unbound Evidence Program).
 
-The three scientific branches have equal standing:
+### Research objective
+
+Show that we live in a bound universe. Walk the lifecycle of the black-hole universe laid out in Papers 1 to 35, from birth through life to death and rebirth, on both bound branches (the Kerr branch being the same lifecycle with spin added), and prove every step at theorem grade. Keep the unbound universe as context and counterweight: understood properly and weighed on the same scale by the same method, so that the case stands up to the people who live in that picture.
+
+Latest reviewed assessment: https://dfife.github.io/#latest-reviewed-assessment
+Live evidence question in Ask IO: https://dfife.github.io/ask.html#current-evidence-question
+
+### Reading the papers
+
+Start with Paper 1 for the beginning of the first or a later cycle. Read Paper 32 for the end of the observer’s readout, the bulk’s fall, and the proposed return through a bounce. Papers 2–31 develop the intervening history, and Papers 33–35 organize and apply parts of it. Later papers can revise earlier claims. Use the current published versions for the papers and the Evidence Monitor for current public numbers, scope, and evidence.
+
+- Paper 1: https://dfife.github.io/papers/paper-01.html
+- Paper 32: https://dfife.github.io/papers/paper-32.html
+- Current published versions: https://dfife.github.io/papers.html
+- Current public numbers and scope: https://dfife.github.io/evidence-monitor.html
+
+The three scientific branches are evaluated under the same evidentiary standards:
 
 1. `schwarzschild` — Schwarzschild black-hole universe — bound.
 2. `kerr` — Kerr black-hole universe — bound.
@@ -34,7 +50,7 @@ For current consumer-facing results, read `https://dfife.github.io/data/evidence
 
 Do not add Schwarzschild and Kerr as two independent votes for “bound.” Preserve each result's `independence_group`.
 
-## Current governed qualitative assessment
+## Published evidence snapshot
 
 Current empirical evidence is mixed, with a very slight unbound-facing tilt driven by an adverse Kerr acoustic-scale comparison. Separate structural-economy bookkeeping favors the bound premise stack at very low strength; it is not observational evidence and is not combined arithmetically with the empirical tilt.
 

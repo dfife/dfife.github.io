@@ -105,6 +105,33 @@ def load_pinned_record(reference: dict, role: str) -> tuple[Path, dict]:
     return path, record
 
 
+def resolve_objective(connection: sqlite3.Connection, value: str) -> str:
+    canonical_id, separator, field = value.partition(" § ")
+    if not separator:
+        return value
+    if field != "vision_verbatim":
+        raise RuntimeError("program objective must cite the Vision’s verbatim field")
+    rows = connection.execute(
+        """SELECT source_artifact, detail_json FROM mcp_current_status_projection
+           WHERE canonical_id = ? AND live = 1 AND status_count = 1
+             AND NOT quarantined AND NOT adjudication_pending
+             AND COALESCE(superseded_by, '') = ''""",
+        (canonical_id,),
+    ).fetchall()
+    if len(rows) != 1:
+        raise RuntimeError("program objective has no unique current source binding")
+    row = rows[0]
+    _, record = load_pinned_record({
+        "artifact_id": canonical_id,
+        "artifact_path": row["source_artifact"],
+        "artifact_sha256": json.loads(row["detail_json"])["source_sha256"],
+    }, "program objective")
+    objective = record.get(field)
+    if record.get("canonical_id") != canonical_id or not isinstance(objective, str) or not objective.strip():
+        raise RuntimeError("program objective does not resolve to the current Vision")
+    return objective
+
+
 def build(db_path: Path, registry_path: Path) -> dict:
     registry = json.loads(registry_path.read_text(encoding="utf-8"))
     program = registry["overarching_program"]
@@ -128,6 +155,7 @@ def build(db_path: Path, registry_path: Path) -> dict:
 
     connection = sqlite3.connect(db_path)
     connection.row_factory = sqlite3.Row
+    objective = resolve_objective(connection, program["scientific_objective"])
     rows = connection.execute(
         """
         SELECT canonical_id, current_label, source_artifact, detail_json
@@ -297,7 +325,7 @@ def build(db_path: Path, registry_path: Path) -> dict:
         "program": {
             "program_id": program["program_id"],
             "name": program["program_name"],
-            "objective": program["scientific_objective"],
+            "objective": objective,
             "operational_governance_container": program["operational_governance_container"],
             "equal_scientific_branches": program["equal_scientific_branches"],
             "gr_qm_crosscheck": program["gr_qm_crosscheck"],
@@ -349,9 +377,21 @@ def main() -> int:
     parser.add_argument("--db", type=Path, default=DEFAULT_DB)
     parser.add_argument("--registry", type=Path, default=DEFAULT_REGISTRY)
     parser.add_argument("--output", type=Path, default=DEFAULT_OUTPUT)
+    parser.add_argument("--objective-only", action="store_true",
+                        help="Refresh the objective in an existing projection without rebuilding its evidence.")
     parser.add_argument("--check", action="store_true")
     args = parser.parse_args()
-    rendered = json.dumps(build(args.db, args.registry), indent=2, ensure_ascii=False) + "\n"
+    if args.objective_only:
+        projection = json.loads(args.output.read_text(encoding="utf-8"))
+        program = json.loads(args.registry.read_text(encoding="utf-8"))["overarching_program"]
+        if projection["program"]["program_id"] != program["program_id"]:
+            raise RuntimeError("existing projection belongs to a different program")
+        with sqlite3.connect(args.db) as connection:
+            connection.row_factory = sqlite3.Row
+            projection["program"]["objective"] = resolve_objective(connection, program["scientific_objective"])
+    else:
+        projection = build(args.db, args.registry)
+    rendered = json.dumps(projection, indent=2, ensure_ascii=False) + "\n"
     if args.check:
         if not args.output.exists() or args.output.read_text(encoding="utf-8") != rendered:
             raise SystemExit("Evidence Monitor projection is stale")
