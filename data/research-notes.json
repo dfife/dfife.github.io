@@ -1,5 +1,27 @@
 [
   {
+    "slug": "shear-norm-bounce-cap-core-grqm-weyl-conformal-pair-creation",
+    "date": "2026-11-29",
+    "title": "Shear-Norm Kasner Bounce Cap (0 < ν ≤ √(2/3)) and Core GR→QM Electric Weyl Quantum Pair Creation",
+    "discord_thread_id": "1576710508646637770",
+    "branch_scope": "Schwarzschild (PROVEN on homogeneous shear-norm & isotropic conformal controls) · Kerr & Infinite (physical rotating cap/host placement UNTESTED)",
+    "posture": "Banked active load-bearing theorems (IO_KERR_SHEAR_NORM_BIANCHI_I_BOUNCE_AND_CURVATURE_BOUND_2026_11_29, IO_KERR_CONFORMAL_SHEAR_TWIST_PAIR_CREATION_2026_11_29 [core, GR_TO_QM]) — neutral evidential direction, non-selector",
+    "keywords": [
+      "Kasner shear singularity loop quantum cap",
+      "shear norm Bianchi I bounce theorem",
+      "electric Weyl curvature Bogoliubov pair creation",
+      "Parker conformal invariance massless Dirac",
+      "chiral fermion helicity splitting bounce"
+    ],
+    "problem": "Classical anisotropic collapse suffers R⁻⁶ Kasner shear blowup, while round isotropic bounces produce zero massless conformal particles by Parker's theorem. Two linked tests are needed: (1) determining the exact parameter range where the finite-tilt-regular shear-norm sine action caps Kasner shear and guarantees a positive-volume bounce, and (2) proving how General Relativity's electric Weyl curvature and twist across an anisotropic bounce directly create quantum particle–antiparticle pairs.",
+    "formula_latex": "\\begin{aligned} \\sigma^2 &\\le \\frac{1}{8\\nu^2\\ell^2} = \\frac{c^3}{8\\nu^2\\sqrt{3}\\pi\\gamma_{\\mathrm{BI}}^3\\hbar G}, \\qquad 0 < \\nu \\le \\sqrt{\\frac{2}{3}} \\iff \\text{universal positive-volume bounce}, \\\\[6pt] \\beta_{\\mathbf{k}}^{(1)} &= -\\frac{i\\,k_i k_j}{2 k_0^3}\\,\\widehat{C^{(1)}_{0i0j}}(2 k_0), \\qquad \\langle \\hat{N}_{\\mathbf{k}} \\rangle = |\\beta_{\\mathbf{k}}|^2 = \\frac{\\big|k_i k_j\\,\\widehat{C^{(1)}_{0i0j}}(2k_0)\\big|^2}{4 k_0^6} + \\mathcal{O}(\\epsilon^3). \\end{aligned}",
+    "highlights": [
+      "Kasner Shear Cap & Sharp Bounce Range: Proves that for the finite-tilt-regular shear-norm sine family, geometric shear is globally bounded at every ν > 0 by σ² ≤ [8ν²√3 π γ_BI³ ℏ G / c³]⁻¹ while 3+1 ADM auxiliary inversion stays regular at all finite slice tilts; every positive dust or radiation collapse on the dilute branch bounces at positive volume with uniform O(ℓ⁻⁴) Kretschmann/Weyl bounds if and only if 0 < ν ≤ √(2/3).",
+      "Zero-Shear Conformal Benchmark: Proves that on an isotropic conformally flat bounce (C_{μνρσ} = 0), free massless Dirac fermions and conformally coupled (ξ = 1/6) scalars have identically zero Bogoliubov particle creation (β_k ≡ 0) regardless of how high the bounce curvature ρ_c ∝ ℏ⁻¹ reaches.",
+      "Core GR → QM Electric Weyl Pair Creation: Proves that turning on smooth bounce shear and frame twist breaks conformal flatness and creates Hilbert–Schmidt Fock-unitary particle pairs whose leading amplitude directly samples General Relativity's linearized electric Weyl tidal tensor C^{(1)}_{0i0j} at twice the quantum mode frequency (2k_0), splitting opposite axial quantum labels and opposite Dirac helicities."
+    ]
+  },
+  {
     "slug": "core-qmgr-area-gap-tilt-obstruction-holst-dirac-spin-bounce",
     "date": "2026-11-29",
     "title": "Core QM↔GR Area-Gap Momentum Normalization, Bianchi I Tilt Obstruction, and Holst–Dirac Spin-Torsion Bounce Competition",
