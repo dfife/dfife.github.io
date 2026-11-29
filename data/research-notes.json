@@ -1,5 +1,26 @@
 [
   {
+    "slug": "core-grqm-spin2-quantum-graviton-creation-planck-area-stress",
+    "date": "2026-11-29",
+    "title": "Core GR↔QM Spin-2 Quantum Graviton (±2ℏ) Bounce Pair Creation and Planck-Area Isaacson Curvature Source",
+    "discord_thread_id": "1576729658752245990",
+    "branch_scope": "Kerr & Schwarzschild (PROVEN on native local Kerr & Schwarzschild short-wave graviton shell source; Schwarzschild PROVEN on Regge–Wheeler–Moncrief CCR; rotating Kerr bounce UNTESTED)",
+    "posture": "Banked active load-bearing theorems (IO_KERR_GRAVITON_CLOCK_BOUNCE_CREATION_AND_TENSOR_CLOSURE_2026_11_29 [core, GR_TO_QM], IO_KERR_GRAVITON_ISAACSON_PLANCK_AREA_AND_AXIAL_SOURCE_2026_11_29 [core, QM_TO_GR]) — neutral evidential direction, non-selector",
+    "keywords": [
+      "spin 2 quantum graviton pair creation bounce",
+      "Grishchuk primordial tensor amplification",
+      "Planck area Isaacson stress tensor",
+      "quantum gravitational wave backreaction",
+      "Standard Model spin 0 1/2 1 2 completion"
+    ],
+    "problem": "Completing all four fundamental spins in nature (s = 0, 1/2, 1, 2) across curved bounce geometry requires proving (1) how linearized spin-2 quantum gravitons (±2ℏ helicity) create primordial pairs even on round isotropic bounces where spin-1 photons create zero, and (2) how quantizing gravitational-wave strain inserts Planck's area Gℏ/c³ directly into Einstein's semiclassical curvature source.",
+    "formula_latex": "\\begin{aligned} u'' + \\left(k^2 - \\frac{a''}{a}\\right)u &= 0 \\;\\Longrightarrow\\; \\lim_{k\\downarrow 0} k|\\beta_k| = \\frac{a_b\\sqrt{\\pi}\\,\\Gamma(1/4)}{8\\ell\\,\\Gamma(3/4)} > 0 \\quad \\left(\\ell = \\sqrt{\\sqrt{3}\\pi\\gamma_{\\mathrm{BI}}^3\\frac{\\hbar G}{c^3}}\\right), \\\\[6pt] \\hat{\\gamma}^{TT}_{ab} &= \\sqrt{\\frac{32\\pi G\\hbar}{c^3}}\\,\\hat{q}_{ab} \\;\\Longrightarrow\\; \\frac{8\\pi G}{c^4}\\,\\Delta t^{\\mathrm{GW}}_{\\mu\\nu} = 8\\pi\\,\\frac{G\\hbar}{c^3}\\,\\Delta\\Big\\langle \\overline{\\nabla_\\mu\\hat{q}_{ab}\\nabla_\\nu\\hat{q}^{ab}} \\Big\\rangle. \\end{aligned}",
+    "highlights": [
+      "Core GR → QM Spin-2 Primordial Graviton Creation: Proves that because 4D tensor gravitons obey u'' + (k² − a''/a)u = 0 (non-conformal Grishchuk pump a''/a ≠ 0), even a perfectly round isotropic radiation bounce creates a strictly non-zero, Hilbert–Schmidt Fock-unitary spectrum of ±2ℏ quantum gravitons with exact infrared limit lim_{k↓0} k|β_k| = a_b √π Γ(1/4) / [8ℓ Γ(3/4)] > 0.",
+      "Core QM → GR Planck-Area Isaacson Curvature Source (PROVEN on Kerr & Schwarzschild): Proves that substituting the canonically normalized quantum graviton field γ̂^{TT}_{ab} = √(32πGℏ/c³) q̂_{ab} into Isaacson's short-wave gravitational stress cancels 1/G against Einstein's 8πG/c⁴ to insert 8π × (Planck area Gℏ/c³) directly into the semiclassical axial shell momentum constraint."
+    ]
+  },
+  {
     "slug": "core-grqm-spin1-maxwell-photon-helicity-poynting-torque",
     "date": "2026-11-29",
     "title": "Core GR↔QM Spin-1 Quantum Maxwell Photon Helicity (±ℏ) Splitting and Poynting Frame-Dragging Torque",
