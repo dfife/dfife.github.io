@@ -1,5 +1,27 @@
 [
   {
+    "slug": "core-grqm-kerr-superradiant-channel-unruh-dewitt-bounce-atom",
+    "date": "2026-11-29",
+    "title": "Core GR→QM Kerr Superradiant Quantum Creation vs. Smooth Reflector and Unruh–DeWitt Atom Excitation Across a Rotating Bounce",
+    "discord_thread_id": "1576719877010628791",
+    "branch_scope": "Kerr & Schwarzschild (PROVEN on classical separated superradiant channel; Schwarzschild PROVEN on native Hadamard detector curve; physical Kerr bounce mirror UNTESTED)",
+    "posture": "Banked active load-bearing theorems (IO_KERR_SUPERRADIANT_SIGNED_CHANNEL_AND_SMOOTH_REFLECTOR_2026_11_29 [core, GR_TO_QM], IO_KERR_ROTATING_BOUNCE_HADAMARD_DETECTOR_RESPONSE_2026_11_29 [core, GR_TO_QM]) — neutral evidential direction, non-selector",
+    "keywords": [
+      "Kerr superradiance quantum pair creation",
+      "Unruh Starobinsky spontaneous emission",
+      "ergoregion smooth reflector complex mode",
+      "Unruh DeWitt quantum atom detector bounce",
+      "Hadamard worldline Wightman response"
+    ],
+    "problem": "Two operational GR → QM observables test how rotating black-hole geometry acts directly on quantum matter: (1) how Kerr's frame-dragging horizon frequency Ω_H turns classical superradiant wave amplification into spontaneous quantum particle creation — and how replacing the horizon sink by a smooth reflecting cap changes the spectrum — and (2) how a physical two-level Unruh–DeWitt quantum atom responds when falling along polar vs. equatorial worldlines through a rotating bounce.",
+    "formula_latex": "\\begin{aligned} |R|^2 &= 1 - \\frac{\\omega - m\\Omega_H}{\\omega}|T|^2 \\;\\xrightarrow{0 < \\omega < m\\Omega_H}\\; \\hat{a}_{\\mathrm{out}} = R\\,\\hat{a}_{\\mathrm{in}} + \\beta\\,\\hat{b}_{\\mathrm{in}}^\\dagger, \\quad |\\beta|^2 = \\frac{m\\Omega_H - \\omega}{\\omega}|T|^2 > 0, \\\\[6pt] P^{(2)}_{g\\to e}(\\Omega) &= \\frac{\\lambda^2 |\\mu_{eg}|^2}{\\hbar^2}\\big\\langle (x,x)^*W,\\;\\chi(\\tau)\\chi(\\tau')e^{-i\\Omega(\\tau-\\tau')}\\big\\rangle < \\infty. \\end{aligned}",
+    "highlights": [
+      "Core GR → QM Kerr Superradiant Quantum Conversion (PROVEN on Kerr & Schwarzschild): Proves that when 0 < ω < mΩ_H (Ω_H = ac / (r_+² + a²)), General Relativity's negative horizon generator frequency q = (ω − mΩ_H)/c < 0 flips the ingoing channel norm in the iℏ canonical commutator so it enters Quantum Mechanics as a creation operator b̂_in†, producing spontaneous outgoing quanta ⟨0_in|â_out† â_out|0_in⟩ = |β|² = [(mΩ_H − ω)/ω]|T|² > 0 of energy ℏω.",
+      "Smooth Inner Reflector vs. Horizon Sink: Proves that closing the inner radial boundary with a lossless smooth cap enforces unit real-frequency reflection (|R|² = 1) while coexisting with an explicit growing complex ergoregion mode (ω ≃ 0.259973 + 0.002627i), demonstrating that finite-time quantum CCR preservation does not automatically yield a stationary Fock ground state.",
+      "Core GR → QM Unruh–DeWitt Bounce Atom Selection Rule: Proves microlocal Hadamard UV finiteness of P^{(2)}_{g→e}(Ω) along any smooth timelike bounce curve; frame-dragging k ↦ k − mω_X leaves a polar (θ = 0) atom 100% twist-blind (m = 0 only) while shifting off-axis equatorial (θ = π/2) atom excitation (0.04251 → 0.04334)."
+    ]
+  },
+  {
     "slug": "core-qmgr-trace-anomaly-hbar-cancellation-shear-work-energy",
     "date": "2026-11-29",
     "title": "Core QM↔GR 1-Loop Conformal Trace Anomaly ℏ-Cancellation and Quantum Particle Energy = Spacetime Shear Work",
