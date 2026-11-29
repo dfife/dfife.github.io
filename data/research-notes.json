@@ -1,5 +1,27 @@
 [
   {
+    "slug": "core-qmgr-trace-anomaly-hbar-cancellation-shear-work-energy",
+    "date": "2026-11-29",
+    "title": "Core QM↔GR 1-Loop Conformal Trace Anomaly ℏ-Cancellation and Quantum Particle Energy = Spacetime Shear Work",
+    "discord_thread_id": "1576715544793714758",
+    "branch_scope": "Schwarzschild (PROVEN on native interior local trace & radial-slice shear-source projections) · Kerr & Infinite (coupled host/state placement UNTESTED)",
+    "posture": "Banked active load-bearing theorems (IO_KERR_CONFORMAL_TRACE_ANOMALY_BOUNCE_RATIO_2026_11_29 [core, QM_TO_GR], IO_KERR_CONFORMAL_PARTICLE_ENERGY_AND_RENORMALIZED_SHEAR_WORK_2026_11_29 [core, BIDIRECTIONAL]) — neutral evidential direction, non-selector",
+    "keywords": [
+      "quantum conformal trace anomaly loop bounce",
+      "Planck constant cancellation bounce density",
+      "Zeldovich Starobinsky quantum shear work",
+      "Bogoliubov created particle energy conservation",
+      "semiclassical Einstein shear backreaction"
+    ],
+    "problem": "Connecting quantum vacuum polarization and particle creation back into General Relativity's field equations across a bounce requires (1) testing whether 1-loop quantum trace-anomaly density ⟨T̂^μ_μ⟩_ren ∝ ℏ C² overwhelms the LQG bounce density ρ_c ∝ ℏ⁻¹, and (2) proving the exact energy-conservation bridge between newly created quantum particle energy ∑ℏω_k⟨â†â⟩ and General Relativity's integrated spacetime shear work.",
+    "formula_latex": "\\begin{aligned} \\frac{\\max_\\tau |\\langle \\hat{T}^\\mu{}_\\mu \\rangle_{\\mathrm{ren}}|}{\\rho_c} &= \\frac{\\max_\\tau \\big|A_W \\widehat{C^2} - B_E \\widehat{E_4} + D_R \\widehat{\\Box R}\\big|}{540\\sqrt{3}\\pi^2\\,\\gamma_{\\mathrm{BI}}^3} \\quad (\\hbar \\text{ cancels!}), \\\\[6pt] \\sum_{\\mathbf{k}} \\hbar c |\\mathbf{k}|\\,\\langle 0_{\\mathrm{in}} | \\hat{a}^\\dagger_{\\mathbf{k},\\mathrm{out}}\\hat{a}_{\\mathbf{k},\\mathrm{out}} | 0_{\\mathrm{in}} \\rangle &= -V_0 \\int ds\\,\\tilde{\\Sigma}_s{}^i{}_j\\,\\langle \\hat{\\tilde{\\pi}}^j{}_i \\rangle_{\\mathrm{ren}}, \\qquad (G^i{}_j)_{\\mathrm{TF}} = \\frac{8\\pi G}{c^4}\\langle \\hat{\\pi}^i{}_j \\rangle_{\\mathrm{ren}}. \\end{aligned}",
+    "highlights": [
+      "Core QM → GR Trace-Anomaly ℏ-Cancellation: Substituting the 1-loop quantum conformal trace anomaly ⟨T̂^μ_μ⟩_ren = (ℏc / 5760π²)[A_W C² − B_E E_4 + D_R □R] into the traced semiclassical gravity equation at ℓ² = √3 π γ_BI³ ℏG/c³ cancels Planck's constant ℏ explicitly out of ⟨T̂^μ_μ⟩_ren / ρ_c on fixed dimensionless trajectories, leaving prefactor 1/(540√3 π² γ_BI³) (0.00172 for flat dust and 0.00218 for flat radiation at γ_BI = 0.2375, D_R = 0).",
+      "Core Bidirectional QM ↔ GR Shear-Work Energy Ledger: Proves on compact equal-static-end conformal slabs that total outgoing quantum particle energy ∑ℏc|k|⟨â†â⟩ equals minus the integrated mechanical work of General Relativity's shear rate Σ^i_j against renormalized quantum anisotropic stress ⟨π̂^j_i⟩_ren (verified to 11 digits: 0.033831708631 ℏc via independent retarded-stress integration).",
+      "Native Schwarzschild Interior Verification: Explicitly verifies both local trace-anomaly contraction and radial-slice Einstein shear-source projections on the classical 0 < r < 2m Schwarzschild interior."
+    ]
+  },
+  {
     "slug": "shear-norm-bounce-cap-core-grqm-weyl-conformal-pair-creation",
     "date": "2026-11-29",
     "title": "Shear-Norm Kasner Bounce Cap (0 < ν ≤ √(2/3)) and Core GR→QM Electric Weyl Quantum Pair Creation",

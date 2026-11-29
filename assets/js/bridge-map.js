@@ -39,11 +39,11 @@ function normalizeStatus(status) {
 function plainFinding(item) {
   const status = statusMeta(item.status);
   if (status.key === "no-go") return `For ${item.name}, the archived analysis rules out the proposed connection within the assumptions it tested.`;
-  if (status.key === "theorem") return `For ${item.name}, the historical work proves a structural gravity–quantum connection inside its declared mathematical model.`;
-  if (status.label.startsWith("Calculated")) return `For ${item.name}, the historical calculation derives a gravity–quantum connection inside its original model.`;
+  if (status.key === "theorem") return `For ${item.name}, the historical work proves a structural General Relativity–Quantum Mechanics connection inside its declared mathematical model.`;
+  if (status.label.startsWith("Calculated")) return `For ${item.name}, the historical calculation derives a General Relativity–Quantum Mechanics connection inside its original model.`;
   if (status.label.startsWith("Context")) return `For ${item.name}, the archive preserves a comparison that is useful context but not a current finding.`;
-  if (status.label === "Open problem") return `For ${item.name}, the proposed gravity–quantum connection remains open.`;
-  return `For ${item.name}, the archive records a possible gravity–quantum connection with conditions that must remain attached.`;
+  if (status.label === "Open problem") return `For ${item.name}, the proposed General Relativity–Quantum Mechanics connection remains open.`;
+  return `For ${item.name}, the archive records a conditional General Relativity–Quantum Mechanics connection whose assumptions must remain attached.`;
 }
 
 function limitationFor(item) {
@@ -76,6 +76,29 @@ function syncUrl() {
   window.history.replaceState({}, "", fragment ? `${window.location.pathname}#${fragment}` : window.location.pathname);
 }
 
+function renderUnifiedBoxes(item, compact = false) {
+  const bridgeFormula = item.formula || `${item.quantum_input} → ${item.classical_output}`;
+  const pad = compact ? "0.55rem 0.7rem" : "0.75rem 0.9rem";
+  const fontSize = compact ? "0.84rem" : "0.92rem";
+  const kickerSize = compact ? "0.68rem" : "0.72rem";
+  const gap = compact ? "0.5rem" : "0.75rem";
+  return `<div class="grqm-formula-grid" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:${gap};margin:0.65rem 0;width:100%;max-width:100%;min-width:0;box-sizing:border-box;">
+    <div style="padding:${pad};border-radius:8px;background:rgba(96,165,250,0.07);border:1px solid rgba(96,165,250,0.25);min-width:0;max-width:100%;box-sizing:border-box;overflow-wrap:anywhere;word-break:break-word;">
+      <p class="section-kicker" style="margin:0 0 0.25rem 0;font-size:${kickerSize};color:#93c5fd;">General Relativity (GR) Side</p>
+      <div style="font-size:${fontSize};line-height:1.45;overflow-wrap:anywhere;word-break:break-word;">${escapeHtml(item.classical_output)}</div>
+    </div>
+    <div style="padding:${pad};border-radius:8px;background:rgba(167,139,250,0.07);border:1px solid rgba(167,139,250,0.25);min-width:0;max-width:100%;box-sizing:border-box;overflow-wrap:anywhere;word-break:break-word;">
+      <p class="section-kicker" style="margin:0 0 0.25rem 0;font-size:${kickerSize};color:#c4b5fd;">Quantum Mechanics (QM) Side</p>
+      <div style="font-size:${fontSize};line-height:1.45;overflow-wrap:anywhere;word-break:break-word;">${escapeHtml(item.quantum_input)}</div>
+    </div>
+  </div>
+  <div style="padding:${pad};margin:0 0 ${compact ? "0.55rem" : "0.85rem"} 0;border-radius:8px;background:rgba(52,211,153,0.08);border:1px solid rgba(52,211,153,0.32);width:100%;max-width:100%;min-width:0;box-sizing:border-box;overflow-wrap:anywhere;word-break:break-word;">
+    <p class="section-kicker" style="margin:0 0 0.25rem 0;font-size:${kickerSize};color:#6ee7b7;">Exact Mathematical Connection (GR ↔ QM Bridge)</p>
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:${compact ? "0.8rem" : "0.88rem"};line-height:1.45;white-space:normal;overflow-wrap:anywhere;word-break:break-word;">${escapeHtml(bridgeFormula)}</div>
+    ${compact ? "" : `<p class="card-note" style="margin:0.45rem 0 0 0;font-size:0.88rem;overflow-wrap:anywhere;word-break:break-word;"><strong>How GR plugs into QM:</strong> ${escapeHtml(item.summary)}</p>`}
+  </div>`;
+}
+
 function renderDetail(item) {
   const panel = document.getElementById("detail-panel");
   if (!item) {
@@ -86,20 +109,28 @@ function renderDetail(item) {
   const status = statusMeta(item.status);
   const papers = item.papers.map((paper) => `Paper ${paper}`).join(", ");
   const zenodo = item.zenodo ? `<a class="button button-small button-outline" href="${escapeHtml(item.zenodo)}" target="_blank" rel="noreferrer">Open the public Zenodo record</a>` : "";
-  panel.innerHTML = `<div class="detail-header"><span class="badge ${meta.className}">${escapeHtml(meta.label)}</span><p class="reader-question">What connection is this entry testing?</p><h2 class="detail-title">${escapeHtml(item.name)}</h2><p class="detail-summary">${escapeHtml(plainFinding(item))}</p></div>
-    <div class="reader-result-grid bridge-reader-result"><section><h3>Plain status</h3><p>${escapeHtml(status.label)}</p></section><section><h3>Assumptions and limit</h3><p>${escapeHtml(limitationFor(item))}</p></section><section><h3>Why it matters</h3><p>It records one gravity–quantum hand-off in the historical framework. It is not a bound-versus-unbound vote or a model selector.</p></section></div>
-    <div class="detail-actions">${zenodo}<a class="button button-small button-outline" href="papers.html">Browse the paper archive</a></div>
-    <details class="technical-details bridge-technical"><summary>Technical details: inputs, outputs, formula, comparison, and original label</summary>
-      <div class="detail-block"><div class="detail-label">Quantum input</div><div class="detail-value">${escapeHtml(item.quantum_input)}</div></div>
-      <div class="detail-block"><div class="detail-label">Original archive summary</div><div class="detail-value">${escapeHtml(item.summary)}</div></div>
-      <div class="detail-block"><div class="detail-label">Classical output</div><div class="detail-value">${escapeHtml(item.classical_output)}</div></div>
-      <div class="detail-block"><div class="detail-label">Constants</div><div class="detail-value">${escapeHtml(item.constants.length ? item.constants.join(", ") : "none")}</div></div>
-      ${item.formula ? `<div class="detail-block"><div class="detail-label">Formula</div><div class="detail-value"><code>${escapeHtml(item.formula)}</code></div><div class="detail-note">Formula class: <code>${escapeHtml(item.formula_class || "not declared")}</code></div></div>` : ""}
-      <div class="detail-block"><div class="detail-label">Historical prediction</div><div class="detail-value">${escapeHtml(item.prediction)}</div></div>
-      <div class="detail-block"><div class="detail-label">Historical comparison</div><div class="detail-value">${escapeHtml(item.observation)}</div><div class="detail-note">Residual: ${escapeHtml(item.residual)}</div></div>
+  panel.innerHTML = `<div class="detail-header" style="min-width:0;max-width:100%;overflow-wrap:anywhere;">
+      <p class="section-kicker" style="margin-bottom:0.35rem;">Historical Archive · ${escapeHtml(status.technical)} · ${escapeHtml(papers)}</p>
+      <span class="badge ${meta.className}" style="margin-bottom:0.45rem;">${escapeHtml(meta.label)}</span>
+      <h2 class="detail-title" style="margin-top:0.35rem;">${escapeHtml(item.name)}</h2>
+    </div>
+    ${renderUnifiedBoxes(item, false)}
+    <p class="card-note" style="overflow-wrap:anywhere;"><strong>1. What connection is this entry testing?</strong> ${escapeHtml(item.summary)}</p>
+    <p class="card-note" style="overflow-wrap:anywhere;"><strong>2. What was actually found?</strong> ${escapeHtml(plainFinding(item))} (${escapeHtml(status.label)}; historical prediction: ${escapeHtml(item.prediction)}).</p>
+    <p class="card-note" style="overflow-wrap:anywhere;"><strong>3. Which assumptions does it need?</strong> ${escapeHtml(limitationFor(item))} Constants used: ${escapeHtml(item.constants.length ? item.constants.join(", ") : "none")}.</p>
+    <p class="card-note" style="overflow-wrap:anywhere;"><strong>4. What remains open / historical boundary?</strong> Historical comparison: ${escapeHtml(item.observation)} (Residual: ${escapeHtml(item.residual)}). Preserved historical entry; not a bound-versus-unbound vote or universe selector.</p>
+    <details class="technical-details bridge-technical" style="margin-top:0.75rem;"><summary>Technical details: inputs, outputs, formula, comparison, and original label</summary>
+      <div class="detail-block"><div class="detail-label">Quantum input</div><div class="detail-value" style="overflow-wrap:anywhere;">${escapeHtml(item.quantum_input)}</div></div>
+      <div class="detail-block"><div class="detail-label">Original archive summary</div><div class="detail-value" style="overflow-wrap:anywhere;">${escapeHtml(item.summary)}</div></div>
+      <div class="detail-block"><div class="detail-label">Classical output</div><div class="detail-value" style="overflow-wrap:anywhere;">${escapeHtml(item.classical_output)}</div></div>
+      <div class="detail-block"><div class="detail-label">Constants</div><div class="detail-value" style="overflow-wrap:anywhere;">${escapeHtml(item.constants.length ? item.constants.join(", ") : "none")}</div></div>
+      ${item.formula ? `<div class="detail-block"><div class="detail-label">Formula</div><div class="detail-value" style="overflow-wrap:anywhere;"><code style="white-space:normal;overflow-wrap:anywhere;word-break:break-word;">${escapeHtml(item.formula)}</code></div><div class="detail-note">Formula class: <code>${escapeHtml(item.formula_class || "not declared")}</code></div></div>` : ""}
+      <div class="detail-block"><div class="detail-label">Historical prediction</div><div class="detail-value" style="overflow-wrap:anywhere;">${escapeHtml(item.prediction)}</div></div>
+      <div class="detail-block"><div class="detail-label">Historical comparison</div><div class="detail-value" style="overflow-wrap:anywhere;">${escapeHtml(item.observation)}</div><div class="detail-note">Residual: ${escapeHtml(item.residual)}</div></div>
       <div class="detail-block"><div class="detail-label">Original archive status</div><div class="detail-value"><code>${escapeHtml(item.status)}</code></div></div>
       <div class="detail-block"><div class="detail-label">Source papers</div><div class="detail-value">${escapeHtml(papers)}</div></div>
-    </details>`;
+    </details>
+    <div class="detail-actions" style="margin-top:0.85rem;">${zenodo}<a class="button button-small button-outline" href="papers.html">Browse the paper archive</a></div>`;
 }
 
 function renderBoard() {
@@ -117,14 +148,22 @@ function renderBoard() {
     const meta = CHANNEL_META[channel];
     const lane = document.createElement("section");
     lane.className = "lane-card";
-    lane.innerHTML = `<div class="lane-head"><div class="lane-title-wrap"><p class="lane-kicker">Connection family</p><h2 class="lane-title">${escapeHtml(meta.label)}</h2><p class="lane-summary">${escapeHtml(meta.summary)}</p></div><div class="lane-count">${items.length} entr${items.length === 1 ? "y" : "ies"}</div></div>`;
+    lane.innerHTML = `<div class="lane-head"><div class="lane-title-wrap"><p class="lane-kicker">Historical Connection Family</p><h2 class="lane-title">${escapeHtml(meta.label)}</h2><p class="lane-summary">${escapeHtml(meta.summary)}</p></div><div class="lane-count">${items.length} entr${items.length === 1 ? "y" : "ies"}</div></div>`;
     const grid = document.createElement("div"); grid.className = "node-grid";
     items.slice().sort((a, b) => a.papers[0] - b.papers[0]).forEach((item) => {
       const status = statusMeta(item.status);
       const button = document.createElement("button");
-      button.type = "button"; button.className = `node ${meta.className}${item.name === state.selected ? " active" : ""}`; button.setAttribute("aria-pressed", item.name === state.selected ? "true" : "false");
-      button.innerHTML = `<div class="node-top"><h3 class="node-name">${escapeHtml(item.name)}</h3><span class="badge status-badge status-${status.key}">${escapeHtml(status.label)}</span></div><p class="node-summary">${escapeHtml(plainFinding(item))}</p><p class="node-reader-hint">Select for assumptions, limits, and public sources.</p>`;
-      button.addEventListener("click", () => { state.selected = item.name; renderBoard(); }); grid.appendChild(button);
+      button.type = "button";
+      button.className = `node ${meta.className}${item.name === state.selected ? " active" : ""}`;
+      button.style.textAlign = "left";
+      button.style.minWidth = "0";
+      button.style.maxWidth = "100%";
+      button.setAttribute("aria-pressed", item.name === state.selected ? "true" : "false");
+      button.innerHTML = `<div class="node-top" style="min-width:0;max-width:100%;overflow-wrap:anywhere;"><h3 class="node-name">${escapeHtml(item.name)}</h3><span class="badge status-badge status-${status.key}">${escapeHtml(status.label)}</span></div>
+        ${renderUnifiedBoxes(item, true)}
+        <p class="node-reader-hint" style="margin-top:0.35rem;">Select for numbered breakdown, assumptions, and Zenodo/paper links →</p>`;
+      button.addEventListener("click", () => { state.selected = item.name; renderBoard(); });
+      grid.appendChild(button);
     });
     lane.appendChild(grid); board.appendChild(lane);
   });
