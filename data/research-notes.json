@@ -1,5 +1,27 @@
 [
   {
+    "slug": "arbitrary-tilt-adm-closure-spectral-extrinsic-curvature-lqg-clock-caustic",
+    "date": "2026-11-29",
+    "title": "Arbitrary-Tilt 3+1 ADM Closure for Spectral Clock-Leaf Extrinsic-Curvature LQG and Vacuum Geodesic-Clock Caustics",
+    "discord_thread_id": "1576686958871056524",
+    "branch_scope": "Kerr & Schwarzschild bound bounce branches (local 3+1 canonical & mimetic identities portable to Infinite patches)",
+    "posture": "Banked active load-bearing theorems (IO_KERR_UNFIXED_CLOCK_POLAR_BRACKET_FREEDOM_2026_11_29, IO_KERR_NATIVE_VACUUM_MIMETIC_DENSITY_AND_CLOCK_PATCHING_2026_11_29) — neutral evidential direction, non-selector",
+    "keywords": [
+      "unfixed unit gradient mimetic clock canonical gravity",
+      "arbitrary tilt ADM Poisson bracket closure",
+      "spectral extrinsic curvature loop quantum gravity",
+      "polar quadrupole discriminant freedom",
+      "vacuum geodesic clock caustic"
+    ],
+    "problem": "Extending covariant effective LQG to rotating oblate (l = 2) black-hole interiors requires closing the off-shell 3+1 hypersurface-deformation Poisson bracket on arbitrarily tilted spatial slices without Ostrogradski metric accelerations, while determining whether vacuum geodesic-clock caustics carry nonzero mimetic energy density or can be removed by overlapping geodesic clock patches.",
+    "formula_latex": "\\begin{aligned} S &= \\frac{1}{16\\pi}\\int d^4x\\sqrt{-g}\\Big[{}^{(3)}\\!R^{(T)} + \\Delta\\mathcal{L}\\!\\big(K^{(T)\\,i}{}_j\\big) - \\lambda\\big(g^{\\mu\\nu}\\partial_\\mu T\\partial_\\nu T + 1\\big)\\Big] \\implies \\{\\mathcal{H}[N_1], \\mathcal{H}[N_2]\\}_{\\mathrm{ADM}} \\text{ exact at all tilts}, \\\\[6pt] \\rho_{\\mathrm{mim}}^{\\mathrm{vac}} &= 0, \\qquad \\lim_{T \\to T_c}(T - T_c)K^{(T)\\,x}{}_x = 1. \\end{aligned}",
+    "highlights": [
+      "Proves that Einstein–Hilbert gravity (linear spatial Ricci R^(T)) coupled to an unfixed unit-gradient clock (T, P_T) plus any smooth spectral clock-leaf extrinsic-curvature deformation ΔL(K^(T)) satisfies the exact off-shell 3+1 ADM hypersurface-deformation Poisson bracket at arbitrary slice tilt and all multipoles (l = 0, 1, 2, ...), with zero metric accelerations.",
+      "Shows that at O(ℓ²) the polar l = 2 discriminant coefficient remains a genuine closure-preserving invariant parameter, whereas nonlinear R^(T) trace lifts (Model 110) acquire a nonzero metric-acceleration Hessian on tilted slices.",
+      "Proves that on every regular spherical vacuum patch (m = M) of normalized Giesel–Liu gravity, the bare mimetic density vanishes (ρ_mim = 0, including its one-sided limit at the rim-adapted caustic), while radial leaf expansion diverges as (T − T_c) K^(T)ˣₓ → 1 and overlapping geodesic patches sharing a single smooth clock inherit the same focusing caustic."
+    ]
+  },
+  {
     "slug": "same-law-mu1-rotating-dust-bounce-kerr-collar-polar-meridional-generator",
     "date": "2026-11-29",
     "title": "Same-Law μ = 1 Rotating Dust Rim Bounce, Asymptotic Kerr Collar Decay, and Canonical l = 2 Meridional Constraint",
