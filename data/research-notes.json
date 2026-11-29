@@ -1,5 +1,27 @@
 [
   {
+    "slug": "momentum-tensor-rotating-bounce-core-grqm-shale-fock-unitarity",
+    "date": "2026-11-29",
+    "title": "Auxiliary Momentum-Tensor Rotating Bounce and Core GR→QM Shale–Fock Unitarity Theorem",
+    "discord_thread_id": "1576694533117452318",
+    "branch_scope": "Kerr & Schwarzschild bound bounce branches (local canonical & QFT identities portable to Infinite patches)",
+    "posture": "Banked active load-bearing theorems (IO_KERR_AUXILIARY_MOMENTUM_COVARIANCE_AND_FORCED_BOUNCE_2026_11_29, IO_KERR_AXIAL_SCALAR_CCR_AND_FOCK_SCATTERING_2026_11_29 [qm_gr_map_triage: core, GR_TO_QM]) — neutral evidential direction, non-selector",
+    "keywords": [
+      "auxiliary momentum tensor bounce action",
+      "arbitrary tilt ADM constraint closure",
+      "oblate rotating dust bounce",
+      "Shale Stinespring Hilbert Schmidt Fock unitarity",
+      "gravitomagnetic Zeeman Bogoliubov mode splitting"
+    ],
+    "problem": "Single-valued velocity bounce Lagrangians f(K^(T)) hit a finite-radius Legendre fold, while classical black-hole singularities destroy quantum field unitarity. A single-valued canonical momentum-tensor action is needed to evolve both homogeneous dust and O(a*²) oblate projections smoothly through the bounce, paired with a rigorous infinite-mode Fock-space unitarity proof for quantized fields on the resulting rotating bounce geometry.",
+    "formula_latex": "\\begin{aligned} S[g, T, B] &= \\frac{1}{16\\pi}\\int d^4x\\sqrt{-g}\\Big[{}^{(3)}\\!R^{(T)} + 2 K^{(T)\\,i}{}_j B^j{}_i - \\mathcal{V}_{\\mathrm{loop}}(B) - \\lambda\\big(g^{\\mu\\nu}\\partial_\\mu T\\partial_\\nu T + 1\\big)\\Big], \\\\[6pt] \\omega_{\\mathrm{disp}}^2 &\\supset \\frac{(k - m\\,\\omega_X(T))^2}{q_{XX}(T)}, \\qquad \\sum_{k,\\ell,m}|\\beta_{k\\ell m}|^2 < \\infty \\implies \\hat{U}_{\\mathrm{bounce}} \\text{ Fock-unitary}. \\end{aligned}",
+    "highlights": [
+      "Proves that lifting the bounce potential to an independent symmetric clock-leaf momentum tensor B^i_j preserves exact off-shell 3+1 ADM constraint closure at arbitrary slice tilt including right across the former velocity fold, produces smooth positive-radius bounces for both flat and closed S³ dust, and evolves forced O(a*²) (l = 0, 2 oblate) rotating projections cleanly through collapse, bounce, and expansion (to 5.7 × 10⁻¹² refinement agreement).",
+      "Isolates a negative squared high-wavenumber scalar propagation speed (c_s² < 0) near the unstabilized trigonometric turn, motivating momentum-weighted spatial curvature stabilization Ω(B) R^(T).",
+      "Establishes a core GR→QM Bridge theorem: on smooth rotating bounce slabs, Klein–Gordon Cauchy maps preserve canonical [Ψ̂, Π̂] = iℏ δ commutators (9.99 × 10⁻¹⁶ Wronskian residual) and satisfy Shale Hilbert–Schmidt summability Σ |β_{kℓm}|² < ∞ on S¹ × S² stationary-end slabs, proving Fock-space unitary implementability while frame-dragging splits fixed-k ±m quantum occupations with (−k, −m) pairing."
+    ]
+  },
+  {
     "slug": "velocity-space-no-bounce-doran-kerr-residuals-clock-projectability",
     "date": "2026-11-29",
     "title": "Velocity-Space No-Bounce Theorem, Finite-Spin Doran–Kerr Collar Residuals, and Clock Projectability",
