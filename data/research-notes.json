@@ -1,5 +1,27 @@
 [
   {
+    "slug": "same-law-mu1-rotating-dust-bounce-kerr-collar-polar-meridional-generator",
+    "date": "2026-11-29",
+    "title": "Same-Law μ = 1 Rotating Dust Rim Bounce, Asymptotic Kerr Collar Decay, and Canonical l = 2 Meridional Constraint",
+    "discord_thread_id": "1576682881810436148",
+    "branch_scope": "Kerr, Schwarzschild, & Infinite local cap comparison",
+    "posture": "Banked active load-bearing theorems (IO_KERR_ZLMY_BOUNCE_SIGN_AND_MODEL3_DUST_POLE_2026_11_29, IO_KERR_NATIVE_DUST_AXIAL_RIM_AND_VACUUM_CLOCK_CAUSTIC_2026_11_29, IO_KERR_POLAR_MERIDIONAL_CONSTRAINT_AND_COEFFICIENT_TEST_2026_11_29) — neutral evidential direction, non-selector",
+    "keywords": [
+      "covariant loop quantum gravity dust collapse bounce",
+      "first order Kerr frame dragging junction",
+      "vacuum geodesic clock congruence caustic",
+      "Moncrief canonical polar quadrupole perturbations",
+      "meridional diffeomorphism constraint algebra"
+    ],
+    "problem": "Matching a finite-loop (ℓ > 0) interior directly onto classical (ℓ = 0) Kerr vacuum fails at the bounce fold (ℓ² G(n,n) = −3/4 ≠ 0), while ZLMY's μ → 0 models develop a fourth-order curvature pole lim_{δτ→0} (δτ)⁴ K = 16 for inhomogeneous dust. A universal local law (ℓ > 0 on both sides of the matter rim, with μ = 1) and explicit l = 2 angular diffeomorphism generators are needed.",
+    "formula_latex": "\\begin{aligned} \\lim_{\\delta\\tau\\to 0}(\\delta\\tau)^4\\,\\mathcal{K}_{\\mathrm{Model\\,3}} &= 16 \\quad (\\text{vs. regular } \\mu = 1 \\text{ native dust turn}), \\qquad \\Delta G^{\\,r}{}_r^{\\mathrm{vac}} \\sim -\\frac{4\\ell^2 M^2}{r^6}, \\\\[6pt] \\{H[1], H[\\epsilon^2 b(x) Y_{20}]\\} &\\supset H_\\theta^{(1)}\\!\\big[\\epsilon^2 b(x) R^{-2} D^A Y_{20}\\big]. \\end{aligned}",
+    "highlights": [
+      "Proves that while ZLMY's published Model 3 (arXiv:2412.02487) shares the universal coefficient-16 fourth-order Kretschmann pole on inhomogeneous comoving dust, the real spherical covariance PDE admits a regular positive-radius dust minimum with μ = 1.",
+      "Proves across all three branches that applying the shared μ = 1 native finite-loop law on both sides of a rotating dust rim matches the induced metric and extrinsic curvature layer-free through the lower bounce to O(a¹), with exterior quantum corrections decaying as −4 ℓ² M² / r⁶ toward classical Kerr (while isolating a coordinate caustic in single marginal vacuum geodesic clock congruences even though the native vacuum metric stays smooth).",
+      "Derives the canonical even l = 2 meridional diffeomorphism generator H_θ^(1) (including background-momentum and scalar-clock contributions), rules out an isolated O(ℓ²) K⁴ kinetic term under undeformed ADM brackets, and shows that clock-leaf scalar densities leave an O(ℓ²) polar Hessian freedom requiring unfixed-clock normal-deformation bracket closure."
+    ]
+  },
+  {
     "slug": "covariant-axial-bundle-rotating-lqg-bounce-nja-dust-pole",
     "date": "2026-11-29",
     "title": "Covariant Axial-Bundle Rotating LQG Bounce, Newman–Janis Transition Breakdown, and Inhomogeneous Dust Fold Pole",
