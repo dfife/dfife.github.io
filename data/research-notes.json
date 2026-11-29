@@ -1,5 +1,27 @@
 [
   {
+    "slug": "covariant-axial-bundle-rotating-lqg-bounce-nja-dust-pole",
+    "date": "2026-11-29",
+    "title": "Covariant Axial-Bundle Rotating LQG Bounce, Newman–Janis Transition Breakdown, and Inhomogeneous Dust Fold Pole",
+    "discord_thread_id": "1576678300259061891",
+    "branch_scope": "Kerr & Schwarzschild bound bounce branches (local 3+1 canonical & curvature identities portable to Infinite patches)",
+    "posture": "Banked theorem & conditional canonical comparison (IO_KERR_ZLMY_AXIAL_COVARIANCE_AND_DUST_FOLD_2026_11_29, IO_KERR_ZLMY_FIXED_AXIAL_COEFFICIENT_COMPARISON_2026_11_29) — neutral evidential direction, non-selector",
+    "keywords": [
+      "covariant loop quantum gravity rotating black hole",
+      "Zhang Lewandowski Ma Yang axial constraint algebra",
+      "Newman Janis transition surface divergence",
+      "inhomogeneous dust bounce Kretschmann pole",
+      "polar quadrupole meridional diffeomorphism"
+    ],
+    "problem": "Recent covariant spherical holonomy black-hole models (Zhang, Lewandowski, Ma & Yang, Phys. Rev. D 111, L081504, 2025) lacked a canonical rotating extension; published attempts using the Modified Newman–Janis Algorithm (arXiv:2411.09374) lack underlying field equations, generate spurious O(r⁻⁴) zero-mass frame-dragging, diverge as μ_2⁻¹/² at the transition surface, and turn complex inside the bounce. A first-principles canonical test is needed across vacuum, inhomogeneous collapsing dust, and O(a²) quadrupolar deformations.",
+    "formula_latex": "\\begin{aligned} \\{H_{\\mathrm{eff}}[N_1], H_{\\mathrm{eff}}[N_2]\\} &= H_x\\!\\big[S(N_1\\partial_x N_2 - N_2\\partial_x N_1)\\big] + H_\\phi\\!\\big[-S\\omega_x(N_1\\partial_x N_2 - N_2\\partial_x N_1)\\big], \\\\[6pt] \\omega_X(T) &= -\\frac{2Ma}{R(T)^3}, \\qquad 2 K_{X\\phi}K^{X\\phi} = \\frac{18 J^2 \\cos^2 T \\sin^2\\theta}{R(T)^6} \\xrightarrow{T\\to\\pi/2} 0, \\qquad \\lim_{\\tau \\to \\tau_b} (\\tau - \\tau_b)^4\\,\\mathcal{K}_{\\mathrm{dust}} = 16. \\end{aligned}",
+    "highlights": [
+      "Proves that extending ZLMY covariant spherical holonomy gravity by the canonical gravitomagnetic bundle (ω_x, Π^φ) with H_eff = H_eff^(2) + E² U(E¹, Π^φ) closes the radial–U(1) Dirac hypersurface-deformation algebra and satisfies all 16 radial-lapse Lie-covariance equations identically.",
+      "With the classical Einstein–Hilbert dipole reduction U = 3(Π^φ)²/(E¹)^(5/2) (J = −Π^φ), first-order vacuum frame-dragging crosses both r = 2M and the μ_2 = 0 quantum bounce (T = π/2) smoothly with finite Kretschmann scalar and vanishing bounce twist shear, whereas Newman–Janis RBH-II (arXiv:2411.09374) diverges as a/(√μ_2 r_0²) at μ_2 → 0⁺.",
+      "Establishes two sharp obstructions for full rotating-matter completion: minimally coupled comoving dust with nonzero bounce-time gradient (s ≠ 0) develops a universal curvature pole lim_{τ→τ_b} (τ − τ_b)⁴ K = 16 at μ_2 → 0, and O(a²) quadrupolar lapses N_2(x) P_2(cos θ) generate a meridional shift β^θ requiring explicit addition of the meridional diffeomorphism constraint H_θ."
+    ]
+  },
+  {
     "slug": "triaxial-bianchi-ix-circulation-dyadic-loop-bounce-spectrum",
     "date": "2026-11-29",
     "title": "Triaxial Bianchi IX Relativistic Circulation, Dyadic Noncommuting Loop Extension, and Non-Monotonic Rotating Bounce Spectrum",
