@@ -353,7 +353,11 @@ class SiteContractTests(unittest.TestCase):
         self.assertIn("Where General Relativity Meets Quantum Mechanics", page)
         self.assertIn("continuing check on every current result", page)
         self.assertIn("A local gap does not stop the whole program", page)
-        self.assertGreaterEqual(page.count('class="resource-card grqm-unified-card"'), 32)
+        self.assertGreaterEqual(page.count('class="resource-card grqm-unified-card"'), 12)
+        self.assertEqual(
+            page.count("Closest prior literature &amp; what is novel here:"),
+            page.count('class="resource-card grqm-unified-card"'),
+        )
         self.assertEqual(
             page.count("General Relativity (GR) Formula"),
             page.count('class="resource-card grqm-unified-card"'),

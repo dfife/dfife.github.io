@@ -25,7 +25,7 @@ function applyFilters() {
 
   const counter = document.getElementById("grqm-count-banner");
   if (counter) {
-    counter.textContent = `Showing ${shown} of ${cards.length} validated General Relativity ↔ Quantum Mechanics connections`;
+    counter.textContent = `Showing ${shown} of ${cards.length} novel General Relativity ↔ Quantum Mechanics connections`;
   }
   const empty = document.getElementById("grqm-empty-state");
   if (empty) {
