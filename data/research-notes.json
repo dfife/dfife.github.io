@@ -1,5 +1,26 @@
 [
   {
+    "slug": "core-grqm-spin1-maxwell-photon-helicity-poynting-torque",
+    "date": "2026-11-29",
+    "title": "Core GR↔QM Spin-1 Quantum Maxwell Photon Helicity (±ℏ) Splitting and Poynting Frame-Dragging Torque",
+    "discord_thread_id": "1576724032609591326",
+    "branch_scope": "Kerr & Schwarzschild (PROVEN on native horizon-regular Kerr–Schild Maxwell Cauchy-to-CCR transfer & axial shell Poynting constraint; physical matched Kerr bounce UNTESTED)",
+    "posture": "Banked active load-bearing theorems (IO_KERR_MAXWELL_TRANSVERSE_CONFORMAL_AND_HELICITY_SCATTERING_2026_11_29 [core, GR_TO_QM], IO_KERR_MAXWELL_PHOTON_POYNTING_AXIAL_SHELL_SOURCE_2026_11_29 [core, QM_TO_GR]) — neutral evidential direction, non-selector",
+    "keywords": [
+      "spin 1 quantum Maxwell photon curved spacetime",
+      "gravitomagnetic Faraday helicity birefringence",
+      "electric Weyl photon pair creation",
+      "quantum Poynting stress Einstein momentum constraint",
+      "Kerr Schild Maxwell canonical quantization"
+    ],
+    "problem": "Completing the Standard Model spin trilogy (spin 0, 1/2, 1) across curved rotating geometry requires proving (1) how General Relativity's electric Weyl curvature and twist create spin-1 quantum photons and split right- vs. left-handed (±ℏ) circular polarizations while round 4D bounces create zero photons, and (2) how renormalized quantum photon Poynting stress twists General Relativity's frame-dragging geometry across shell cuts.",
+    "formula_latex": "\\begin{aligned} \\beta^{(1)}_{\\mathbf{k},\\lambda} &= \\frac{i}{|\\mathbf{k}|}\\,\\mathbf{e}_{-\\lambda}^\\dagger \\widehat{C^{(1)}_{0i0j}}(2|\\mathbf{k}|)\\mathbf{e}_\\lambda \\quad (\\lambda = \\pm 1), \\qquad C_{\\mu\\nu\\rho\\sigma} = 0 \\implies \\beta_{\\mathbf{k},\\lambda} \\equiv 0, \\\\[6pt] \\Delta J_{\\mathrm{GR}}^{\\mathrm{q}} &= \\frac{1}{\\mu_0 c^2}\\int_{\\mathrm{shell}} \\langle \\widehat{\\mathbf{E} \\times \\mathbf{B}} \\rangle_{\\mathrm{ren}} \\cdot \\boldsymbol{\\psi}\\,dV, \\qquad D_j(K^{-j}{}_i - \\delta^j_i K^-) = \\frac{8\\pi G}{c^4} j_i. \\end{aligned}",
+    "highlights": [
+      "Core GR → QM Spin-1 Photon Creation & ±ℏ Helicity Splitting (PROVEN on Kerr & Schwarzschild): Proves gauge-reduced Maxwell symplectic conservation and compact Hadamard Fock unitarity; isotropic 4D conformal bounces create zero photons (β ≡ 0), whereas smooth bounce shear + twist creates photons via β^{(1)}_{k,λ} = (i/|k|) e_{−λ}† Ĉ^{(1)}_{0i0j}(2|k|) e_λ and splits directional ±ℏ counts (0.7635 vs. 0.7842 ε²) and circular transfer phase (0.01997 ε² rad).",
+      "Core QM → GR Quantum Photon Poynting Torque (PROVEN on Kerr & Schwarzschild): Proves that renormalized Maxwell Poynting flux ⟨Ê × B̂⟩_ren / (μ_0 c²) plugs directly into Einstein's 3+1 axial momentum constraint; an explicit single-photon superposition of m = 0 modes produces equal-and-opposite finite-shell gravitational frame-dragging sources (∓0.036796 ℏ) for opposite ±ℏ photon helicities!"
+    ]
+  },
+  {
     "slug": "core-grqm-kerr-superradiant-channel-unruh-dewitt-bounce-atom",
     "date": "2026-11-29",
     "title": "Core GR→QM Kerr Superradiant Quantum Creation vs. Smooth Reflector and Unruh–DeWitt Atom Excitation Across a Rotating Bounce",

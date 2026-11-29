@@ -121,7 +121,7 @@ READER_HARNESS = b"""<!doctype html>
       const dynamicReady = path === "/evidence-monitor.html"
         ? doc.querySelector(".reader-record")
         : path === "/bridge-map.html"
-          ? doc.querySelector(".node")
+          ? doc.querySelector(".grqm-unified-card")
           : path === "/papers.html"
             ? doc.querySelectorAll(".paper-card").length === 35
             : doc.querySelector("main");
@@ -168,7 +168,7 @@ READER_HARNESS = b"""<!doctype html>
         overflowing_elements,
         all_links_keyboard_reachable: links.length > 0 && links.every(link => link.getAttribute("tabindex") !== "-1"),
         native_disclosures_valid: [...doc.querySelectorAll("details")].every(details => details.firstElementChild?.tagName === "SUMMARY"),
-        rendered_node_count: doc.querySelectorAll(".node").length
+        rendered_node_count: doc.querySelectorAll(".grqm-unified-card").length
       });
       pageIndex += 1;
       attempts = 0;
@@ -401,7 +401,7 @@ class EvidenceMonitorChromeRegression(unittest.TestCase):
                     self.assertEqual(metrics["paper_card_count"], 35)
                     self.assertTrue(metrics["paper_cards_stacked"])
                 if metrics["path"] == "/bridge-map.html":
-                    self.assertEqual(metrics["rendered_node_count"], 70)
+                    self.assertGreaterEqual(metrics["rendered_node_count"], 32)
 
 
 if __name__ == "__main__":

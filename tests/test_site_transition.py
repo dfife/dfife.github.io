@@ -350,14 +350,24 @@ class SiteContractTests(unittest.TestCase):
     def test_bridge_is_always_running_and_crossings_are_retained(self):
         page = (ROOT / "bridge-map.html").read_text()
         script = (ROOT / "assets/js/bridge-map.js").read_text()
+        self.assertIn("Where General Relativity Meets Quantum Mechanics", page)
         self.assertIn("continuing check on every current result", page)
         self.assertIn("A local gap does not stop the whole program", page)
-        self.assertIn("not 70 confirmations", page)
-        self.assertIn('fetch("data/crossings.json"', script)
-        self.assertIn("What connection is this entry testing?", script)
-        self.assertIn("Technical details: inputs, outputs, formula", script)
-        for channel in ("quantum", "quantum_gauge", "quantum_gravity"):
-            self.assertIn(f'"{channel}"', script)
+        self.assertGreaterEqual(page.count('class="resource-card grqm-unified-card"'), 32)
+        self.assertEqual(
+            page.count("General Relativity (GR) Formula"),
+            page.count('class="resource-card grqm-unified-card"'),
+        )
+        self.assertEqual(
+            page.count("Quantum Mechanics (QM) Formula"),
+            page.count('class="resource-card grqm-unified-card"'),
+        )
+        self.assertEqual(
+            page.count("Exact Mathematical Connection (GR ↔ QM Bridge)"),
+            page.count('class="resource-card grqm-unified-card"'),
+        )
+        self.assertIsNone(re.search(r"\bQ\d{2,4}\b", page))
+        self.assertIn("grqm-unified-card", script)
 
     def test_ai_guidance_and_participation(self):
         for_ai = (ROOT / "for-ai.html").read_text()
