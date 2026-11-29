@@ -1,5 +1,27 @@
 [
   {
+    "slug": "core-qmgr-area-gap-tilt-obstruction-holst-dirac-spin-bounce",
+    "date": "2026-11-29",
+    "title": "Core QM↔GR Area-Gap Momentum Normalization, Bianchi I Tilt Obstruction, and Holst–Dirac Spin-Torsion Bounce Competition",
+    "discord_thread_id": "1576706252673781912",
+    "branch_scope": "Schwarzschild (PROVEN on flat homogeneous area-gap & Holst–Dirac comparators) · Kerr & Infinite (physical anisotropic cap/host placement UNTESTED)",
+    "posture": "Banked active load-bearing theorems (IO_KERR_AREA_GAP_MOMENTUM_NORMALIZATION_AND_DIRECTIONAL_TILT_2026_11_29 [core, QM_TO_GR], IO_KERR_HOLST_DIRAC_AXIAL_MEAN_FIELD_AND_TURN_SELECTION_2026_11_29 [core, BIDIRECTIONAL]) — neutral evidential direction, non-selector",
+    "keywords": [
+      "loop quantum gravity area gap Planck constant",
+      "Bianchi I directional holonomy finite tilt obstruction",
+      "shear norm sine bounce potential",
+      "Einstein Cartan Holst Dirac axial spin torsion",
+      "quantum spin vs holonomy bounce competition"
+    ],
+    "problem": "To ground the auxiliary momentum-tensor bounce action S[g, T, B] in quantum mechanics, two core QM ↔ GR links must be tested: (1) how LQG's discrete SU(2) quantum area eigenvalue Δ ∝ ℏ fixes the bounce scale ℓ and whether anisotropic Bianchi I holonomy laws survive arbitrary 3+1 spacetime slice tilts, and (2) how first-order Einstein–Cartan–Holst spin-1/2 fermion torsion couples bidirectionally to rotating bounce geometry and competes with the LQG holonomy density cap.",
+    "formula_latex": "\\begin{aligned} \\Delta &= 4\\sqrt{3}\\pi\\gamma_{\\mathrm{BI}}\\hbar \\implies \\ell = \\frac{1}{2}\\gamma_{\\mathrm{BI}}\\sqrt{\\Delta}, \\qquad \\ell^2 = \\sqrt{3}\\pi\\gamma_{\\mathrm{BI}}^3\\hbar, \\qquad \\rho_c = \\frac{3}{32\\pi\\ell^2} \\propto \\hbar^{-1}, \\\\[6pt] \\mathcal{L}_{\\mathrm{Holst\\text{--}Dirac}} &= -g_5 J_{5I}J_5^I, \\qquad g_5 = \\frac{3\\pi}{2}\\frac{\\gamma_{\\mathrm{BI}}^2}{1+\\gamma_{\\mathrm{BI}}^2}\\hbar^2, \\qquad \\rho_5 = g_5\\big(|\\mathbf{j}|^2 - (j^0)^2\\big). \\end{aligned}",
+    "highlights": [
+      "Core QM → GR Area-Gap Normalization: Proves that matching the fundamental j = 1/2 transverse puncture area gap Δ = 4√3 π γ_BI ℏ (L_pol = γ_BI √Δ) under B = K − (tr K)I (k = −b/2) uniquely sets ℓ = L_pol / 2, ℓ² = √3 π γ_BI³ ℏ, and ρ_c = 3/(32πℓ²) ∝ ℏ⁻¹ (recovering classical Einstein–Hilbert with ρ_c → ∞ as ℏ → 0).",
+      "Directional Bianchi I Finite-Tilt Obstruction Theorem: Proves that after matching the isotropic sector, three quartic shear invariants (b² tr S², b tr S³, (tr S²)²) remain free — a shear-norm sine family preserves regular 3+1 ADM constraint closure at every finite clock tilt, whereas lifting the standard directional Bianchi I sine potential loses ADM auxiliary rank (−2 + 4/s² = 0) at |D_ADM T|² = 1 at the bounce momentum despite full SU(2) triad-rotation invariance.",
+      "Core Bidirectional Holst–Dirac Spin-Torsion Theorem: Eliminating first-order Holst contorsion yields g_5 = (3π/2)[γ_BI²/(1 + γ_BI²)]ℏ²; in regulated Hartree mean-field closure j^I = ⟨Ĵ_5^I⟩_ren, 2g_5(−j⁰ + α·j)γ_5 shifts the rotating chiral Dirac Hamiltonian alongside frame-dragging (D/2)S_13 (GR → QM) while sourcing canonical density ρ_5 = g_5(|j|² − (j⁰)²) (QM → GR), where a timelike chiral load (−R⁻⁶) competes with the ρ_c holonomy cap according to whether peak total density falls below or exceeds ρ_c."
+    ]
+  },
+  {
     "slug": "core-grqm-kerr-horizon-modular-kls-criteria-radiation-tensor-bounce",
     "date": "2026-11-29",
     "title": "Core GR→QM Kerr Horizon Type II∞ Modular Channel Criteria and Luminal Tensor + Radiation Bounce Propagation",
