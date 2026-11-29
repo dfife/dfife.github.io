@@ -425,7 +425,7 @@ class SiteContractTests(unittest.TestCase):
 
     def test_accessibility_navigation_and_json_ld(self):
         html_files = sorted(ROOT.glob("*.html")) + sorted((ROOT / "papers").glob("*.html"))
-        self.assertEqual(len(html_files), 50)
+        self.assertEqual(len(html_files), 51)
         for path in html_files:
             parser = PageParser()
             parser.feed(path.read_text())
@@ -600,6 +600,7 @@ class SiteContractTests(unittest.TestCase):
             "glossary.html",
             "ask.html",
             "participate.html",
+            "research-notes.html",
             "for-ai.html",
         ):
             parser = PageParser()
