@@ -1,5 +1,26 @@
 [
   {
+    "slug": "sky-free-shear-dilution-emitter-rotation-photon-stokes",
+    "date": "2026-11-29",
+    "title": "Sky Dilution of Free Bounce Shear, Emitter Rotation Quadrupole Bound, and Core GR→QM Quantum Photon Stokes Transport",
+    "discord_thread_id": "1576733915098652802",
+    "branch_scope": "Schwarzschild & Kerr (PROVEN on native spherical Schwarzschild zero-spin temperature and horizon-regular photon Stokes controls; physical Kerr parent-to-sky transfer UNTESTED)",
+    "posture": "Banked active load-bearing theorems (IO_KERR_FREE_SHEAR_SKY_BOUND_AND_ROTATION_IDENTIFIABILITY_2026_11_29 [supporting], IO_KERR_CENTRAL_SCREEN_MULTIPOLES_AND_PHOTON_STOKES_2026_11_29 [core, GR_TO_QM]) — neutral evidential direction, non-selector",
+    "keywords": [
+      "bounce shear CMB quadrupole dilution",
+      "rotating emitter transverse Doppler quadrupole",
+      "quantum photon Stokes polarization rotation",
+      "Kerr sky axis co-alignment test",
+      "gravitational Faraday screen rotation"
+    ],
+    "problem": "Testing whether parent Kerr rotation leaves an observable sky signature requires separating (1) passive free-shear dilution across expansion from active emitter rotation, and (2) deriving how curved-spacetime parallel transport rotates quantum photon Stokes operators across the sky.",
+    "formula_latex": "\\begin{aligned} \\left(\\frac{\\sigma}{H}\\right)_{\\mathrm{rec}} &= 5.08\\times 10^{-29} \\implies \\frac{|a_{20}|}{\\bar{T}} = 9.29\\times 10^{-29} \\quad (\\text{radiation-loaded bounce}), \\qquad q_2 \\ge \\frac{1}{3}\\left(\\frac{\\Omega_e R_e}{c}\\right)^2, \\\\[6pt] \\Delta\\psi &= -\\int\\langle e_2,\\nabla_k e_1\\rangle\\,d\\lambda \\;\\Longrightarrow\\; (\\hat{Q}\\pm i\\hat{U})_o = e^{\\pm 2i\\Delta\\psi}(\\hat{Q}\\pm i\\hat{U})_e, \\qquad \\Delta\\psi^{(1)} = \\mathcal{B}_1\\,a_*\\cos\\Theta. \\end{aligned}",
+    "highlights": [
+      "Free Bounce Shear Dilution vs. Active Emitter Rotation: On a radiation-loaded bounce (T_rec = 3000 K, T_0 = 2.725 K), expansion a_rec/a_b = 3.53 × 10²⁸ dilutes even quantum-saturated bounce shear down to |a_20|/T̄ = 9.29 × 10⁻²⁹ ≪ 10⁻⁵ (whereas a dust-loaded comparator gives 3.73 × 10⁻²). An actively rotating emitter ring gives q_2 ≥ (Ω_e R_e/c)²/3, bounding Ω_e R_e/c ≤ 5.48 × 10⁻³ at q_2 ≤ 10⁻⁵ while leaving parent Kerr a_* open until the rotating interior-to-exterior junction is solved.",
+      "Core GR → QM Quantum Photon Stokes Transport: Curved-spacetime null screen rotation Δψ = −∫⟨e_2, ∇_k e_1⟩ dλ transforms transverse photon creation/annihilation operators so quantum Stokes operators rotate by twice the geometric angle: (Q̂ ± iÛ)_o = e^{±2iΔψ}(Q̂ ± iÛ)_e, with first-order sole-spin equivariance giving a dipole Δψ^{(1)} = B_1 a_* cos Θ along the spin axis ŝ (while exact equatorial reflection also permits odd octupoles P_3(cos Θ))."
+    ]
+  },
+  {
     "slug": "core-grqm-spin2-quantum-graviton-creation-planck-area-stress",
     "date": "2026-11-29",
     "title": "Core GR↔QM Spin-2 Quantum Graviton (±2ℏ) Bounce Pair Creation and Planck-Area Isaacson Curvature Source",
