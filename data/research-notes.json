@@ -1,5 +1,27 @@
 [
   {
+    "slug": "velocity-space-no-bounce-doran-kerr-residuals-clock-projectability",
+    "date": "2026-11-29",
+    "title": "Velocity-Space No-Bounce Theorem, Finite-Spin Doran–Kerr Collar Residuals, and Clock Projectability",
+    "discord_thread_id": "1576690722885738526",
+    "branch_scope": "Kerr, Schwarzschild, & Infinite local canonical/Doran comparison",
+    "posture": "Banked active load-bearing theorems (IO_KERR_SINGLE_VALUED_SPECTRAL_DUST_TURN_AND_RATIONAL_FOLD_2026_11_29, IO_KERR_DORAN_BOUNDED_SPECTRAL_VACUUM_RESIDUAL_2026_11_29, IO_KERR_NORMALIZED_CLOCK_PROJECTABILITY_AND_LAPSE_CONSTRAINT_2026_11_29) — neutral evidential direction, non-selector",
+    "keywords": [
+      "single valued extrinsic curvature Lagrangian no bounce",
+      "Legendre fold curvature singularity",
+      "Doran Kerr oblate vacuum loop quantum gravity",
+      "projectable vs nonprojectable mimetic clock",
+      "canonical momentum tensor bounce lift"
+    ],
+    "problem": "While linear-R^(T) + spectral f(K^(T)) actions close the 3+1 ADM Poisson bracket at arbitrary slice tilt, a systematic test is needed to determine whether single-valued velocity functions f(K^(T)) can generate a regular dust bounce, how bounded higher-order K^(T) invariants behave on exact finite-spin Doran–Kerr slices, and whether dropping the unit-norm multiplier removes the vacuum geodesic-clock caustic.",
+    "formula_latex": "\\begin{aligned} \\left.\\dot{H}\\right|_{H=0,\\,S^3} &= -\\frac{1}{2 A^2} < 0, \\qquad H_c = -\\frac{1}{3\\ell} \\implies \\mathcal{K} \\sim (\\tau_c - \\tau)^{-1}, \\\\[6pt] {}^{(3)}\\!R_{ij}^{\\mathrm{Doran}} &\\equiv 0 \\quad (0 \\le |a_*| < 1), \\qquad \\Delta G^{\\mu}{}_{\\nu}\\big|_{\\mathrm{Doran}} = \\mathcal{O}\\!\\left(\\frac{\\ell^2 M^2}{r^6}\\right). \\end{aligned}",
+    "highlights": [
+      "Proves that for any smooth single-valued velocity Lagrangian L = R^(T) + f(K^(T)) matching Einstein–Hilbert at K = 0, flat dust has no zero-expansion turn and closed S³ dust satisfies Ḣ = −1/(2A²) < 0 at H = 0 (upper maximum only), while rational bounded velocity laws hit a finite-radius Legendre fold (H_c = −1/(3ℓ), K ~ (τ_c − τ)⁻¹) — proving a regular bounce requires canonical momentum variables B^i_j or multi-branched velocity maps.",
+      "Verifies on exact finite-spin Doran–Kerr slices (where intrinsic 3-Ricci R^(T)_{ij} ≡ 0 identically for all 0 ≤ |a*| < 1) that cancelling the leading r⁻¹¹/² momentum term yields clean O(ℓ² M² / r⁶) asymptotic Kerr recovery across all multipoles.",
+      "Proves that dropping the unit-norm multiplier λ(X − 1) with a projectable lapse keeps slice normals geodesic (inheriting the vacuum caustic), whereas nonprojectable accelerated clocks (such as T = v − c r) traverse the caustic smoothly subject to an additional local lapse-consistency constraint."
+    ]
+  },
+  {
     "slug": "arbitrary-tilt-adm-closure-spectral-extrinsic-curvature-lqg-clock-caustic",
     "date": "2026-11-29",
     "title": "Arbitrary-Tilt 3+1 ADM Closure for Spectral Clock-Leaf Extrinsic-Curvature LQG and Vacuum Geodesic-Clock Caustics",
