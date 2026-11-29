@@ -1,5 +1,26 @@
 [
   {
+    "slug": "tier2-shared-clock-bounce-rim-graviton-photon-eikonal-split",
+    "date": "2026-11-29",
+    "title": "Tier 2 Step 2C: Shared-Clock Rotating Bounce Rim, O(J²) Tensor-Horizon Crossing, and Graviton–Photon Quantum Eikonal Residue",
+    "discord_thread_id": "1576748950512468140",
+    "branch_scope": "Kerr & Schwarzschild (PROVEN on local shared-clock rotating bounce rim and stationary slow-Kerr/Schwarzschild radial eikonal comparisons; asymptotic Kerr parent match UNTESTED)",
+    "posture": "Banked active load-bearing theorems (IO_KERR_POLAR_TENSOR_CROSSING_AND_STATIONARY_DATA_FREEDOM_2026_11_29, IO_KERR_SHARED_TRACE_MOMENTUM_DUST_BOUNCE_AND_AXIAL_RIM_2026_11_29, IO_KERR_SHEAR_LOOP_GRAVITON_PHOTON_PEELING_AND_EIKONAL_RESIDUE_2026_11_29 [core, GR_TO_QM]) — neutral evidential direction, non-selector",
+    "keywords": [
+      "shared clock loop bounce rim junction",
+      "graviton photon quantum horizon splitting",
+      "quantum eikonal pole residue hbar cancellation",
+      "Kerr slow rotation tensor characteristic crossing",
+      "constant trace momentum black hole bounce"
+    ],
+    "problem": "Completing Tier 2 requires (1) matching an interior finite-loop bounce across a comoving rim onto a surrounding vacuum sharing b(t), (2) crossing the split spin-2 tensor characteristic r_T smoothly at O(J²), and (3) deriving the exact quantum phase residue separating spin-2 gravitons from spin-1 photons.",
+    "formula_latex": "\\begin{aligned} f(t,r) &= 1 - \\frac{2m}{r} - \\frac{v(b)r^2}{6}, \\quad \\partial_r\\!\\left(\\frac{N}{\\sqrt{f}}\\right) = -\\frac{\\dot{b}r}{2f^{3/2}}, \\quad X(r_T) + \\Lambda(r_T)w(r_T) = 0, \\\\[6pt] r_T - r_H &= \\frac{\\tilde{c}^4 d^2}{64 r_s}, \\quad \\kappa_T - \\kappa_H = \\frac{d^2(\\tilde{c}^4 - \\tilde{c}^2)}{16 r_s^3}, \\quad \\Delta\\mathrm{Res}_k(E) = -\\frac{E\\,\\nu^2\\sqrt{3}\\pi\\gamma_{\\mathrm{BI}}^3(\\tilde{c}^4 - \\tilde{c}^2)G}{4 c^4 r_s}. \\end{aligned}",
+    "highlights": [
+      "Shared-Clock Rotating Bounce Rim & O(J²) Crossing (PROVEN on Kerr & Schwarzschild): Extending uniform b(t) into a time-dependent vacuum annulus matches the finite-loop dust bounce across the comoving rim with continuous C¹ preferred normal (N = 1, ∂_r N = 0) and transfers first-order axial spin without a thin shell right through b = π/(2ℓ), while X(r_T) + Λ(r_T)w(r_T) = 0 removes the single O(J²) logarithmic branch at r_T.",
+      "Novel Core GR → QM Graviton–Photon Eikonal Residue: In our sine-shear loop law, outgoing spin-2 gravitons and spin-1 photons trap at distinct radii r_T − r_H ∝ ℓ_Pl²/r_s; at fixed quantum Killing energy E = ℏω, Planck's constant ℏ cancels from the outgoing radial phase pole-residue difference ΔRes_k(E) ∝ (c̃⁴ − c̃²) E G/(c⁴ r_s), which vanishes at c̃ = 1 even while r_T ≠ r_H!"
+    ]
+  },
+  {
     "slug": "tier2-sine-integral-frame-dragging-planck-rotational-shift",
     "date": "2026-11-29",
     "title": "Tier 2 Step 2B: Closed-Form Sine-Integral Quantum Frame Dragging, Canonical Rim Spin Transfer, and Mass-Independent Planck Rotational Ceiling",
