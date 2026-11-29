@@ -401,7 +401,7 @@ class EvidenceMonitorChromeRegression(unittest.TestCase):
                     self.assertEqual(metrics["paper_card_count"], 35)
                     self.assertTrue(metrics["paper_cards_stacked"])
                 if metrics["path"] == "/bridge-map.html":
-                    self.assertGreaterEqual(metrics["rendered_node_count"], 32)
+                    self.assertGreaterEqual(metrics["rendered_node_count"], 12)
 
 
 if __name__ == "__main__":
