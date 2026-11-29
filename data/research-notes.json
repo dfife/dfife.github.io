@@ -1,5 +1,27 @@
 [
   {
+    "slug": "triaxial-bianchi-ix-circulation-dyadic-loop-bounce-spectrum",
+    "date": "2026-11-29",
+    "title": "Triaxial Bianchi IX Relativistic Circulation, Dyadic Noncommuting Loop Extension, and Non-Monotonic Rotating Bounce Spectrum",
+    "discord_thread_id": "1576663140282929222",
+    "branch_scope": "Kerr & Schwarzschild homogeneous S³ comparison (local tilted Einstein–Euler identities portable to Infinite patches)",
+    "posture": "Provisional General Relativity theorem & conditional canonical loop comparison — neutral evidential direction, non-selector",
+    "keywords": [
+      "triaxial Bianchi IX tilted fluid vorticity",
+      "relativistic circulation turnaround expansion",
+      "dyadic matrix trace loop cosmology",
+      "rotating quantum bounce volume spectrum",
+      "noncommuting shear Ricci Hamiltonian"
+    ],
+    "problem": "On axisymmetric Berger S³ (a_1 = a_2), the exact shift constraint forces homogeneous fluid tilt and Hopf momentum density to vanish identically (j_3 = 0), preventing genuine homogeneous fluid rotation. Determining how relativistic fluid circulation alters a finite-loop bounce requires breaking axisymmetry to triaxial Bianchi IX (a_1 ≠ a_2) with principal-axis rotation and constructing a smooth canonical loop Hamiltonian on noncommuting extrinsic-curvature and spatial-Ricci matrices without singular eigenvalue projectors.",
+    "formula_latex": "\\begin{aligned} C_3 &= \\mathfrak{h}a_3 w_3, \\qquad \\frac{8\\pi \\mathcal{N} C_3}{a_3} = (a_2^2 - a_1^2)K_{\\hat{1}\\hat{2}}, \\qquad \\Theta_u = \\gamma\\,\\frac{\\Theta_n - v^2 H_3}{1 - c_s^2 v^2}, \\\\[6pt] \\mathcal{F}_\\lambda &= 3\\!\\left[f_0 + \\sum_{k=0}^{\\infty}(-2)^k G\\big((-\\tfrac{1}{2})^k\\big)\\right] - \\lambda\\ell^4\\operatorname{tr}\\!\\big([B, X]^2\\big). \\end{aligned}",
+    "highlights": [
+      "Proves exact conservation of relativistic fluid circulation C_3 = h a_3 w_3 and number N = n_b γ V via i_u d(h u^♭) = 0 on triaxial S³ with nonzero vorticity ω_{1̂2̂} = −w_3 a_3 / (2 a_1 a_2), and derives the exact kinematic turnaround split Θ_u = γ(Θ_n − v² H_3)/(1 − c_s² v²) showing fluid worldlines can turn around either before or after a spatial slice-volume minimum while classical GR (ℓ = 0) still focuses.",
+      "Introduces an eigenvalue-free dyadic matrix-trace telescoping Hamiltonian F_λ on noncommuting symmetric matrices (B, X) that converges geometrically as 2⁻ᵏ, telescopes identically on aligned LRS data to recover the exact spherical/LRS loop law, and reduces to classical GR as ℓ → 0 (verified to 2.38 × 10⁻¹² against 65-digit 46-term spectral calculus).",
+      "Reveals a conditional non-monotonic bounce-volume curve V_min(L)/ℓ³ across conserved circulation load L = 8π N C_3 / ℓ² (at initial triaxial ratio a_1/a_2 = 1.25): off-diagonal shear compresses V_min/ℓ³ at small spin (18.78 → 16.36 at L = 8), relativistic circulation inflates V_min/ℓ³ over 12× at high tilt (232.57 at L = 192, before dropping to 60.46 at L = 256), and multi-turn (min → max → deeper min) bounce oscillations emerge near L = 146."
+    ]
+  },
+  {
     "slug": "axisymmetric-round-quotient-nogo-kerr-bounce-spin-thresholds",
     "date": "2026-11-29",
     "title": "Axisymmetric Round-Quotient No-Go Theorem & Critical Kerr Spin Thresholds Above the Quantum Loop Scale",
