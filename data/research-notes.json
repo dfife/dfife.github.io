@@ -1,5 +1,26 @@
 [
   {
+    "slug": "tier2-equal-peeling-curve-and-rotating-kms-obstruction",
+    "date": "2026-11-30",
+    "title": "Tier 2 Step 2Z: Unique Spherical Equal-Peeling Shear Curve C_*(d), Finite-Loop Disappearance, and the 3π/128 Rotating Joint-KMS Obstruction",
+    "discord_thread_id": "1576858235472838676",
+    "branch_scope": "Kerr & Schwarzschild (PROVEN on native first-order slow-spin stationary sine-loop horizon pairs r_H < r_T and J_g = 0 / d = 0 controls) · Infinite (UNTESTED pending expanding-host dictionary)",
+    "posture": "Banked active load-bearing theorems (IO_KERR_EQUAL_PEELING_SHEAR_CURVE_AND_LOOP_DOMAIN_2026_11_30, IO_KERR_SPLIT_HORIZON_JOINT_KMS_OBSTRUCTION_AND_BOSE_MISMATCH_2026_11_30 [core, GR_TO_QM]) — neutral evidential direction, non-selector",
+    "keywords": [
+      "Hartle Hawking KMS state quantum gravity black hole",
+      "photon graviton Hawking temperature coincidence",
+      "rotating black hole non-equilibrium KMS obstruction",
+      "split horizon Bose occupation chemical potential mismatch",
+      "loop quantum gravity surface gravity curve"
+    ],
+    "problem": "Across the split metric and graviton horizons r_H < r_T, when can photons and gravitons share a common Hawking/KMS thermal period, and does any spinning quantum-loop black hole admit joint two-species KMS equilibrium?",
+    "formula_latex": "\\begin{aligned} \\mathcal{C}_*(d) &= M_g^2 - \\frac{11}{7680}\\,d^2 + \\mathcal{O}\\!\\left(\\frac{d^4}{M_g^2}\\right), \\qquad \\Omega_H - \\Omega_T = 6 c J_g\\int_{r_H}^{r_T}\\frac{\\Gamma(x(r))}{r^4}\\,dr, \\\\[6pt] \\ln\\!\\left(\\frac{1 + 1/n_T}{1 + 1/n_H}\\right) &= \\tau_* m(\\Omega_H - \\Omega_T) = \\frac{3\\pi m J_g d^2}{128 M_g^4} + \\mathcal{O}\\!\\left(\\frac{m J_g d^4}{M_g^6}\\right), \\qquad \\tau_* = \\frac{2\\pi}{c\\kappa_*}. \\end{aligned}",
+    "highlights": [
+      "Unique Spherical Equal-Temperature Curve & Large-Loop Phase Transition (PROVEN on Kerr & Schwarzschild): At J_g = 0, radial peeling surface gravities κ_H and κ_T coincide along a unique weak-loop curve C_*(d) = M_g² − (11/7680)d² + O(d⁴/M_g²) (verified to 75 digits while r_T − r_H = d²/(128 M_g) > 0 stays split), whereas for sufficiently large d/M_g equality disappears completely (κ_T < κ_H everywhere).",
+      "Rotating Joint-KMS Non-Equilibrium No-Go & 3π/128 Bose Mismatch (PROVEN on Kerr & Schwarzschild): Because Ω_H − Ω_T ≠ 0 on every split pair whenever J_g ≠ 0, no common Euclidean KMS parameters (τ, Ω) can simultaneously thermalize photons and gravitons on a spinning black hole—forcing an O(ℏ) Bose occupation mismatch 3π m J_g d² / (128 M_g⁴) even along C_*(d)."
+    ]
+  },
+  {
     "slug": "tier2-cherenkov-escape-protection-and-anomalous-doppler-excitation",
     "date": "2026-11-30",
     "title": "Tier 2 Step 2Y: Spherical Elastic Cherenkov Escape No-Go, O(|J_g|) Counterrotating Horizon Exception, and Gravitational Ginzburg–Frank Excitation",
