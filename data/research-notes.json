@@ -1,5 +1,26 @@
 [
   {
+    "slug": "tier3-reunited-counter-orbiting-clocks-and-two-ring-phase",
+    "date": "2026-11-30",
+    "title": "Tier 3 Step 3B: Reunited Counter-Orbiting Quantum Clocks, 14 M_g r³ = 15 C² Lap Crossover, and Classical-Null Two-Ring Interferometry",
+    "discord_thread_id": "1576870228883669002",
+    "branch_scope": "Kerr & Schwarzschild (PROVEN on native first-order slow-spin stationary sine-loop circular geodesics r > 3 M_g and J_g = 0 / d = 0 controls) · Infinite (UNTESTED pending expanding-host dictionary)",
+    "posture": "Banked active load-bearing theorems (IO_KERR_CIRCULAR_CLOCK_LAPS_REUNIONS_AND_CROSSOVER_2026_11_30, IO_KERR_COUNTER_ORBIT_RAMSEY_REUNION_AND_TWO_RING_PHASE_2026_11_30 [core, GR_TO_QM]) — neutral evidential direction, non-selector",
+    "keywords": [
+      "gravitomagnetic clock effect quantum gravity",
+      "counter orbiting quantum atomic clocks Kerr",
+      "two ring Ramsey clock interferometry black hole",
+      "loop quantum gravity circular geodesic reunion",
+      "broken 4 pi J over M clock radius invariance"
+    ],
+    "problem": "In classical slow Kerr, counter-orbiting circular clocks have an r-independent coordinate lap offset 4π J_g / (c M_g) and an r-normalizable reunion time. How does quantum-loop shear break this invariance and isolate a classical-null two-ring Ramsey phase?",
+    "formula_latex": "\\begin{aligned} \\Delta\\tau_j(r) &= \\frac{6\\pi j\\,J_g\\,\\Gamma(x(r))}{c\\,r\\sqrt{A(r) - \\tfrac{1}{2}r A'(r)}}, \\qquad W(r) = \\frac{r}{M_g}\\sqrt{1 - \\frac{3 M_g}{r}}, \\qquad P_{\\mathrm{meet}}(r) = \\frac{4\\mathcal{C}^2}{r^6} + \\frac{6\\mathcal{C}^4}{r^{10}(1 - 3 M_g/r)}, \\\\[6pt] W(r_2)\\Delta\\Phi_j(r_2) &- W(r_1)\\Delta\\Phi_j(r_1) \\simeq \\frac{6\\pi j\\,J_g\\,\\Delta E}{\\hbar\\,c M_g}\\,d^2\\big[P_{\\mathrm{meet}}(r_1) - P_{\\mathrm{meet}}(r_2)\\big] \\quad (r_2 > r_1 > 3 M_g). \\end{aligned}",
+    "highlights": [
+      "Actual Spacetime Reunion vs. Separate Coordinate Laps (PROVEN on Kerr & Schwarzschild): Separate 2π coordinate laps break classical 4π J_g/(c M_g) radius-independence with a sign crossover at 14 M_g r³ = 15 C² (for C > 3√(14/5) M_g²), whereas at the j-th actual spacetime reunion (Ω_+ − Ω_−)t_j = 2π j, Si(2x) cancels out completely to give Δτ_j = 6π j J_g Γ / (c r √D) exact in loop length!",
+      "Classical-Null Two-Ring Quantum Clock Phase (PROVEN on Kerr & Schwarzschild): Weighting reunited two-level Ramsey phases 4⟨σ_+^(+) ⊗ σ_−^(−)⟩ = e^(i ΔΦ_j) across two orbits r_2 > r_1 > 3 M_g by W(r) = (r/M_g)√(1 − 3 M_g/r) cancels slow classical Kerr identically while Q_meet = Γ√(D_0/D) increases strictly with r to all loop orders (verified to 75 digits)."
+    ]
+  },
+  {
     "slug": "tier3-dirac-spin-vorticity-screening-and-equatorial-reversal",
     "date": "2026-11-30",
     "title": "Tier 3 Step 3A: Static-Frame Spin-1/2 Dirac Lense–Thirring 28/3 Screening and the Horizonless Equatorial Spin-Reversal Circle",
