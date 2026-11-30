@@ -70,7 +70,7 @@ The public Evidence Monitor has three separate layers: (1) Directional Assessmen
 - Retained 35-paper crossing inventory: https://dfife.github.io/data/crossings.json
 - Historical IO Framework Scorecard: https://dfife.github.io/scorecard.html
 - Ask IO public page: https://dfife.github.io/ask.html
-- Open research notes and novel formulas (provisional, linked to Discord threads): https://dfife.github.io/research-notes.html
+- Open research notes and working derivations (provisional, linked to Discord threads): https://dfife.github.io/research-notes.html
 - Plain-language glossary: https://dfife.github.io/glossary.html
 - Papers and exact paper URLs: https://dfife.github.io/papers.html
 - Calculator: https://dfife.github.io/calculator.html
