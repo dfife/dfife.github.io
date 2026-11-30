@@ -1,5 +1,26 @@
 [
   {
+    "slug": "slow-spin-kerr-nucleosynthesis-bound-and-enclosed-bounce",
+    "date": "2026-11-30",
+    "title": "Ultra-Slow Spin Ceiling, Uniform Radiation Bounce, and Sky Indistinguishability in an Enclosed Kerr Interior",
+    "discord_thread_id": "1540815878399070339",
+    "branch_scope": "Applies to the enclosed spinning (Kerr) and zero-spin (Schwarzschild) black-hole interior models; global parent-horizon matching across the full lifecycle remains open.",
+    "posture": "Conditional model bound and bounce check · Open for critique · Does not select one universe model over another",
+    "keywords": [
+      "universe mass black hole slow spin",
+      "primordial nucleosynthesis rotational shear bound",
+      "loop quantum gravity enclosed interior bounce",
+      "off-center cosmic microwave background polarization rotation",
+      "Schwarzschild Kerr observational indistinguishability"
+    ],
+    "problem": "If our universe is an enclosed interior inside a universe-mass spinning black hole (M ≈ 4.5 × 10⁵³ kg) whose bounce is a moment in interior cosmic time, how much bulk spin can our observable volume carry without spoiling primordial nucleosynthesis or Cosmic Microwave Background smoothness, and does a slow-spin bounce expand uniformly?",
+    "formula_latex": "\\begin{aligned} \\langle S_{ij}S^{ij}\\rangle_{S^2} &\\ge \\frac{12\\,J_{\\mathrm{can}}^2}{Q_\\eta\\,R^6} \\;\\Longrightarrow\\; |f_J a_*| \\lesssim 1.04\\times 10^{-11} \\;(\\text{BBN}), \\quad 2.41\\times 10^{-9} \\;(\\text{CMB}), \\\\[6pt] \\sin^2 x &= \\nu^2\\!\\left[\\ell^2\\big({}^{(3)}R - 16\\pi E\\big) + \\frac{3}{2}\\sin^2(\\ell b)\\right], \\quad \\frac{c_{T,\\min}^2}{c^2} \\ge \\cos(2x) > 0, \\\\[6pt] \\frac{\\Delta T}{T} &= \\frac{L_\\phi}{P_0}\\!\\left[\\varpi_e - \\varpi_o - \\int_{\\eta_e}^{\\eta_o} \\partial_r\\Omega\\,q^r\\,d\\eta\\right], \\qquad \\frac{L_\\phi}{P_0} = -\\hat{\\mathbf{J}}\\cdot(\\mathbf{x}_o\\times\\hat{\\mathbf{n}}). \\end{aligned}",
+    "highlights": [
+      "Ultra-Slow Bulk Spin Ceiling Matches Multi-Directional Assembly: On any axisymmetric sphere of area radius R and shape factor Q_η enclosing canonical spin J_can = f_J M_g² a_*, rotational frame-dragging shear scales as R⁻⁶ while radiation scales as R⁻⁴. Under standard expansion-rate tolerances, preserving primordial nucleosynthesis bounds |f_J a_*| below roughly 1.04 × 10⁻¹¹—the natural random-walk spin scale (~10⁻¹¹ to 10⁻⁹) of a 2.26 × 10²³-solar-mass black hole assembled from many uncorrelated directions.",
+      "Uniform Bounce and Sky Indistinguishability From Schwarzschild: Inside that radiation-dominated slow-spin window (and in the exact zero-spin 90:10 radiation-and-baryon limit, where c_s² = 4c²/13 at the turn), all spatial directions expand together across the Loop Quantum Gravity bounce with positive wave speeds and conserved spin handedness. At |f_J a_*| = 1.04 × 10⁻¹¹, off-center sky polarization twist (~18 nrad) and temperature quadrupole (~3–6 × 10⁻⁹) sit orders of magnitude below satellite noise and cosmic variance; spin confined entirely to an unseen outer collar remains a separate underdetermined boundary case."
+    ]
+  },
+  {
     "slug": "tier2-cherenkov-escape-protection-and-anomalous-doppler-excitation",
     "date": "2026-11-30",
     "title": "Spherical Elastic Cherenkov Exclusion, O(|J_g|) Counterrotating Layer, and Two-Level Recoil Kinematics in a Split-Horizon Shell",
@@ -65,7 +86,7 @@
   {
     "slug": "tier2-sin4-graviton-birefringence-and-struve-cap-bounce",
     "date": "2026-11-29",
-    "title": "Off-Axis sin⁴ϑ Tensor Birefringence in a Flat Bianchi I Comparator and Struve-Function Cap Shear Average",
+    "title": "Off-Axis sin⁴ϑ Tensor Birefringence in a Flat Bianchi I Model and Struve-Function Cap Shear Average",
     "discord_thread_id": "1576782382390972449",
     "branch_scope": "Wave-polarization run proven only in an idealized flat, edgeless shearing universe; curved spinning (Kerr) interior evolution remains open.",
     "posture": "Simplified flat-box calculation · Open for critique · Not yet a bounded black-hole prediction",
