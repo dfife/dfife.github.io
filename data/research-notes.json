@@ -1,5 +1,26 @@
 [
   {
+    "slug": "tier2-sin4-graviton-birefringence-and-struve-cap-bounce",
+    "date": "2026-11-29",
+    "title": "Tier 2 Step 2J: Off-Axis sin⁴ϑ Graviton Polarization Birefringence (94.9% Linear Polarization) and Struve-Function Cap Bounce Capacity",
+    "discord_thread_id": "1576782382390972449",
+    "branch_scope": "Kerr & Schwarzschild (PROVEN on exact Struve-function cap sine average and < 3/8 capacity bound; self-consistent curved cap bounce UNTESTED) · Infinite (PROVEN on off-axis spin-2 birefringence speeds and equatorial quantum polarization transfer)",
+    "posture": "Banked active load-bearing theorems (IO_KERR_EQUATORIAL_CAP_SINE_AVERAGE_AND_FIRST_LOBE_CAPACITY_2026_11_29, IO_KERR_OFF_AXIS_SINE_SHEAR_TENSOR_SYMBOL_AND_EQUATORIAL_QUANTUM_TRANSFER_2026_11_29 [core, GR_TO_QM]) — neutral evidential direction, non-selector",
+    "keywords": [
+      "quantum graviton polarization birefringence",
+      "primordial gravitational wave linear polarization bounce",
+      "Struve function rotating cap shear average",
+      "anisotropic loop bounce tensor speeds",
+      "equatorial spin 2 radiation coupling"
+    ],
+    "problem": "How much does spatial variation of rotational shear across a 3-sphere cap shift the nonlinear bounce threshold, and do gravitational waves crossing a spinning bounce off-axis emerge polarized?",
+    "formula_latex": "\\begin{aligned} \\mathcal{S}_p(\\Xi) &= \\frac{2}{3\\nu^2 F_2(p)}\\int_0^p \\sin^2\\chi\\,\\frac{\\pi}{4}\\mathbf{H}_1\\!\\big(2\\Xi q(\\chi)\\big)\\,d\\chi < \\frac{1}{4\\nu^2}, \\\\[6pt] \\frac{c_\\times^2}{c^2} &= g(\\theta), \\qquad \\frac{c_+^2}{c^2} = g(\\theta) + \\frac{3}{4}\\big[\\cos(2\\theta) - g(\\theta)\\big]\\sin^4\\vartheta, \\qquad \\mathcal{P}_{\\mathrm{GW}} = 0.949153. \\end{aligned}",
+    "highlights": [
+      "Struve-Function Cap Capacity & 2% Temperature Stability (PROVEN on Kerr & Schwarzschild): Integrating sin²(Ξ q(χ) sin ϑ) over the rigid-circulation dust cap yields the Struve kernel (π/4) H_1(2Ξ q(χ)), certifying a peak 0.359755 < 3/8 (requiring ν ≤ 0.489731 for a pure-shear turn) while shifting the ν = 0.4 bounce temperature by only +2.05% (T_b / T_{b,RMS} = 1.020518).",
+      "Core GR → QM sin⁴ϑ Graviton Polarization Birefringence (PROVEN on Infinite axisymmetric branch): Enforcing the shift and elliptic constraints splits + and × graviton speeds by (3/4)[cos(2θ) − g(θ)] sin⁴ϑ (staying positive past π/4 up to tan(2θ) = −6θ at θ = 0.87908208), amplifying equatorial + gravitons 38× over × gravitons across the bounce (94.9% linear polarization, P_GW = 0.949153)!"
+    ]
+  },
+  {
     "slug": "tier2-cap-spin-to-shear-and-endpoint-graviton-pump",
     "date": "2026-11-29",
     "title": "Tier 2 Step 2I: Rotating Cap Spin-to-Shear Law (α = 1.9449) and Universal −9π²/32 Endpoint Graviton Bounce Pump",
