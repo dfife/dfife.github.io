@@ -1,5 +1,26 @@
 [
   {
+    "slug": "tier2-photon-graviton-arrival-race-and-flyby-noncancellation",
+    "date": "2026-11-30",
+    "title": "Tier 2 Step 2T: Common-Endpoint O(ℏ) Photon–Graviton Arrival Race, Mirror Delay, and 3072/385 Waterfall Flyby Non-Cancellation",
+    "discord_thread_id": "1576825561546883173",
+    "branch_scope": "Kerr & Schwarzschild (PROVEN on native first-order slow-spin stationary sine-loop exterior equatorial weak-loop rays and J_g = 0 Schwarzschild control) · Infinite (UNTESTED pending expanding-host endpoint dictionary)",
+    "posture": "Banked active load-bearing theorems (IO_KERR_FIXED_ENDPOINT_TENSOR_FERMAT_AND_FLYBY_PARITY_2026_11_29, IO_KERR_COMMON_ENDPOINT_GRAVITON_PHASE_AND_MIRROR_DELAY_2026_11_29 [core, GR_TO_QM]) — neutral evidential direction, non-selector",
+    "keywords": [
+      "photon vs graviton arrival time delay",
+      "multi messenger quantum gravity black hole flyby",
+      "prograde retrograde graviton mirror delay",
+      "Painleve Gullstrand radial flow Fermat parity",
+      "hbar canceling graviton eikonal phase"
+    ],
+    "problem": "In a race from a common emitter past a spinning quantum-loop black hole to a distant telescope, who wins between light and gravitational waves, and does a symmetric flyby cancel the spin-dependent shear-tilt delay?",
+    "formula_latex": "\\begin{aligned} n_r\\big|_{\\mathrm{turn}} &= \\frac{u}{N} > 0 \\implies \\Delta T_{\\mathrm{tilt}}^{\\mathrm{flyby}} = \\frac{3072}{385}\\,\\frac{d^2\\mathcal{C}^2 J_g\\,\\mathrm{sgn}(b)}{c\\,|b|^7}, \\\\[6pt] \\Delta\\Phi_{\\mathrm{end}} &= \\omega\\,\\Delta T, \\qquad d^2 = \\nu^2\\sqrt{3}\\pi\\gamma_{\\mathrm{BI}}^3\\frac{\\hbar G}{c^3}, \\qquad \\Delta T_{\\mathrm{mirror}} = \\frac{3\\,d^2\\,\\mathcal{C}\\,J_g\\,|b|^3}{c}\\big(r_e^{-8} - r_o^{-8}\\big). \\end{aligned}",
+    "highlights": [
+      "Waterfall Flyby Non-Cancellation (PROVEN on Kerr & Schwarzschild): Because the preferred clock slice flows inward (u = C/r²), even at coordinate pericenter dr/dt = 0 a skimming ray swims outward against the waterfall (n_r = u/N > 0), preventing inbound and outbound legs from canceling the chiral shear-tilt delay (leaving the exact 3072/385 |b|⁻⁷ flyby witness!).",
+      "Core GR → QM O(ℏ) Arrival Lag & Mirror Asymmetry (PROVEN on Kerr & Schwarzschild): Photons strictly beat both graviton polarizations between common stationary endpoints by an O(ℏ) time lag (whose eikonal phase ΔΦ_end = ω ΔT is O(ℏ⁰) at fixed quantum energy E = ℏω!), with outward prograde-minus-retrograde mirror asymmetry 3 d² C J_g |b|³ (r_e⁻⁸ − r_o⁻⁸)/c!"
+    ]
+  },
+  {
     "slug": "tier2-radius-independent-shear-tilt-and-spiral-graviton-gap",
     "date": "2026-11-29",
     "title": "Tier 2 Step 2S: Radius-Independent Shear-Axis Tilt, 60° Spiral Graviton Rest-Frame Asymmetry, and 2.11437 Oscillator Supremum",
