@@ -1,5 +1,26 @@
 [
   {
+    "slug": "tier2-cherenkov-escape-protection-and-anomalous-doppler-excitation",
+    "date": "2026-11-30",
+    "title": "Tier 2 Step 2Y: Spherical Elastic Cherenkov Escape No-Go, O(|J_g|) Counterrotating Horizon Exception, and Gravitational Ginzburg–Frank Excitation",
+    "discord_thread_id": "1576854081698533428",
+    "branch_scope": "Kerr & Schwarzschild (PROVEN on native first-order slow-spin stationary sine-loop split-horizon shells r_H < r < r_T and J_g = 0 / d = 0 controls) · Infinite (UNTESTED pending expanding-host dictionary)",
+    "posture": "Banked active load-bearing theorems (IO_KERR_SPLIT_HORIZON_SPHERICAL_ELASTIC_EXCLUSION_AND_AXIAL_EXCEPTION_2026_11_30, IO_KERR_TENSOR_SHELL_ANOMALOUS_DOPPLER_AND_BOHR_GAP_SPLITTING_2026_11_30 [core, GR_TO_QM]) — neutral evidential direction, non-selector",
+    "keywords": [
+      "gravitational Ginzburg Frank anomalous Doppler effect",
+      "quantum gravity Cherenkov perpetual motion protection",
+      "split horizon graviton ergoshell negative Killing energy",
+      "Unruh DeWitt Bohr gap graviton birefringence",
+      "rotating black hole Cherenkov counterrotating layer"
+    ],
+    "problem": "Inside the split-horizon shell r_H < r < r_T where light escapes while gravitons are trapped, negative-Killing-energy gravitons exist even at zero spin. Can structureless particles elastically mine free energy, and how do two-level quantum atoms respond?",
+    "formula_latex": "\\begin{aligned} E_{\\mathrm{GW}} &= c q\\big(N w_s - U n_1 + \\omega_\\ell r\\sin\\vartheta\\,n_3\\big) < 0, \\qquad S = \\mathbf{P}_f\\cdot\\mathbf{n} - P_f^0 w_s, \\\\[6pt] (m_e^2 - m_g^2)c^2 &= 2 q S + (1 - w_s^2)q^2 > 0, \\qquad \\delta_+ - \\delta_\\times = (w_\\times - w_+)\\big[2 q P_f^0 + (w_\\times + w_+)q^2\\big]. \\end{aligned}",
+    "highlights": [
+      "Spherical Elastic Protection vs. O(|J_g|) Rotating Exception (PROVEN on Kerr & Schwarzschild): At J_g = 0, clearing the exterior 3 M_g barrier forces S > 0 across all escaping geodesics and all E_GW ≤ 0 directions, excluding equal-mass (m_f = m_i) Cherenkov escape boosts. For any nonzero spin J_g ≠ 0, counterrotating emission in a thin layer 0 < r − r_H = O(|J_g|) (where ∂_t is still timelike!) achieves S < 0 and E_GW/q → −|ω_ℓ(r_H)| r_H √(1 − Γ_H) < 0.",
+      "Quantum Gravitational Ginzburg–Frank Excitation (PROVEN on Kerr & Schwarzschild): Because S > 0, an outward two-level quantum probe (ℏω₀ = (m_e − m_g)c² > 0) admits upward |g⟩ → |e⟩ excitation while emitting a negative-Killing-energy graviton, escaping with E_f − E_i = −E_GW > 0 and polarization/spin-split resonance δ_+ − δ_× > 0 (verified to 90-digit precision)."
+    ]
+  },
+  {
     "slug": "tier2-quantum-polarizing-beam-splitter-and-transparency-crossing",
     "date": "2026-11-30",
     "title": "Tier 2 Step 2X: Unitary Quantum Polarizing Beam-Splitter S-Matrix, Polar Frequency Invariance, and the (m, k, ℏ)-Canceling Transparency Crossing",
