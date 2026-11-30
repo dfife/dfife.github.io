@@ -1,5 +1,26 @@
 [
   {
+    "slug": "tier2-cap-spin-to-shear-and-endpoint-graviton-pump",
+    "date": "2026-11-29",
+    "title": "Tier 2 Step 2I: Rotating Cap Spin-to-Shear Law (α = 1.9449) and Universal −9π²/32 Endpoint Graviton Bounce Pump",
+    "discord_thread_id": "1576777550695370982",
+    "branch_scope": "Kerr & Schwarzschild (PROVEN on first-order slow-rotating cap axial RMS shear and upper-turn constraints; matched nonlinear rotating bounce UNTESTED) · Infinite (PROVEN on axis-aligned homogeneous spin-2 endpoint bounce transfer)",
+    "posture": "Banked active load-bearing theorems (IO_KERR_CAP_AXIAL_RMS_SHEAR_AND_UPPER_TURN_CONSTRAINTS_2026_11_29, IO_KERR_SINE_SHEAR_ENDPOINT_ALIGNED_TENSOR_PUMP_AND_TRANSFER_2026_11_29 [core, GR_TO_QM]) — neutral evidential direction, non-selector",
+    "keywords": [
+      "rotating dust cap frame dragging shear",
+      "anisotropic loop bounce graviton pump",
+      "quantum graviton bounce Bogoliubov occupation",
+      "sine shear critical endpoint tensor mode",
+      "Kerr slow rotation canonical shear"
+    ],
+    "problem": "How much bulk rotational shear does differential frame dragging generate inside a rigidly circulating dust cap, and does the vanishing mean bounce acceleration at the ν = √(2/3) sine-shear endpoint turn off quantum graviton excitation?",
+    "formula_latex": "\\begin{aligned} a^3\\sqrt{\\langle\\sigma_{ij}^{\\mathrm{axial}}\\sigma_{\\mathrm{axial}}^{ij}\\rangle} &= \\alpha[j]\\,|\\mathcal{J}(p)|, \\qquad \\alpha_{\\mathrm{eq}} = 1.94490553, \\\\[6pt] \\ell^2 P_b = \\ell^2\\cdot 3\\theta_b\\cot(2\\theta_b)\\frac{\\ddot{a}_b}{c^2 a_b} &\\xrightarrow{\\;\\nu\\to\\sqrt{2/3}\\;} -\\frac{9\\pi^2}{32}, \\qquad q_{xx} + \\left[\\Lambda^2\\cosh x - \\frac{1}{4} + \\frac{3}{4}\\operatorname{sech}^2 x\\right]q = 0. \\end{aligned}",
+    "highlights": [
+      "First-Order Cap Spin-to-Shear Coefficient (PROVEN on Kerr & Schwarzschild): Even when dust circulates rigidly, differential relativistic frame dragging produces nonzero bulk axial shear with exact equatorial RMS factor α_eq = 1.94490553 (whereas a constant shift carries zero bulk charge), while strict concavity of sin²(θ) proves nonuniform shear cannot be replaced naively by its RMS inside the nonlinear bounce law.",
+      "Core GR → QM Universal −9π²/32 Endpoint Graviton Pump (PROVEN on Infinite axisymmetric branch): At ν = √(2/3), the mean bounce acceleration scale ℏ√(ä_b/a_b) drops to 12.23 k_B T_b ∝ U_b^{1/4}, yet the shear-dressed graviton kinetic weight g_T = sin(2θ)/(2θ) supplies cot(2θ_b) ∝ −U_b^{-1/2}, canceling √U_b to yield the universal stabilizing turn gap ℓ² P_b → −9π²/32 and finite occupation |β|² = 0.0327246!"
+    ]
+  },
+  {
     "slug": "tier2-shear-bounce-crossover-area-gap-goldilocks-temperature",
     "date": "2026-11-29",
     "title": "Tier 2 Step 2H: First-Lobe Shear–Thermal Crossover and Area-Gap Goldilocks Bounce Temperature Law",
