@@ -1,5 +1,26 @@
 [
   {
+    "slug": "tier2-quantum-polarizing-beam-splitter-and-transparency-crossing",
+    "date": "2026-11-30",
+    "title": "Tier 2 Step 2X: Unitary Quantum Polarizing Beam-Splitter S-Matrix, Polar Frequency Invariance, and the (m, k, ℏ)-Canceling Transparency Crossing",
+    "discord_thread_id": "1576846116161323078",
+    "branch_scope": "Kerr & Schwarzschild (PROVEN on native first-order slow-spin stationary sine-loop local quadratic equatorial saddles and J_g = 0 / d = 0 controls) · Infinite (UNTESTED pending expanding-host scattering dictionary)",
+    "posture": "Banked active load-bearing theorems (IO_KERR_POLAR_SADDLE_FREQUENCY_AND_SPIN_STATIONARY_LYAPUNOV_2026_11_30, IO_KERR_QUADRATIC_POLARIZING_SCATTERING_AND_TRANSPARENCY_CROSSING_2026_11_30 [core, GR_TO_QM]) — neutral evidential direction, non-selector",
+    "keywords": [
+      "quantum black hole polarizing beam splitter",
+      "Hill Wheeler barrier tunneling graviton polarization",
+      "inverted harmonic oscillator black hole S-matrix",
+      "gravitational wave greybody transparency crossing",
+      "Kerr Lyapunov exponent zero linear spin"
+    ],
+    "problem": "How does quantum barrier tunneling across the split |+⟩ and |×⟩ equatorial capture saddles sort unpolarized gravitational waves, and is there a frequency where both polarizations transmit equally?",
+    "formula_latex": "\\begin{aligned} \\mathcal{P}_{\\mathrm{trans}}(\\bar{\\omega}) &= -\\mathcal{P}_{\\mathrm{refl}}(\\bar{\\omega}) \\simeq \\tanh\\!\\left[\\frac{\\pi\\,\\Delta_\\omega}{2 c\\lambda_0}\\right], \\qquad \\frac{\\Delta_\\omega}{c d^2} = \\big(|m| + k + \\tfrac{1}{2}\\big)\\frac{\\sqrt{3}\\,\\mathcal{C}^2}{81 M_g^3 Q} + |m|\\sigma J_g\\,\\frac{4\\mathcal{C}^2(\\mathcal{C}^2 + 108 M_g^4)}{243 M_g^5 Q^2}, \\\\[6pt] \\frac{\\omega_*}{\\bar{\\omega}} &= \\frac{(z + 135)(27 - 2z)}{3(9 - z)(z + 108)}, \\qquad z = \\frac{\\mathcal{C}^2}{M_g^4}, \\qquad Q = \\mathcal{C}^2 + 27 M_g^4. \\end{aligned}",
+    "highlights": [
+      "Unitary Polarizing Beam-Splitter & Prograde Enhancement (PROVEN on Kerr & Schwarzschild): On the equatorial saddle, the transverse polar frequency obeys μ_s = Ω_s(0) + O(J_g²) even unexpanded in the Sine-Integral, and classical λ_GR has zero linear spin derivative. Two-port inverted-oscillator scattering splits unpolarized midpoint flux into opposite transmitted (|+⟩-excess) and reflected (|×⟩-excess) linear polarization, strictly stronger on the prograde branch.",
+      "Exact (m, k, ℏ)-Canceling Local Transparency Crossing (PROVEN on Kerr & Schwarzschild): Within the quantized quadratic barrier model at J_g = 0, (|m| + k + 1/2) and d² ∝ ℏ cancel identically in T_+(ω_*) = T_×(ω_*), placing the equal-transmission crossing above the peak for 0 < C²/M_g⁴ < 9 (→ 5/4 as C → 0), absent on ω > 0 for 9 ≤ C²/M_g⁴ ≤ 27/2, and in the positive sub-barrier regime for C²/M_g⁴ > 27/2."
+    ]
+  },
+  {
     "slug": "tier2-triple-capture-bullseye-and-eikonal-ringdown-doublet",
     "date": "2026-11-30",
     "title": "Tier 2 Step 2W: Concentric Triple Capture Bullseye, Broken Principal Isospectrality, and the C = 3 M_g² Ringdown Damping Crossover",
