@@ -1,5 +1,26 @@
 [
   {
+    "slug": "tier2-loop-quadrupole-hair-interval-proof-central-cancellation",
+    "date": "2026-11-29",
+    "title": "Tier 2 Step 2D: Computer-Assisted Interval Proof of Loop Black-Hole Quadrupole Hair and Exact Central Frame-Dragging Cancellation",
+    "discord_thread_id": "1576754923150901343",
+    "branch_scope": "Kerr & Schwarzschild (PROVEN on stationary O(J²) finite-loop quadrupole freedom and first-order shared-clock central redshift cancellation; calibrated parent-to-sky transfer UNTESTED)",
+    "posture": "Banked active load-bearing theorems (IO_KERR_STATIONARY_ACMC_QUADRUPOLE_HAIR_FROM_CERTIFIED_TENSOR_LOG_2026_11_29, IO_KERR_SHARED_CLOCK_CENTRAL_SKY_CIRCULATION_AND_COVERAGE_2026_11_29) — neutral evidential direction, non-selector",
+    "keywords": [
+      "quantum loop black hole quadrupole hair",
+      "computer assisted interval proof Kerr no hair",
+      "frame dragging CMB redshift cancellation",
+      "closed S3 conformal light cone coverage",
+      "constant trace momentum black hole exterior"
+    ],
+    "problem": "Does horizon regularity in 4D finite-loop gravity fix a unique Kerr-like quadrupole moment Q_2, and how much of a rotating interior's spin survives frame-dragging cancellation along central CMB light rays?",
+    "formula_latex": "\\begin{aligned} Q_2 &= -\\lim_{r\\to\\infty} r^3 n_{l=2}(r) \\text{ free:} \\quad y_T(H_f)\\big|_{d/M=0.05} \\in (0.00020,\\,0.00024) \\neq 0, \\\\[6pt] L_\\phi &= k\\cdot\\partial_\\phi = 0 \\;\\Longrightarrow\\; \\delta^{(1)}(-k\\cdot u) \\equiv 0, \\qquad [\\partial_n N]_\\Sigma = -\\frac{4\\pi P R_\\Sigma}{\\sqrt{f_\\Sigma}}. \\end{aligned}",
+    "highlights": [
+      "Rigorous Interval Proof of Loop Quadrupole Hair (PROVEN on Kerr & Schwarzschild): Outward-rounded Arb interval arithmetic proves the fast-decaying clock/shear mode H_f has zero asymptotic quadrupole (Q_2 = 0) yet a strictly nonzero tensor-horizon logarithm in (0.00020, 0.00024), canceling the Weyl quadrupole mode's horizon logarithm and leaving Q_2 free until fixed by interior core boundary data!",
+      "Exact Central Frame-Dragging Cancellation & Rim Pressure/Coverage Guards: Central observer rays (L_φ = 0) experience identically zero first-order O(J) temperature shift as emitter rotation and frame-dragging cancel in −k·u, while smooth vacuum matching requires edge pressure P → 0 and causally covered comoving arc Δη < χ_rim."
+    ]
+  },
+  {
     "slug": "tier2-shared-clock-bounce-rim-graviton-photon-eikonal-split",
     "date": "2026-11-29",
     "title": "Tier 2 Step 2C: Shared-Clock Rotating Bounce Rim, O(J²) Tensor-Horizon Crossing, and Graviton–Photon Quantum Eikonal Residue",
