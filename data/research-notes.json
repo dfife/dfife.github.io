@@ -1,5 +1,26 @@
 [
   {
+    "slug": "tier2-matched-rim-quantum-clock-splitting-and-tolman-quadrupole",
+    "date": "2026-11-29",
+    "title": "Tier 2 Step 2L: Matched Dust–Vacuum Bounce Rim Lapse Quadrupole, Quantum-Clock Bohr Splitting, and Tolman Temperature Contrast",
+    "discord_thread_id": "1576792530803101769",
+    "branch_scope": "Kerr & Schwarzschild (PROVEN on small-spin matched dust–vacuum turn collar, positive rim lapse quadrupole n_2 > 0, and test quantum-clock splitting; finite-time worldtube evolution UNTESTED) · Infinite (UNTESTED pending noncompact outer boundary)",
+    "posture": "Banked active load-bearing theorems (IO_KERR_MATCHED_TURN_VACUUM_COLLAR_AND_LAPSE_QUADRUPOLE_2026_11_29, IO_KERR_MATCHED_RIM_QUANTUM_CLOCK_AND_CONDITIONAL_TOLMAN_2026_11_29 [core, GR_TO_QM]) — neutral evidential direction, non-selector",
+    "keywords": [
+      "matched rotating bounce rim lapse quadrupole",
+      "quantum clock gravitational redshift bounce",
+      "Tolman temperature quadrupole spinning bounce",
+      "dust vacuum C1 junction loop gravity",
+      "loop area gap atomic Bohr shift"
+    ],
+    "problem": "When a curved rotating dust cap joins smoothly onto an exterior black-hole vacuum collar at the bounce turn without an artificial boundary wall, how much does the clock rate vary from pole to equator, and how does it shift quantum atomic transitions?",
+    "formula_latex": "\\begin{aligned} N(\\Sigma,\\vartheta) &= N_0 + \\xi^2 n_2 P_2(\\cos\\vartheta) + \\mathcal{O}(\\xi^4), \\qquad \\xi = \\frac{3\\sqrt{2}\\,\\nu\\ell\\,G J_{\\mathrm{phys}}}{c^3 R^3}, \\qquad n_2\\!\\left(\\frac{\\pi}{2}\\right) = 0.125630, \\\\[6pt] \\hat{H}_t &= A(\\vartheta)\\,\\hat{H}_{\\mathrm{prop}}, \\qquad \\frac{\\Delta E_t(\\mathrm{pole}) - \\Delta E_t(\\mathrm{eq})}{\\hbar\\omega_0} = \\frac{3}{2}\\xi^2 n_2 + \\mathcal{O}(\\xi^4) > 0, \\qquad \\frac{T_{\\mathrm{prop,eq}}}{T_{\\mathrm{prop,pole}}} = \\frac{A_{\\mathrm{pole}}}{A_{\\mathrm{eq}}} > 1. \\end{aligned}",
+    "highlights": [
+      "Matched Interior–Vacuum Collar & Strictly Positive Rim Quadrupole (PROVEN on Kerr & Schwarzschild): Joining the curved S³ rotating dust cap smoothly (C¹ metric and lapse) onto an analytic constant-momentum vacuum collar proves strictly positive transmitted lapse and positive rim quadrupole coefficients n_2(π/3) = 0.119638 and n_2(π/2) = 0.125630.",
+      "Core GR → QM Quantum-Clock Bohr Splitting & Tolman Contrast (PROVEN on Kerr & Schwarzschild): Because ξ² ∝ ℓ² ∝ ℏ, coupling the matched metric clock factor A = N√(1 − v²/c²) into Ĥ_t = A Ĥ_prop shifts a quantum clock's slice-time Bohr gap between pole and equator by (3/2)ξ² n_2 ħω_0 ∝ ℏ² (with dust swirl reinforcing the equatorial slowdown) and raises the conditional Gibbs equatorial proper temperature above the polar value!"
+    ]
+  },
+  {
     "slug": "tier2-full-sky-graviton-polarization-and-positive-curved-cap-lapse",
     "date": "2026-11-29",
     "title": "Tier 2 Step 2K: Full-Sky Oblique Graviton Polarization Map (15° Sign Flip & −10/3 Speed Multipoles) and Curved-Cap Positive Bounce Clock",
