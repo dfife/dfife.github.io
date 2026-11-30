@@ -1,5 +1,26 @@
 [
   {
+    "slug": "tier2-closed-s3-coverage-sqrt14-quantum-bounce-quadrupole",
+    "date": "2026-11-29",
+    "title": "Tier 2 Step 2E: Closed-S³ CMB Coverage Threshold (a₀/a_max = 0.52504), Over-Hemisphere Rim, and √14 ℓ Quantum Bounce Quadrupole Threshold",
+    "discord_thread_id": "1576761035283628072",
+    "branch_scope": "Schwarzschild & Kerr (PROVEN on closed-S³ radiation turn oscillator algebra and shared-clock sub/over-hemisphere rim transfer; calibrated CMB state/spin UNTESTED)",
+    "posture": "Banked active load-bearing theorems (IO_KERR_CLOSED_CAP_SIGNED_DUST_RIM_TAPER_DATA_AND_SKY_TRANSFER_2026_11_29, IO_KERR_CLOSED_RADIATION_QUANTUM_TURN_THRESHOLDS_AND_SKY_STATE_FREEDOM_2026_11_29 [core, GR_TO_QM]) — neutral evidential direction, non-selector",
+    "keywords": [
+      "closed S3 CMB light cone coverage threshold",
+      "over hemisphere bag of gold black hole interior",
+      "closed S3 loop bounce quadrupole threshold",
+      "low CMB quadrupole antipodal suppression",
+      "spin 2 graviton bounce threshold sqrt 14"
+    ],
+    "problem": "When does a closed black-hole-interior 3-sphere causally contain the entire z ≈ 1100 → 0 CMB light cone, and how do discrete S³ curvature eigenvalues modify quantized scalar and graviton modes right at the bounce turn?",
+    "formula_latex": "\\begin{aligned} \\frac{a_0}{a_{\\max}} &\\le 0.52504188 \\implies \\Delta\\eta \\le \\frac{\\pi}{2}, \\qquad \\mathcal{P}_{n=2}(\\Delta\\eta) = \\frac{16\\sin^4(\\Delta\\eta)}{5\\pi}, \\\\[6pt] \\omega_{s,n,b}^2 &= \\frac{x_n^2 + 3(1 - B_b)x_n - 9 B_b^2}{3(x_n + 3 B_b)}, \\qquad \\omega_{t,2,b}^2 = 0 \\iff \\frac{a_b}{\\ell} = \\sqrt{14}. \\end{aligned}",
+    "highlights": [
+      "Closed-S³ CMB Coverage & Over-Hemisphere Rim: Sub-hemisphere caps (χ_rim ≤ π/2) causally cover z ≈ 1100 → 0 for a₀/a_max ≤ 0.52504188, while over-hemisphere extensions (π/2 < χ_rim < π) remain covered all the way to turnaround and transfer first-order axial spin across the equator without a thin shell.",
+      "Novel Core GR → QM Closed-S³ Bounce Quadrupole Thresholds: On a closed S³ constant-momentum radiation bounce, the lowest scalar quadrupole (n = 2) has ω_{s,2,b}² < 0 at every bounce radius despite positive curvature energy, the lowest spin-2 graviton quadrupole crosses zero at a_b/ℓ = √14, and geometric thin-slice projection 16 sin⁴(Δη)/(5π) suppresses n = 2 sky power 43,000× near turnaround!"
+    ]
+  },
+  {
     "slug": "tier2-loop-quadrupole-hair-interval-proof-central-cancellation",
     "date": "2026-11-29",
     "title": "Tier 2 Step 2D: Computer-Assisted Interval Proof of Loop Black-Hole Quadrupole Hair and Exact Central Frame-Dragging Cancellation",
