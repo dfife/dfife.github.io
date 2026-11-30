@@ -1,5 +1,26 @@
 [
   {
+    "slug": "tier2-radius-independent-shear-tilt-and-spiral-graviton-gap",
+    "date": "2026-11-29",
+    "title": "Tier 2 Step 2S: Radius-Independent Shear-Axis Tilt, 60° Spiral Graviton Rest-Frame Asymmetry, and 2.11437 Oscillator Supremum",
+    "discord_thread_id": "1576821648068321280",
+    "branch_scope": "Kerr & Schwarzschild (PROVEN on native first-order slow-spin stationary sine-loop exterior r > r_ang in the slice-normal ZAMO frame and J = 0 Schwarzschild control; finite-spin and global flight-time integrals UNTESTED) · Infinite (UNTESTED pending expanding host map)",
+    "posture": "Banked active load-bearing theorems (IO_KERR_SLICE_NORMAL_AXIAL_SHEAR_TILT_AND_DIRECTIONAL_CONTRAST_2026_11_29, IO_KERR_SLICE_NORMAL_SPIRAL_GRAVITON_OSCILLATOR_GAP_2026_11_29 [core, GR_TO_QM]) — neutral evidential direction, non-selector",
+    "keywords": [
+      "chiral spiraling graviton dispersion Kerr",
+      "ZAMO frame graviton directional asymmetry",
+      "radius independent quantum shear axis tilt",
+      "60 degree graviton birefringence peak",
+      "quantum graviton oscillator energy gap"
+    ],
+    "problem": "In a local rest frame drifting with a spinning black hole's whirlpool (ZAMO frame), co-orbiting and counter-orbiting light rays travel at the exact same speed c. Does quantum shear-axis tilting split co-spiraling from counter-spiraling gravitational waves even inside that local rest frame?",
+    "formula_latex": "\\begin{aligned} \\delta\\psi_{\\mathrm{tilt}} &= -\\frac{a_*}{\\tilde{c}}\\sin\\vartheta + \\mathcal{O}(a_*^2), \\qquad \\Delta g_+ = g_+(+n_\\phi) - g_+(-n_\\phi) = -\\frac{6a_*}{\\tilde{c}}\\,D\\sin\\vartheta\\,(1 - n_r^2)n_r n_\\phi, \\\\[6pt] \\Delta E_{\\mathrm{osc}} &= \\hbar c k_{\\mathrm{phys}}\\,\\frac{\\Delta g_+}{2\\sqrt{g_0}}, \\qquad \\sup_{r>r_{\\mathrm{ang}},\\,\\vartheta,\\,\\hat{\\mathbf{n}}}\\frac{|\\Delta E_{\\mathrm{osc}}^{(1)}|}{\\hbar c k_{\\mathrm{phys}}|a_*|/\\tilde{c}} = 2\\sqrt{2\\Gamma(r_{\\mathrm{ang}})} = 2.11437056875. \\end{aligned}",
+    "highlights": [
+      "Radius-Independent Shear-Axis Tilt & 60° Spiral Peak (PROVEN on Kerr & Schwarzschild): Because both axial frame-dragging shear and the spherical shear gap scale as r⁻³, r⁻³ cancels identically from δψ_tilt = −(a_*/c̃) sin ϑ! Flipping only n_φ splits g_+ by −(6a_*/c̃) D sin ϑ (1 − n_r²) n_r n_φ, peaking at 60° from radial (|n_r| = 1/2, |n_φ| = √3/2).",
+      "Core GR → QM Rest-Frame Spiral Graviton Gap & 2.11437 Supremum (PROVEN on Kerr & Schwarzschild): While photons and ×-gravitons have zero reflected-direction gap in the local slice-normal frame, +-graviton oscillators exhibit an O(ℏ² r⁻⁶) spin-odd energy gap whose exact cubic angular optimizer approaches 2√(2Γ(r_ang)) = 2.11437056875 per unit |a_*|/c̃!"
+    ]
+  },
+  {
     "slug": "tier2-photon-graviton-superradiant-threshold-splitting",
     "date": "2026-11-29",
     "title": "Tier 2 Step 2R: Species-Split Photon–Graviton Superradiant Rotational Window (3√3 π / 1024) on Slow-Rotating Sine-Loop Black Holes",
