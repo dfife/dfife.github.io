@@ -2,7 +2,7 @@
   {
     "slug": "tier2-cherenkov-escape-protection-and-anomalous-doppler-excitation",
     "date": "2026-11-30",
-    "title": "Spherical Elastic Cherenkov Escape No-Go, O(|J_g|) Counterrotating Horizon Exception, and Gravitational Ginzburg–Frank Excitation",
+    "title": "Spherical Elastic Cherenkov Exclusion, O(|J_g|) Counterrotating Layer, and Two-Level Recoil Kinematics in a Split-Horizon Shell",
     "discord_thread_id": "1576854081698533428",
     "branch_scope": "Kerr & Schwarzschild (PROVEN on native first-order slow-spin stationary sine-loop split-horizon shells r_H < r < r_T and J_g = 0 / d = 0 controls) · Infinite (UNTESTED pending expanding-host dictionary)",
     "posture": "Banked active load-bearing theorems (IO_KERR_SPLIT_HORIZON_SPHERICAL_ELASTIC_EXCLUSION_AND_AXIAL_EXCEPTION_2026_11_30, IO_KERR_TENSOR_SHELL_ANOMALOUS_DOPPLER_AND_BOHR_GAP_SPLITTING_2026_11_30 [core, GR_TO_QM]) — neutral evidential direction, non-selector",
@@ -13,17 +13,17 @@
       "Unruh DeWitt Bohr gap graviton birefringence",
       "rotating black hole Cherenkov counterrotating layer"
     ],
-    "problem": "Inside the split-horizon shell r_H < r < r_T where light escapes while gravitons are trapped, negative-Killing-energy gravitons exist even at zero spin. Can structureless particles elastically mine free energy, and how do two-level quantum atoms respond?",
+    "problem": "Within the stationary first-order slow-rotation sine-shear exterior model, negative-Killing-energy tensor modes exist inside the split-horizon shell r_H < r < r_T even at zero spin. Does local recoil kinematics permit elastic energy extraction by escaping test particles, and how does internal two-level excitation behave?",
     "formula_latex": "\\begin{aligned} E_{\\mathrm{GW}} &= c q\\big(N w_s - U n_1 + \\omega_\\ell r\\sin\\vartheta\\,n_3\\big) < 0, \\qquad S = \\mathbf{P}_f\\cdot\\mathbf{n} - P_f^0 w_s, \\\\[6pt] (m_e^2 - m_g^2)c^2 &= 2 q S + (1 - w_s^2)q^2 > 0, \\qquad \\delta_+ - \\delta_\\times = (w_\\times - w_+)\\big[2 q P_f^0 + (w_\\times + w_+)q^2\\big]. \\end{aligned}",
     "highlights": [
-      "Spherical Elastic Protection vs. O(|J_g|) Rotating Exception (PROVEN on Kerr & Schwarzschild): At J_g = 0, clearing the exterior 3 M_g barrier forces S > 0 across all escaping geodesics and all E_GW ≤ 0 directions, excluding equal-mass (m_f = m_i) Cherenkov escape boosts. For any nonzero spin J_g ≠ 0, counterrotating emission in a thin layer 0 < r − r_H = O(|J_g|) (where ∂_t is still timelike!) achieves S < 0 and E_GW/q → −|ω_ℓ(r_H)| r_H √(1 − Γ_H) < 0.",
-      "Quantum Gravitational Ginzburg–Frank Excitation (PROVEN on Kerr & Schwarzschild): Because S > 0, an outward two-level quantum probe (ℏω₀ = (m_e − m_g)c² > 0) admits upward |g⟩ → |e⟩ excitation while emitting a negative-Killing-energy graviton, escaping with E_f − E_i = −E_GW > 0 and polarization/spin-split resonance δ_+ − δ_× > 0 (verified to 90-digit precision)."
+      "Spherical Elastic Exclusion vs. O(|J_g|) Counterrotating Layer (conditional on the stationary effective exterior): At J_g = 0, clearing the exterior 3 M_g geodesic barrier enforces S > 0 across all escaping trajectories and all E_GW ≤ 0 wave directions, kinematically excluding equal-mass (m_f = m_i) Cherenkov escape. For J_g ≠ 0, counterrotating emission in a thin layer 0 < r − r_H = O(|J_g|) where ∂_t remains timelike achieves S < 0 with E_GW < 0.",
+      "Internal Two-Level Recoil Kinematics: Where S > 0, local four-momentum conservation for an outward two-level probe (ℏω₀ = (m_e − m_g)c² > 0) permits upward |g⟩ → |e⟩ internal transitions accompanied by negative-Killing-energy graviton emission (E_f − E_i = −E_GW > 0) and polarization-split threshold δ_+ − δ_× (kinematic threshold analysis; transition rates and backreaction are not computed)."
     ]
   },
   {
     "slug": "tier2-triple-capture-bullseye-and-eikonal-ringdown-doublet",
     "date": "2026-11-30",
-    "title": "Concentric Triple Capture Bullseye, Broken Principal Isospectrality, and the C = 3 M_g² Ringdown Damping Crossover",
+    "title": "Equatorial Critical Capture Ordering, Principal Eikonal Polarization Doublet, and C = 3 M_g² Lyapunov Crossover in the Sine-Shear Model",
     "discord_thread_id": "1576841306292879470",
     "branch_scope": "Kerr & Schwarzschild (PROVEN on native first-order slow-spin stationary sine-loop equatorial capture barriers and J_g = 0 / d = 0 controls) · Infinite (UNTESTED pending expanding-host trapping dictionary)",
     "posture": "Banked active load-bearing theorems (IO_KERR_EQUATORIAL_TRIPLE_CAPTURE_AND_RADIAL_INSTABILITY_2026_11_30, IO_KERR_EQUATORIAL_EIKONAL_DOUBLET_AND_QUADRATIC_BARRIER_2026_11_30 [core, GR_TO_QM]) — neutral evidential direction, non-selector",
@@ -34,17 +34,17 @@
       "Lyapunov exponent crossover quantum loop Kerr",
       "eikonal quadratic barrier quantization"
     ],
-    "problem": "In classical Schwarzschild and Kerr black holes, photons and both graviton polarizations share one critical capture boundary and identical eikonal ringdown pitch and decay rate (isospectrality). How does our spinning quantum-loop black hole split its capture rim and eikonal ringdown spectrum?",
+    "problem": "In classical Schwarzschild and Kerr geometries, photons and both gravitational-wave polarizations share one equatorial capture threshold and isospectral eikonal barrier poles. How are equatorial capture impact parameters and principal quadratic-barrier frequencies modified in the stationary first-order slow-spin sine-shear effective model?",
     "formula_latex": "\\begin{aligned} B_\\gamma &< B_\\times < B_+, \\qquad Q = \\mathcal{C}^2 + 27 M_g^4, \\qquad \\frac{\\lambda_+^2 - \\lambda_\\times^2}{d^2}\\Bigg|_{J_g=0} = \\frac{2\\mathcal{C}^2(9 M_g^4 - \\mathcal{C}^2)(\\mathcal{C}^2 + 108 M_g^4)}{81 M_g^4 Q^3}, \\\\[6pt] \\Delta\\omega_{m,\\times-+} &= c|m|d^2\\!\\left[\\frac{\\sqrt{3}\\,\\mathcal{C}^2}{81 M_g^3 Q} + \\sigma J_g\\,\\frac{4\\mathcal{C}^2(\\mathcal{C}^2 + 108 M_g^4)}{243 M_g^5 Q^2}\\right], \\qquad \\omega_s^{\\mathrm{quad}} = c\\!\\left[|m|\\Omega_s + \\mu_s\\!\\left(k + \\tfrac{1}{2}\\right) - i\\lambda_s\\!\\left(n + \\tfrac{1}{2}\\right)\\right]. \\end{aligned}",
     "highlights": [
-      "Three Capture Thresholds & C = 3 M_g² Lyapunov Crossover (PROVEN on Kerr & Schwarzschild): On the healthy sine-loop exterior, critical equatorial capture impacts satisfy B_γ < B_× < B_+ on both prograde and retrograde branches—creating a polarizing capture rim B_× < |b| < B_+ that absorbs |+⟩ while reflecting |×⟩—while the zero-spin radial instability difference λ_+² − λ_×² flips sign at C = 3 M_g².",
-      "Spin-Asymmetric O(ℏ²) Eikonal Ringdown Beat Doublet (PROVEN on Kerr & Schwarzschild): Outgoing quantization of the local quadratic principal barrier splits |×⟩ above |+⟩ for all C > 0 (saturating at √3 d² / (81 M_g³) at large C because circularly orbiting gravitons swim outward against the radial river shift with n_r > 0), with the prograde beat faster than the retrograde beat."
+      "Ordered Capture Thresholds & C = 3 M_g² Lyapunov Crossover (conditional on the stationary exterior r > r_ang): Critical equatorial impact parameters satisfy B_γ < B_× < B_+ on both prograde and retrograde branches, and the zero-spin radial instability difference λ_+² − λ_×² reverses sign at C = 3 M_g².",
+      "Principal Eikonal Polarization Splitting: Local quadratic-barrier quantization splits × above + by an O(d²) frequency increment Δω_{m,×−+} for C > 0 (approaching √3 d²/(81 M_g³) per unit |m|c at large C in the weak-loop expansion), with larger splitting on the prograde branch than the retrograde branch. Full finite-frequency wave scattering remains open."
     ]
   },
   {
     "slug": "tier2-first-lobe-graviton-shield-cutoff-and-bounce-scale-ratio",
     "date": "2026-11-29",
-    "title": "Unique First-Lobe Graviton Horizon, 1,107 km All-Angle Kinetic Shield Cutoff, and Mass/ℏ-Canceling Bounce Ratio",
+    "title": "First-Lobe Tensor Horizon Uniqueness, All-Direction Kinetic Positivity Cutoff, and Homogeneous Scale Comparison",
     "discord_thread_id": "1576815332453130294",
     "branch_scope": "Schwarzschild (PROVEN on classical d = 0 horizon control and conditionally proved on the stationary finite-loop first-lobe exterior) · Kerr & Infinite (UNTESTED pending native rotating characteristic and noncompact host maps)",
     "posture": "Banked active load-bearing theorems (IO_KERR_FIRST_LOBE_TENSOR_HORIZON_UNIQUENESS_AND_ANGULAR_CUTOFF_2026_11_29 [core, GR_TO_QM], IO_KERR_FIRST_LOBE_BOUNCE_AND_TENSOR_CUTOFF_SCALE_RATIO_2026_11_29) — neutral evidential direction, non-selector",
@@ -55,17 +55,17 @@
       "loop quantum gravity spin 2 kinetic positivity",
       "Russian doll inner graviton horizons excised"
     ],
-    "problem": "An empty quantum-loop black hole extended to r → 0 develops infinitely many inner graviton horizons and negative-kinetic ghost shells. What minimum core cutoff radius keeps spin-2 gravitons healthy in every direction, and how does it compare to our spinning bounce radius?",
-    "formula_latex": "\\begin{aligned} r_{\\mathrm{ang}} &= \\left(\\frac{\\sqrt{6}\\,\\mathcal{C}\\nu\\ell}{x_{\\mathrm{ang}}}\\right)^{1/3} = 1.21347309\\,r_{\\Gamma=0} \\simeq 1{,}107.4\\,\\mathrm{km}, \\qquad \\tan(2x_{\\mathrm{ang}}) = -6x_{\\mathrm{ang}}, \\\\[6pt] \\hat{H}_{\\lambda} &= \\frac{c}{2}\\Big(g_\\lambda\\,\\hat{p}^2 + k_{\\mathrm{phys}}^2\\,\\hat{q}^2\\Big), \\qquad \\frac{R_b}{r_{\\mathrm{ang}}} = \\left(\\frac{x_{\\mathrm{ang}}\\,s}{\\sqrt{6}\\,\\tilde{c}\\,\\theta_b}\\right)^{1/3} \\quad (M\\text{ and }\\hbar\\text{ cancel!}). \\end{aligned}",
+    "problem": "Extending the stationary spherical sine-shear vacuum expression to r → 0 produces infinitely many sign changes in the high-frequency tensor kinetic weight. What minimum cutoff radius r_ang preserves all-direction spin-2 kinetic positivity on the stationary exterior branch?",
+    "formula_latex": "\\begin{aligned} r_{\\mathrm{ang}} &= \\left(\\frac{\\sqrt{6}\\,\\mathcal{C}\\nu\\ell}{x_{\\mathrm{ang}}}\\right)^{1/3} = 1.21347309\\,r_{\\Gamma=0}, \\qquad \\tan(2x_{\\mathrm{ang}}) = -6x_{\\mathrm{ang}}, \\\\[6pt] \\hat{H}_{\\lambda} &= \\frac{c}{2}\\Big(g_\\lambda\\,\\hat{p}^2 + k_{\\mathrm{phys}}^2\\,\\hat{q}^2\\Big), \\qquad \\frac{R_b}{r_{\\mathrm{ang}}} = \\left(\\frac{x_{\\mathrm{ang}}\\,s}{\\sqrt{6}\\,\\tilde{c}\\,\\theta_b}\\right)^{1/3}. \\end{aligned}",
     "highlights": [
-      "Unique Graviton Horizon & 1,107 km All-Direction Kinetic Shield: Strict monotonicity of D(x)/x^{2/3} proves F_T(r) has uniquely one simple graviton horizon on the first lobe (r_T = 2M_g + c̃⁴d²/256M_g), while positive quantum kinetic energy g_λ > 0 in all propagation directions requires cutting off the empty vacuum above r_ang = 1.21347 r_{Γ=0} ≈ 1,107.4 km (for M = 4.5 × 10⁵³ kg), excising all infinitely many inner ghost shells!",
-      "Mass- & ℏ-Canceling Bounce-to-Shield Ratio: Both the homogeneous first-lobe shear-bounce scale R_b and the stationary shield radius r_ang scale as (M²ℓ)^{1/3}, so black-hole mass M and Planck's constant ℏ cancel out of R_b / r_ang = [x_ang s / (√6 c̃ θ_b)]^{1/3} (exceeding unity for s > 3.6728 at ν = 0.5, c̃ = 2)."
+      "Unique First-Lobe Tensor Horizon & All-Direction Kinetic Cutoff: Monotonicity of D(x)/x^{2/3} establishes a unique simple radial tensor horizon on the first lobe, while positive high-frequency tensor kinetic weight across all propagation angles requires restricting the stationary vacuum domain to r > r_ang = 1.21347 r_{Γ=0} (tan(2x_ang) = −6x_ang, x_ang ≈ 0.879082; ~1,107.4 km at illustrative parameters M = 4.5 × 10⁵³ kg, c̃ = 2, ν = 0.5).",
+      "Scale Comparison With Homogeneous Shear Turn: Comparing r_ang against a separate homogeneous shear-bounce radius R_b cancels explicit powers of M and ℏ in R_b / r_ang = [x_ang s / (√6 c̃ θ_b)]^{1/3}; note that dynamically matching a bouncing matter interior to this stationary exterior across a sharp worldtube is obstructed without edge tapering or additional interface structure."
     ]
   },
   {
     "slug": "tier2-sin4-graviton-birefringence-and-struve-cap-bounce",
     "date": "2026-11-29",
-    "title": "Off-Axis sin⁴ϑ Graviton Polarization Birefringence (94.9% Linear Polarization) and Struve-Function Cap Bounce Capacity",
+    "title": "Off-Axis sin⁴ϑ Tensor Birefringence in a Flat Bianchi I Comparator and Struve-Function Cap Shear Average",
     "discord_thread_id": "1576782382390972449",
     "branch_scope": "Kerr & Schwarzschild (PROVEN on exact Struve-function cap sine average and < 3/8 capacity bound; self-consistent curved cap bounce UNTESTED) · Infinite (PROVEN on off-axis spin-2 birefringence speeds and equatorial quantum polarization transfer)",
     "posture": "Banked active load-bearing theorems (IO_KERR_EQUATORIAL_CAP_SINE_AVERAGE_AND_FIRST_LOBE_CAPACITY_2026_11_29, IO_KERR_OFF_AXIS_SINE_SHEAR_TENSOR_SYMBOL_AND_EQUATORIAL_QUANTUM_TRANSFER_2026_11_29 [core, GR_TO_QM]) — neutral evidential direction, non-selector",
@@ -76,17 +76,17 @@
       "anisotropic loop bounce tensor speeds",
       "equatorial spin 2 radiation coupling"
     ],
-    "problem": "How much does spatial variation of rotational shear across a 3-sphere cap shift the nonlinear bounce threshold, and do gravitational waves crossing a spinning bounce off-axis emerge polarized?",
+    "problem": "Within the constant-trace-momentum sine-shear effective model, how does averaging rotational shear over a 3-sphere cap modify the homogeneous turn bound, and how does constraint elimination split off-axis tensor speeds in a flat axisymmetric Bianchi I comparator?",
     "formula_latex": "\\begin{aligned} \\mathcal{S}_p(\\Xi) &= \\frac{2}{3\\nu^2 F_2(p)}\\int_0^p \\sin^2\\chi\\,\\frac{\\pi}{4}\\mathbf{H}_1\\!\\big(2\\Xi q(\\chi)\\big)\\,d\\chi < \\frac{1}{4\\nu^2}, \\\\[6pt] \\frac{c_\\times^2}{c^2} &= g(\\theta), \\qquad \\frac{c_+^2}{c^2} = g(\\theta) + \\frac{3}{4}\\big[\\cos(2\\theta) - g(\\theta)\\big]\\sin^4\\vartheta, \\qquad \\mathcal{P}_{\\mathrm{GW}} = 0.949153. \\end{aligned}",
     "highlights": [
-      "Struve-Function Cap Capacity & 2% Temperature Stability (PROVEN on Kerr & Schwarzschild): Integrating sin²(Ξ q(χ) sin ϑ) over the rigid-circulation dust cap yields the Struve kernel (π/4) H_1(2Ξ q(χ)), certifying a peak 0.359755 < 3/8 (requiring ν ≤ 0.489731 for a pure-shear turn) while shifting the ν = 0.4 bounce temperature by only +2.05% (T_b / T_{b,RMS} = 1.020518).",
-      "Core GR → QM sin⁴ϑ Graviton Polarization Birefringence (PROVEN on Infinite axisymmetric branch): Enforcing the shift and elliptic constraints splits + and × graviton speeds by (3/4)[cos(2θ) − g(θ)] sin⁴ϑ (staying positive past π/4 up to tan(2θ) = −6θ at θ = 0.87908208), amplifying equatorial + gravitons 38× over × gravitons across the bounce (94.9% linear polarization, P_GW = 0.949153)!"
+      "Struve-Function Cap Average (prescribed rigid-circulation comparator): Averaging sin²(Ξ q(χ) sin ϑ) over a rigid-circulation dust cap yields the Struve integral kernel (π/4) H_1(2Ξ q(χ)) with peak value 0.359755 < 3/8 (requiring ν ≤ 0.489731 for a pure-shear turn in that ansatz).",
+      "Flat Bianchi I Off-Axis Tensor Speed Splitting (unmatched to a curved Kerr boundary): Enforcing the shift and elliptic constraints on a spatially flat axisymmetric Bianchi I background splits + and × squared speeds by (3/4)[cos(2θ) − g(θ)] sin⁴ϑ up to θ_crit = 0.879082; in an equatorial short-wave benchmark (kℓ/a_b = 4, ν = 0.5, θ_b = 0.65), coupled radiation–tensor evolution gives N_+/N_× ≈ 38.3 (P_GW = 0.949153) between declared finite-time normal-mode bases."
     ]
   },
   {
     "slug": "tier2-shear-bounce-crossover-area-gap-goldilocks-temperature",
     "date": "2026-11-29",
-    "title": "First-Lobe Shear–Thermal Crossover and Area-Gap Goldilocks Bounce Temperature Law",
+    "title": "First-Lobe Shear–Radiation Crossover and Conditional Area-Gap Bounce Temperature Scaling in a Homogeneous Model",
     "discord_thread_id": "1576771869082656878",
     "branch_scope": "Schwarzschild & Infinite (PROVEN on homogeneous dust/radiation effective-law bounce and zero-spin thermal control) · Kerr (UNTESTED pending finite-spin inhomogeneous cap spin-to-shear and entropy dictionary)",
     "posture": "Banked active load-bearing theorem (IO_KERR_FIRST_LOBE_SHEAR_THERMAL_CROSSOVER_AND_AREA_GAP_TEMPERATURE_2026_11_29 [core, QM_TO_GR]) — neutral evidential direction, non-selector",
@@ -97,17 +97,17 @@
       "sub GUT Goldilocks bounce temperature",
       "spinning black hole bounce thermodynamics"
     ],
-    "problem": "Without shear, an isotropic loop bounce of mass M ≈ 4.5 × 10⁵³ kg reaches Planck-scale temperatures (~4 × 10¹⁸ GeV). How does coupling the Loop Quantum Gravity fundamental area gap Δ to conserved rotational shear lower the bounce density and set an exact reheating/bounce temperature ceiling?",
+    "problem": "Within a spatially homogeneous constant-trace-momentum sine-shear bounce model parameterized by a conserved shear invariant |J_s| = s(GM/c²)² and adiabatic entropy conservation, how does the peak bounce temperature scale with M, the LQG area gap Δ, and s?",
     "formula_latex": "\\begin{aligned} 1 &= U(a_b) + \\frac{2}{3\\nu^2}\\sin^2\\!\\left(\\frac{\\nu\\ell |J_s|}{a_b^3}\\right), \\qquad |J_s| = \\frac{a_b^3}{\\nu\\ell}\\arcsin\\!\\left(\\nu\\sqrt{\\frac{3(1 - U(a_b))}{2}}\\right), \\\\[6pt] k_B T_b &= 2\\xi k_B T_0 f_s \\left[\\frac{\\theta_b}{\\nu s\\sqrt{\\sqrt{3}\\pi\\gamma_{\\mathrm{BI}}^3}}\\right]^{1/3}\\!\\left(\\frac{M}{m_{\\mathrm{Pl}}}\\right)^{1/3}, \\qquad m_{\\mathrm{Pl}} = \\sqrt{\\frac{\\hbar c}{G}}. \\end{aligned}",
     "highlights": [
-      "Exact Shear–Matter Inverse & Endpoint Law (PROVEN on Schwarzschild & Infinite controls): On the first-lobe constant-momentum sine-shear bounce, shear equals thermal load at s_× = 6.78 × 10⁻³³ (Standard Model entropy-corrected; 9.37 × 10⁻³³ photon-only), and the ν = √(2/3) endpoint exhibits a square-root O(√U_b) radius shift rather than O(U_b).",
-      "Core QM → GR Area-Gap Goldilocks Bounce Temperature: Substituting Δ = 4√3 π γ_BI ℏG/c³ gives k_B T_b ∝ (M/m_Pl)^{1/3} s^{-1/3}, dropping below 10¹⁶ GeV for s > 3.83 × 10⁻²⁵ and reaching 7.26 × 10⁸ GeV at s = 10⁻³ and 7.26 × 10⁷ GeV at s = 1 — 7–8 orders below 10¹⁶ GeV while remaining well above Electroweak (100 GeV) and BBN (1 MeV)!"
+      "Homogeneous Shear–Radiation Crossover: On the first-lobe constant-momentum sine-shear turn under Standard Model g_{*S}(T) entropy conservation, shear and thermal density terms match at s_× = 6.78 × 10⁻³³ (at illustrative mass M = 4.5 × 10⁵³ kg), with an O(√U_b) endpoint scaling at ν = √(2/3).",
+      "Conditional Temperature Scaling: Setting ℓ = γ_BI √Δ / 2 yields k_B T_b ∝ (M/m_Pl)^{1/3} s^{-1/3} in the shear-dominated homogeneous regime (evaluating to 7.26 × 10⁸ GeV at s = 10⁻³ and 7.26 × 10⁷ GeV at s = 1); relating the homogeneous parameter s to physical parent Kerr spin a_* in an inhomogeneous bounded interior remains open."
     ]
   },
   {
     "slug": "tier2-sine-integral-frame-dragging-planck-rotational-shift",
     "date": "2026-11-29",
-    "title": "Closed-Form Sine-Integral Quantum Frame Dragging, Canonical Rim Spin Transfer, and Mass-Independent Planck Rotational Ceiling",
+    "title": "Sine-Integral First-Order Frame Dragging, Canonical vs. Komar Axial Flux, and Bounded Azimuthal Shift",
     "discord_thread_id": "1576742456177729536",
     "branch_scope": "Kerr & Schwarzschild (PROVEN on horizon-penetrating first-order Kerr & Schwarzschild finite-loop controls; global O(J²) tensor-characteristic crossing and full-history rotating cap UNTESTED)",
     "posture": "Banked active load-bearing theorems (IO_KERR_CONSTANT_MOMENTUM_SLOW_ROTATION_POLAR_AND_AXIAL_RIM_2026_11_29 [supporting], IO_KERR_CONSTANT_MOMENTUM_AXIAL_QUANTUM_SHIFT_AND_SCREEN_2026_11_29 [core, GR_TO_QM]) — neutral evidential direction, non-selector",
@@ -118,17 +118,17 @@
       "canonical vs Komar angular momentum rim",
       "spin 2 tensor horizon splitting"
     ],
-    "problem": "In classical General Relativity, spacetime frame-dragging ω_GR = 2GJ/(c²r³) diverges to infinity inside a spinning black hole core. Tier 2 Step 2B derives the exact first-order rotating solution of our stabilized 4D constant-trace-momentum loop action, its angular-momentum rim transfer, and its quantum azimuthal mode shift.",
+    "problem": "In classical slow-rotation General Relativity, the vacuum frame-dragging rate ω_GR = 2GJ/(c²r³) diverges as r → 0. What is the exact first-order axial solution on the stationary spherical constant-trace-momentum sine-shear background, and how does its conserved canonical axial flux relate to the Komar integral?",
     "formula_latex": "\\begin{aligned} \\omega_\\ell(r) &= \\frac{GJ}{c^2\\sqrt{6}\\,\\mathcal{C}\\,\\nu\\ell}\\,\\mathrm{Si}\\!\\left(\\frac{2\\sqrt{6}\\,\\mathcal{C}\\,\\nu\\ell}{r^3}\\right), \\qquad f_J J = I_{\\mathrm{bare}}(\\Omega - \\langle\\omega\\rangle), \\\\[6pt] \\Delta\\hat{H}_{\\mathrm{drag}} &= \\omega_\\ell(r)\\,\\hat{J}_\\phi \\;\\Longrightarrow\\; \\sup_{r>0}\\big|m\\hbar\\,\\omega_\\ell(r)\\big| = \\frac{\\mathrm{Si}(\\pi)\\,|m|\\,a_*}{\\sqrt{6}\\,\\tilde{c}\\,\\nu\\sqrt{\\sqrt{3}\\pi\\gamma_{\\mathrm{BI}}^3}}\\,\\sqrt{\\frac{\\hbar c^5}{G}}. \\end{aligned}",
     "highlights": [
-      "Closed-Form Sine-Integral Frame Dragging & Rim Law (PROVEN on Kerr & Schwarzschild): Solves all first-order axial 4D constant-trace-momentum field equations smoothly through the metric horizon via ω_ℓ(r) = GJ Si(2√6 C νℓ/r³)/(c²√6 C νℓ) (recovering 2GJ/(c²r³) as ℓ → 0), distinguishes conserved canonical rim spin [J] = J_sheet from constitutively weighted metric Komar spin [ΓJ] = 0, and identifies the O(J²) tensor characteristic r_T = 2M + d²C⁴/(256M⁹) separated from r_H = 2M − d²C⁴/(256M⁹).",
-      "Core GR → QM Mass-Independent Planck Rotational Ceiling (PROVEN on Kerr & Schwarzschild): Black hole mass M cancels between J = a_* GM²/c and C = c̃(GM/c²)², replacing classical GR's divergent 2GJmℏ/(c²r³) → ∞ core shift with a universal fixed-m bound proportional to E_Planck = √(ℏc⁵/G), peaking at Si(π) ≈ 1.8519 (18% above the r → 0⁺ core limit)."
+      "Closed-Form Linearized Axial Solution: On the stationary b = 0 spherical sine-shear background, the first-order axial momentum equation integrates to ω_ℓ(r) = GJ Si(2√6 C νℓ/r³)/(c²√6 C νℓ), recovering 2GJ/(c²r³) as ℓ → 0, while distinguishing conserved canonical axial flux [J_can] = J_sheet from constitutively weighted Komar flux [Γ J_can] = 0.",
+      "Mass Cancellation at Fixed Dimensionless Shear Ratio: At fixed c̃ = C/(GM/c²)², explicit powers of M cancel in |mℏ ω_ℓ(r)|, bounding the formal linear ODE profile by a multiple of E_Planck peaking at Si(π) ≈ 1.8519 (note that all-direction tensor kinetic stability separately restricts physical vacuum validity to r > r_ang)."
     ]
   },
   {
     "slug": "tier2-cmc-bounce-caustic-free-vacuum-quantum-curvature-transfer",
     "date": "2026-11-29",
-    "title": "Covariant Constant-Trace-Momentum Action Eliminating the −2/3 Clock Instability and Vacuum Geodesic-Clock Caustic",
+    "title": "Constant-Trace-Momentum Effective Loop Action: Removal of the −2/3 Clock Mode and Isotropic Radiation Perturbation Transfer",
     "discord_thread_id": "1576737487798141053",
     "branch_scope": "Schwarzschild, Infinite & Kerr (PROVEN on stationary horizon-penetrating Schwarzschild finite-loop vacuum and Infinite expanding radiation bounce; coupled finite-spin Kerr cap UNTESTED)",
     "posture": "Banked active load-bearing theorems (IO_KERR_CONSTANT_TRACE_MOMENTUM_BOUNCE_AND_STATIONARY_VACUUM_2026_11_29 [supporting], IO_KERR_CONSTANT_MOMENTUM_RADIATION_CANONICAL_TRANSFER_2026_11_29 [core, GR_TO_QM]) — neutral evidential direction, non-selector",
@@ -139,11 +139,11 @@
       "Mukhanov Sasaki radiation bounce quantization",
       "maximal slicing loop quantum gravity"
     ],
-    "problem": "Our Tier 1 rotating effective loop quantum gravity action had two structural cracks: a short-wavelength c_clock² = −2/3 scalar instability and a finite-time geodesic-clock caustic in black hole vacuum exteriors. Tier 2 Step 2A tests replacing unit-gradient geodesic lapse with a 4D-covariant constant-trace-momentum constraint D_i^{(T)}b = 0.",
+    "problem": "Unit-gradient geodesic-clock bounce actions exhibit a short-wavelength c_clock² = −2/3 scalar instability and vacuum clock caustics. Does replacing unit-gradient geodesic lapse with covariant spatial uniformity of the auxiliary trace momentum (D_i^{(T)}b = 0) eliminate the unstable clock scalar while preserving well-posed linear radiation perturbations?",
     "formula_latex": "\\begin{aligned} 16\\pi S_g &= \\int\\sqrt{-g}\\,\\Big[{}^{(3)}R_T + 2\\,\\mathrm{tr}(K_T B) - V(B) - \\lambda^\\mu D_\\mu^{(T)} b\\Big]d^4x \\;\\Longrightarrow\\; f(r) = 1 - \\frac{2M}{r} + \\frac{1}{2r}\\int_r^\\infty u^2 g(p(u)^2)\\,du > 0, \\\\[6pt] v_k &= Z_k\\zeta_k, \\quad Z_k^2 = \\frac{c^3}{4\\pi G}\\frac{a^2 D Q}{W q}, \\quad D = Q + 3W > 0 \\;\\Longrightarrow\\; [\\hat{v}_k,\\hat{\\pi}_{-k}] = i\\hbar, \\quad \\frac{\\Omega_\\zeta^2}{k^2/a^2} \\in \\left[\\frac{7}{24},\\frac{2}{3}\\right]. \\end{aligned}",
     "highlights": [
-      "Eliminating Both Crack #1 (c_clock² = −2/3) and Crack #2 (Vacuum Geodesic-Clock Caustic): Imposing covariant slice uniformity D_i^{(T)}b = 0 without fixing unit geodesic lapse preserves the homogeneous rotating Bianchi I bounce and luminal gravitons while removing the unstable clock scalar and admitting an exact horizon-penetrating stationary spherical finite-loop vacuum with strictly positive lapse N = √f(r) > 0 at all r > 0 (C = 2M², νℓ/M ≤ 0.1).",
-      "Core GR → QM Ghost-Free Scalar + Tensor Bounce Quantization: Coupling radiation gives a single physical curvature mode ζ_k with strictly positive elliptic lapse denominator D = Q + 3W > 0 (zero 1/H division at the bounce turn!), positive kinetic energy G_ζ > 0, positive dispersion Ω_ζ²/q ∈ [7/24, 2/3] across the flat bounce, and compact Shale–Stinespring Fock unitarity ∑|β_k|² < ∞."
+      "Elimination of the Propagating Clock Scalar & Stationary b = 0 Exterior: Imposing D_i^{(T)}b = 0 without unit geodesic gradient preserves the homogeneous bounce and luminal tensor modes while removing the −2/3 clock mode and admitting a stationary b = 0 spherical exterior with N = √f(r) > 0 (for C = 2M², νℓ/M ≤ 0.1; healthy tensor domain r > r_ang).",
+      "Isotropic Radiation Mukhanov–Sasaki Transfer: On a spatially flat isotropic radiation bounce, linear perturbations reduce to a single curvature oscillator v̂_k = Z_k ζ̂_k with positive elliptic denominator D = Q + 3W > 0 across H = 0, ultraviolet dispersion ratio Ω_ζ²/q ∈ [7/24, 2/3], and convergent high-k Bogoliubov sum on a compact torus (extensions to rotating inhomogeneous interiors remain open)."
     ]
   },
   {
