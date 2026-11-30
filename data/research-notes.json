@@ -1,5 +1,26 @@
 [
   {
+    "slug": "tier2-pole-on-graviton-pinwheel-and-3d-spin-tomography",
+    "date": "2026-11-30",
+    "title": "Tier 2 Step 2V: Pole-On Graviton Pinwheel Cloverleaf, Non-Abelian Ordered Sidebands, and Full 3D Spin-Vector Tomography",
+    "discord_thread_id": "1576836691468095548",
+    "branch_scope": "Kerr & Schwarzschild (PROVEN on native first-order slow-spin stationary sine-loop off-equatorial weak-field ray families and J_g = 0 / d = 0 controls) · Infinite (UNTESTED pending expanding-host optical dictionary)",
+    "posture": "Banked active load-bearing theorems (IO_KERR_OFF_EQUATORIAL_SCREEN_AND_REGULAR_LENS_RAY_FAMILY_2026_11_30, IO_KERR_OFF_EQUATORIAL_GRAVITON_PINWHEEL_AND_CALIBRATED_SPIN_2026_11_30 [core, GR_TO_QM]) — neutral evidential direction, non-selector",
+    "keywords": [
+      "pole on black hole gravitational wave pinwheel",
+      "3D Kerr spin vector polarimetry tomography",
+      "quantum gravity Maltese cross circular polarization",
+      "non-Abelian Jones holonomy graviton birefringence",
+      "off-equatorial graviton Stokes harmonics"
+    ],
+    "problem": "When viewing a spinning black hole face-on down its rotation axis, equatorial prograde-minus-retrograde shifts vanish and classical weak-field Faraday rotation integrates to zero. Does quantum-loop birefringence imprint a face-on pinwheel twist and invert all three 3D spin components (J_X, J_Y, J_Z)?",
+    "formula_latex": "\\begin{aligned} \\Psi_0 &= \\frac{105\\pi}{128}\\,\\frac{\\omega d^2\\mathcal{C}^2}{c B^5}, \\qquad \\left(\\frac{V}{I}\\right)_{\\mathrm{long}}(\\alpha) = -\\sin\\Psi_0\\,\\sin\\!\\left[4\\!\\left(\\alpha - \\frac{J_Z}{\\mathcal{C}}\\right)\\right], \\\\[6pt] c_4 &= \\frac{4\\sin\\Psi_0}{\\mathcal{C}}\\,J_Z, \\qquad c_3 + c_5 = -H(\\Psi_0)\\,\\frac{J_X}{\\mathcal{C}}, \\qquad s_3 - s_5 = H(\\Psi_0)\\,\\frac{J_Y}{\\mathcal{C}}. \\end{aligned}",
+    "highlights": [
+      "Off-Equatorial Coupling & Pole-On Chiral Pinwheel (PROVEN on Kerr & Schwarzschild): Away from the equator, frame-dragging shear couples |+⟩ and |×⟩ via B : E_× = −3√2 s (J_g · e_ψ) / r³. While classical weak-field Kerr gives V = 0 and zero net O(J_g/B²) Skrotskii rotation, longitudinal spin J_Z rotates the zero-spin sin(4α) cloverleaf into a chiral pinwheel shifted by the B-independent angle J_Z / C.",
+      "Non-Abelian Ordered Sidebands & Rank-3 Spin Inversion (PROVEN on Kerr & Schwarzschild): Non-commuting transverse spin evolution splits m = 3 and m = 5 Stokes-V Fourier harmonics via H(z) > 0 on 0 < z < π while canceling any radial impact dipole in c_3 + c_5 and s_3 − s_5, giving full rank-3 calibrated sensitivity to (J_X, J_Y, J_Z) (verified against unitary ODE integration to 3.8 × 10⁻¹⁶)."
+    ]
+  },
+  {
     "slug": "tier2-lensed-graviton-quarter-wave-plate-stokes-conversion",
     "date": "2026-11-30",
     "title": "Tier 2 Step 2U: Quantum Gravitational-Wave Quarter-Wave Plate, Linear-to-Circular Stokes-V Conversion, and 525π/128 Lensed Image Contrast",
