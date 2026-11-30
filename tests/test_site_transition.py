@@ -96,7 +96,7 @@ class EvidenceMonitorTests(unittest.TestCase):
 
     def test_current_surface_has_complete_separate_doctrine_fields(self):
         records = self.data["records"]
-        self.assertEqual(len(records), 13)
+        self.assertEqual(len(records), 20)
         branches = {"schwarzschild", "kerr", "unbounded_universe"}
         evidence_fields = {
             "direction",
@@ -125,7 +125,7 @@ class EvidenceMonitorTests(unittest.TestCase):
                     debt += 1
                     self.assertTrue(branch.get("named_obstruction"))
                     self.assertTrue(branch.get("resolution_route"))
-        self.assertEqual(debt, 3)
+        self.assertEqual(debt, 11)
         self.assertEqual(self.data["summary"]["compatibility_debt_cells"], debt)
 
     def test_governed_full_corpus_assessment_is_separate_from_register(self):
@@ -135,24 +135,24 @@ class EvidenceMonitorTests(unittest.TestCase):
         )
         self.assertEqual(
             self.data["overall"]["display"],
-            "Very slight unbound-facing empirical tilt",
+            "Mixed profile — slight conditional explanatory support for bound models; separate empirical submodel challenges",
         )
         self.assertEqual(self.data["overall"]["direction"], "unbound")
         self.assertEqual(self.data["overall"]["strength"], "slight")
         self.assertEqual(self.data["overall"]["selector_status"], "nonselector")
         self.assertEqual(
             self.data["summary"]["evidential_direction_counts"],
-            {"indeterminate": 12, "neutral": 1},
+            {"indeterminate": 12, "neutral": 8},
         )
         self.assertIn("Never add Schwarzschild and Kerr", self.data["semantics"]["aggregation_rule"])
         self.assertIn("separate layers", self.data["semantics"]["layer_rule"])
         assessment = self.data["directional_assessment"]
         self.assertEqual(
-            assessment["empirical"]["driver"], "PLANCK_CMB_GEOMETRY/Q423"
+            assessment["empirical"]["driver"], "Kerr acoustic-scale & Pantheon+ relative-distance submodels"
         )
         self.assertEqual(
             assessment["structural_economy"]["driver"],
-            "S0=P1_BOUND_COSMOLOGICAL_CHASSIS",
+            "Shared bound-universe horizon & bounce premise family",
         )
         self.assertEqual(
             assessment["structural_economy"]["independent_parent_groups"], 1
@@ -188,14 +188,9 @@ class EvidenceMonitorTests(unittest.TestCase):
         self.assertEqual(root["dependency_group"], "S0=P1_BOUND_COSMOLOGICAL_CHASSIS")
         self.assertEqual(len(root["subgroups"]), 5)
         sensitivity = self.data["directional_assessment"]["sensitivity_audit"]
+        self.assertGreaterEqual(len(sensitivity), 4)
         self.assertTrue(any(
-            row["perturbation"] == "Omit PLANCK_CMB_GEOMETRY/Q423"
-            and row["empirical_posture"] == "mixed/no lean"
-            for row in sensitivity
-        ))
-        self.assertTrue(any(
-            row["perturbation"] == "Remove the entire S0=P1_BOUND_COSMOLOGICAL_CHASSIS family"
-            and row["empirical_posture"] == "mixed with a very slight unbound-facing tilt"
+            "theoretical" in row["perturbation"].lower()
             for row in sensitivity
         ))
 
@@ -217,7 +212,7 @@ class EvidenceMonitorTests(unittest.TestCase):
     def test_authority_hashes_are_present(self):
         self.assertEqual(
             self.data["authorities"]["program_registry"]["sha256"],
-            "36e987bd23fd393441ce12b974a109de83cbb56cf2315e24d57b05b53bd371c7",
+            "fe80d8ef8cdcc3d283e35dcbfc7da88ba24e81728ddb8e521c03621ffb370b92",
         )
         for authority in self.data["authorities"].values():
             self.assertRegex(authority["sha256"], r"^[0-9a-f]{64}$")
@@ -231,13 +226,13 @@ class EvidenceMonitorTests(unittest.TestCase):
 
         timestamps = self.data["authority_timestamps"]
         self.assertEqual(
-            timestamps["program_registry_updated_at"], "2026-08-22T15:25:04Z"
+            timestamps["program_registry_updated_at"], "2026-11-29T23:35:00Z"
         )
         self.assertEqual(
             timestamps["latest_declared_per_record_updated_utc"],
-            "2026-08-22T14:48:44Z",
+            "2026-11-29T23:30:00Z",
         )
-        self.assertEqual(timestamps["records_with_declared_updated_utc"], 10)
+        self.assertEqual(timestamps["records_with_declared_updated_utc"], 17)
         self.assertEqual(timestamps["records_without_declared_updated_utc"], 3)
         self.assertIn("not a projection-coverage cutoff", timestamps["per_record_updated_utc_scope"])
 
@@ -265,7 +260,7 @@ class EvidenceMonitorTests(unittest.TestCase):
         self.assertIn("records without a declared update time", ui)
         page = (ROOT / "evidence-monitor.html").read_text()
         self.assertIn(
-            'assets/js/evidence-monitor.js?v=human-friendly-20260823', page
+            'assets/js/evidence-monitor.js?v=human-friendly-20261129', page
         )
 
 

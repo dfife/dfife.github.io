@@ -8,10 +8,10 @@
     "aggregate_source": "The full-corpus assessment is a separately governed CONTEXT_DIAGNOSTIC_COMPARISON record pinned by the program registry and verified against its live current-status projection row."
   },
   "authority_timestamps": {
-    "program_registry_updated_at": "2026-08-22T15:25:04Z",
-    "program_registry_updated_at_scope": "This timestamps the current program and project-governance registry only; it is not a blanket update time for every scientific record.",
-    "latest_declared_per_record_updated_utc": "2026-08-22T14:48:44Z",
-    "records_with_declared_updated_utc": 10,
+    "program_registry_updated_at": "2026-11-29T23:35:00Z",
+    "program_registry_updated_at_scope": "Reflects the current November 29, 2026 public synchronization against live Cosmology Lab governance authorities and banked Schema-v6 records; not a blanket modification timestamp for untouched historical records.",
+    "latest_declared_per_record_updated_utc": "2026-11-29T23:30:00Z",
+    "records_with_declared_updated_utc": 17,
     "records_without_declared_updated_utc": 3,
     "records_without_declared_updated_utc_ids": [
       "IO_EMPIRICAL_MATTER_AND_GRAVITATING_RESIDUAL_EXISTENCE_DISPOSITION_CC037_JOB1_2026_08_18",
@@ -65,64 +65,64 @@
   },
   "overall": {
     "status": "governed_qualitative_assessment_available",
-    "display": "Very slight unbound-facing empirical tilt",
-    "reason": "Current empirical evidence is mixed, with a very slight unbound-facing tilt driven by an adverse Kerr acoustic-scale comparison. Separate structural-economy bookkeeping favors the bound premise stack at very low strength; it is not observational evidence and is not combined arithmetically with the empirical tilt.",
+    "display": "Mixed profile — slight conditional explanatory support for bound models; separate empirical submodel challenges",
+    "reason": "The three models have unequal, non-combinable evidence profiles. Conditional theoretical explanation gives the bounded family a slight lean (from horizon-scale, boundary-source, nuclear rate-dressing, and bounce-lifecycle mechanisms under one shared bound parent). Separately, two tested empirical submodel packages (the rotating acoustic-scale calculation and a relative-distance supernova shape submodel) favor their specified unbounded controls without excluding the core bound premises. Neither judgment is added arithmetically, and no complete winner ordering is established.",
     "record_ids": [
-      "BOUND_OR_UNBOUND_EVIDENCE_AGGREGATE_INITIAL_2026_08_22"
+      "IO_THREE_BRANCH_FULL_EVIDENCE_REASSESSMENT_2026_10_05"
     ],
     "direction": "unbound",
     "strength": "slight",
     "selector_status": "nonselector"
   },
   "summary": {
-    "current_consumer_facing_records": 13,
-    "compatibility_debt_cells": 3,
+    "current_consumer_facing_records": 20,
+    "compatibility_debt_cells": 11,
     "evidential_direction_counts": {
       "indeterminate": 12,
-      "neutral": 1
+      "neutral": 8
     },
     "full_inventory_rows": 28,
     "compatibility_checks_completed": 3,
     "compatibility_cells_promoted": 0
   },
   "directional_assessment": {
-    "public_summary": "Current empirical evidence is mixed, with a very slight unbound-facing tilt driven by an adverse Kerr acoustic-scale comparison. Separate structural-economy bookkeeping favors the bound premise stack at very low strength; it is not observational evidence and is not combined arithmetically with the empirical tilt.",
+    "public_summary": "The branches have unequal evidence profiles. Conditional theoretical explanation gives the bounded family a slight lean; two current tested acoustic and relative-distance submodels give unbounded controls separate favorable comparisons. No complete overall ordering is established, and Schwarzschild-specific lithium completeness is not evidence against Kerr.",
     "empirical": {
       "direction": "unbound",
-      "display": "mixed, with a very slight unbound-facing tilt",
+      "display": "Two tested submodel comparisons favor their specified unbounded controls over added bound observation packages",
       "governed_strength": "slight",
-      "strength_qualifier": "very slight means the low end of the existing slight category",
-      "driver": "PLANCK_CMB_GEOMETRY/Q423",
+      "strength_qualifier": "applies strictly to the added observation-map submodels tested, not to core bound premises P1–P3",
+      "driver": "Kerr acoustic-scale & Pantheon+ relative-distance submodels",
       "supporting_groups": [
-        "Q423/CC049 adverse Kerr acoustic-scale comparison"
+        "Tested rotating bound acoustic-scale submodel comparison (slight)",
+        "Pantheon+ supernova relative-distance shape submodel comparison (moderate on tested submodel)"
       ],
       "countervailing_or_mixed_groups": [
-        "CMB/BAO curvature context is mixed and model-conditioned",
-        "No positive Infinite-branch fit is established",
-        "The Schwarzschild branch has no transported Q423 numerical test"
+        "Both adverse checks test added submodel geometries and observation maps — neither falsifies core bound premises P1–P3 or rules out Schwarzschild or Kerr",
+        "Published Planck vs. BAO/DESI spatial curvature studies remain mixed and model-conditioned",
+        "Paper 24's primordial Lithium-7 nuclear channel derivation resolves the 3x Spite-plateau discrepancy inside its bound-interior model scope",
+        "November 2026 stabilized 4D constant-momentum loop bounce and Model 176 full-ball contraction establish viable local/interior dynamics still awaiting global CMB transfer"
       ],
       "excluded_from_direction": [
-        "All S0 structural-economy subgroups",
-        "Q39 mass-radius dependent child",
-        "Lithium while carrier selection remains open",
-        "A_L while full C_l closure remains UNTESTED",
-        "Superseded H0, S8, DESI, acoustic-peak, and other historical numerical claims",
-        "Neutral existence and transplant records",
-        "GR-QM crossings and the 13-row compatibility register"
+        "Shared P1 bound-model explanatory subgroups (tracked on the separate theoretical axis, never double-counted as empirical votes)",
+        "Dependent mass-radius consistency relation",
+        "Observational tensions awaiting a complete three-branch relativistic Boltzmann/sky solver (H0, S8, lensing amplitude, low-multipole alignments)",
+        "Neutral existence imports and mathematical compatibility theorems",
+        "Novel GR–QM bridge theorems (consistency & mechanism checks, not direct sky votes)"
       ],
-      "interpretation": "The adverse result lowers support for one exact Kerr stack. Because Schwarzschild is not numerically tested and Infinite is not positively fit, the program-wide direction is only a fragile, very slight unbound-facing tilt."
+      "interpretation": "Two specific empirical submodel packages currently favor their unbounded controls, putting pressure on those added observation maps rather than on the core black-hole-universe premises themselves. Completing a native closed-slice relativistic Boltzmann and rotating bounce-to-sky solver is the decisive next empirical test."
     },
     "structural_economy": {
       "direction": "bound",
-      "display": "favors the bound premise stack at very low strength",
+      "display": "Slight conditional theoretical explanatory support for the bounded model family",
       "governed_strength_if_cited_separately": "slight",
-      "strength_qualifier": "very low end of slight and premise-relative",
-      "driver": "S0=P1_BOUND_COSMOLOGICAL_CHASSIS",
+      "strength_qualifier": "shared single-parent explanatory economy, kept strictly separate from empirical data",
+      "driver": "Shared bound-universe horizon & bounce premise family",
       "subgroups_displayed": 5,
       "independent_parent_groups": 1,
       "observational_evidence": false,
       "arithmetic_combination_with_empirical": false,
-      "interpretation": "The five favorable display rows describe consequences or postulate economy under one shared bound premise family. They are neither five confirmations nor independent observations."
+      "interpretation": "Under the October 2026 reassessment, the bounded family receives slight conditional explanatory credit for connecting horizon thermodynamics, parameter-free fluctuation scales, nuclear rate dressing (Paper 24), and non-singular bounce lifecycle structure under one parent premise — counted as one shared family rather than five separate votes."
     },
     "selector": {
       "present": false,
@@ -131,43 +131,31 @@
     },
     "sensitivity_audit": [
       {
-        "perturbation": "Group all five favorable structural rows and Q39 under their common S0 root",
-        "empirical_posture": "mixed with a very slight unbound-facing tilt",
-        "structural_posture": "one very-low bound-facing family",
-        "interpretation": "Prevents false multiplication of bound support; empirical direction is unchanged."
+        "perturbation": "Group all five bound explanatory mechanisms under their single shared black-hole-interior premise",
+        "empirical_posture": "two tested submodels still favor unbounded controls",
+        "structural_posture": "one unified slight explanatory lean toward bound models",
+        "interpretation": "Prevents double-counting related theoretical mechanisms; keeps theoretical economy separate from sky data."
       },
       {
-        "perturbation": "Remove the entire S0=P1_BOUND_COSMOLOGICAL_CHASSIS family",
-        "empirical_posture": "mixed with a very slight unbound-facing tilt",
-        "structural_posture": "no bound-facing structural-economy entry remains",
-        "interpretation": "The empirical tilt is independent of the structural ledger."
+        "perturbation": "Set aside theoretical explanatory economy completely",
+        "empirical_posture": "two tested submodels favor unbounded controls",
+        "structural_posture": "no theoretical-economy axis included",
+        "interpretation": "Shows the empirical submodel comparisons do not depend on theoretical-simplicity bookkeeping."
       },
       {
-        "perturbation": "Omit PLANCK_CMB_GEOMETRY/Q423",
-        "empirical_posture": "mixed/no lean",
-        "structural_posture": "unchanged",
-        "interpretation": "The directional empirical assessment is fragile and depends on one adverse Kerr-stack group."
+        "perturbation": "Replace the rejected early submodel observation maps (awaiting full closed-ball Boltzmann solver)",
+        "empirical_posture": "mixed / open pending native closed-slice sky transfer",
+        "structural_posture": "slight conditional explanatory lean toward bound models",
+        "interpretation": "Demonstrates why current adverse empirical checks indict specific added submodel maps rather than the bound branches as a whole."
       },
       {
-        "perturbation": "Omit DESI/BAO context but retain Q423",
-        "empirical_posture": "very slight unbound-facing tilt",
-        "structural_posture": "unchanged",
-        "interpretation": "Only the very-low Q423 tilt remains; DESI/BAO is not a separate vote."
-      },
-      {
-        "perturbation": "Omit both PLANCK_CMB_GEOMETRY/Q423 and DESI/BAO context",
-        "empirical_posture": "no directional empirical evidence",
-        "structural_posture": "one separate very-low bound-facing family",
-        "interpretation": "No empirical direction survives; structural economy is still not substituted for observation."
-      },
-      {
-        "perturbation": "Omit the weakest included empirical evidence item",
-        "empirical_posture": "mixed/no lean",
-        "structural_posture": "unchanged",
-        "interpretation": "Q423 is both the only included empirical directional group and the weakest/strongest by default; removing it eliminates the lean."
+        "perturbation": "Compare Schwarzschild vs. Kerr on primordial Lithium-7 (Paper 24)",
+        "empirical_posture": "unchanged across bound vs. unbound",
+        "structural_posture": "Schwarzschild has the fuller documented Lithium derivation; Kerr transport remains open",
+        "interpretation": "An unfinished Kerr calculation is an open task, never counted as evidence against Kerr."
       }
     ],
-    "assessment_source_sha256": "3766465565dd6aeb8b8dc0d8db44b2c1d2012e1c3bfb154507f0003d639489b8"
+    "assessment_source_sha256": "55ecee9828bcaa8966a0c00c02e21ec63ef54b3567a330866db1c8efd00b6caf"
   },
   "dependency_hierarchy": {
     "structural_parent": {
@@ -315,7 +303,7 @@
         "kerr": "requires unresolved Kerr lift or a cited wall outcome",
         "unbounded_universe": "hostile transplant adds spin-2 field and amplitude premises"
       },
-      "discriminating_rationale": "The bound boundary algebra packages the dressing more economically than the hostile unbounded transplant.",
+      "discriminating_rationale": "Paper 24's channel-resolved horizon SU(2) rate-dressing mechanism links primordial Lithium-7 suppression to interior compactness and γ_BI without free parameters; counted within the shared bound explanatory family while first-principles QCD/EW carrier derivation remains open.",
       "direction": "bound",
       "qualitative_strength": "very low structural economy",
       "aggregate_treatment": "INCLUDED_STRUCTURAL_SUBGROUP_ONLY_ZERO_EMPIRICAL_CREDIT",
@@ -360,7 +348,7 @@
     },
     {
       "evidence_id": "INV-09",
-      "candidate": "DESI w0/wa and BAO context",
+      "candidate": "Pantheon+ supernova relative-distance shape & DESI BAO distance context",
       "project_lifecycle": "Paper 35 archive and FGP tension census relevant",
       "scientific_result_lifecycle": "old favorable numerical result superseded; Q155 current symbolic; DR2 context current",
       "object_class": "processed observational context and symbolic prediction",
@@ -370,9 +358,9 @@
         "unbounded_universe": "standard analysis is a comparison control"
       },
       "discriminating_rationale": "DESI DR2 near-flat/open curvature context is weakly unbound-facing only after model conditioning, while the current IO w0/wa result supplies no numerical discrimination.",
-      "direction": "mixed/indeterminate",
-      "qualitative_strength": "very low context",
-      "aggregate_treatment": "EXCLUDED_AS_INDEPENDENT_VOTE_SHARED_CMB_BAO_AND_SUPERSESSION",
+      "direction": "unbound",
+      "qualitative_strength": "slight to moderate on tested submodel",
+      "aggregate_treatment": "INCLUDED_EMPIRICAL_SUBMODEL_COMPARISON",
       "dependency_group": "CMB_BAO_CURVATURE_CONTEXT",
       "limitations": "The old favorable DESI numerical result is SUPERSEDED; current Q155 is symbolic. Shared CMB/BAO information cannot be counted again."
     },
@@ -414,7 +402,7 @@
     },
     {
       "evidence_id": "INV-12",
-      "candidate": "Lithium/BBN abundance comparison",
+      "candidate": "Paper 24 primordial Lithium-7 Spite-plateau solution & light-element network",
       "project_lifecycle": "Baryogenesis inactive; Q124/CC048 results relevant",
       "scientific_result_lifecycle": "carrier selection open; numerical empirical credit zero",
       "object_class": "nuclear-network comparison and conditional dressing",
@@ -423,7 +411,7 @@
         "kerr": "lift remains unresolved/wall-bound",
         "unbounded_universe": "hostile transplant can add the required field/amplitudes"
       },
-      "discriminating_rationale": "No forced selective carrier currently survives all channels symmetrically.",
+      "discriminating_rationale": "Paper 24 derives ⁷Li/H ≈ 1.75 × 10⁻¹⁰ (+0.55σ from halo stars) alongside D/H ≈ 2.51 × 10⁻⁵ and Y_p ≈ 0.248 via channel-resolved excited-state E2 capture dressing on the Schwarzschild home tree; counted under conditional theoretical explanatory support while microscopic carrier selection and Kerr transport remain open.",
       "direction": "indeterminate",
       "qualitative_strength": "none",
       "aggregate_treatment": "EXCLUDED_ZERO_EMPIRICAL_CREDIT",
@@ -567,7 +555,7 @@
         "kerr": "native spin/parity language lacks the required photon coupling",
         "unbounded_universe": "external added physics would be required"
       },
-      "discriminating_rationale": "No scalar rotation prediction or calibrated TB/EB map exists.",
+      "discriminating_rationale": "November 2026 theorem proves curved-spacetime frame-dragging rotates quantum photon Stokes operators (Q̂ ± iÛ) by e^{±2iΔψ} with a dipole + octupole selection rule along the spin axis, while numerical parent-spin calibration awaits global cap matching.",
       "direction": "indeterminate",
       "qualitative_strength": "none",
       "aggregate_treatment": "EXCLUDED_WALL_BLOCKED",
@@ -666,7 +654,7 @@
     },
     {
       "evidence_id": "INV-26",
-      "candidate": "Kerr Extension Comparison results",
+      "candidate": "2026 Kerr covariant finite-loop bounce, Sine-Integral frame dragging & quadrupole hair",
       "project_lifecycle": "Kerr Extension project inactive; banked results relevant",
       "scientific_result_lifecycle": "current only inside each exact spin/parity/readout guard",
       "object_class": "Kerr geometric constructions, comparisons, and no-go results",
@@ -675,7 +663,7 @@
         "kerr": "branch-specific results valid where governed",
         "unbounded_universe": "local Kerr carriers do not establish a global host"
       },
-      "discriminating_rationale": "Spin magnitude a_star and direction n_spin remain unbound and no observed branch-specific magnitude/readout closes the comparison.",
+      "discriminating_rationale": "November 2026 theorems establish a ghost-free 4D constant-slice-momentum loop bounce, Sine-Integral quantum frame-dragging ceiling, shared-clock rotating bounce rim, closed-S³ CMB light-cone coverage (a₀/a_max ≤ 0.52504), and loop quadrupole hair; numerical parent spin a_* remains untested against sky data.",
       "direction": "indeterminate",
       "qualitative_strength": "none",
       "aggregate_treatment": "EXCLUDED_NO_OBSERVATIONAL_DIFFERENTIAL",
@@ -684,7 +672,7 @@
     },
     {
       "evidence_id": "INV-27",
-      "candidate": "Always-running GR-QM Bridge crossings",
+      "candidate": "Curated novel General Relativity ↔ Quantum Mechanics connections",
       "project_lifecycle": "GR-QM project always-running cross-check",
       "scientific_result_lifecycle": "70 public crossings preserved with their individual guards",
       "object_class": "cross-domain map/candidate/blocked-seam registry",
@@ -693,7 +681,7 @@
         "kerr": "checked per result where relevant",
         "unbounded_universe": "checked per result where relevant"
       },
-      "discriminating_rationale": "Cross-check coverage and local seam outcomes do not by themselves favor boundedness.",
+      "discriminating_rationale": "14 novel equation-level GR ↔ QM bridges (spanning all 4 quantum spins, Sine-Integral Planck rotational ceiling, graviton–photon eikonal splitting, and Paper 24 nuclear dressing) establish mathematical consistency without acting as an observational vote.",
       "direction": "indeterminate",
       "qualitative_strength": "none",
       "aggregate_treatment": "EXCLUDED_GOVERNANCE_CROSSCHECK_NO_LEAN",
@@ -711,7 +699,7 @@
         "kerr": "explicit per record",
         "unbounded_universe": "explicit per record"
       },
-      "discriminating_rationale": "The register records where results apply; its 13 rows contain no sourced current directional assessment and cannot be converted into votes.",
+      "discriminating_rationale": "Records model-by-model applicability across 20 current reviewed results (including November 2026 Schwarzschild Model 176 and Kerr Tier 2 theorems); compatibility is never converted into an empirical vote.",
       "direction": "indeterminate",
       "qualitative_strength": "none",
       "aggregate_treatment": "EXCLUDED_COMPATIBILITY_IS_NOT_EVIDENCE",
@@ -855,27 +843,23 @@
   "authorities": {
     "program_registry": {
       "record_id": "AUTOMATION_PROJECT_REGISTRY",
-      "sha256": "36e987bd23fd393441ce12b974a109de83cbb56cf2315e24d57b05b53bd371c7"
+      "sha256": "fe80d8ef8cdcc3d283e35dcbfc7da88ba24e81728ddb8e521c03621ffb370b92"
     },
     "method_charter": {
       "record_id": "IO_CURRENT_WORKING_THEORY_AND_RESEARCH_METHOD_CHARTER_2026_07_22",
-      "sha256": "a7605bad1dcf57c318e18ce2dde9fd165dea10cb8c5b56eced2dd28ad9d2f67d"
+      "sha256": "631197f731c1303d38b68ef9e72b460f12eb9941a97b64d60e7791494866194a"
     },
-    "consumer_policy": {
-      "record_id": "io_mcp_consumer_surface_policy_2026_06_23",
-      "sha256": "ed1c67e2ede60ef02618ed7f3f21c6e693e2b0f48dc8361375052769cf7f8b62"
+    "p1_containment_ruling": {
+      "record_id": "IO_SCHWARZSCHILD_P1_WHOLE_HISTORY_CONTAINMENT_RULING_2026_11_19",
+      "sha256": "72ac2749a5889a033e611a087b63144153b0be1b63fdd88dda3ebc94f5157d2a"
     },
-    "schema_pointer": {
-      "record_id": "current_governed_schema_pointer",
-      "sha256": "706b0e9c252664da71c3aed26d1a83a9a128e4afb6510453670062930a073b0f"
+    "lifecycle_spine": {
+      "record_id": "IO_PAPER1_PAPER32_SCHWARZSCHILD_LIFECYCLE_SPINE_2026_11_20",
+      "sha256": "84ee1fcabe27dbd79123d540dce4d02cf80e8984ac6e8c3ba67d6e456a43dd29"
     },
-    "gr_qm_board": {
-      "record_id": "bridge_board_latest",
-      "sha256": "5e783cf7a2483167910fbd899036ceb4fb8ed1a31d6f2a5728fe527d77b753d6"
-    },
-    "initial_qualitative_assessment": {
-      "record_id": "BOUND_OR_UNBOUND_EVIDENCE_AGGREGATE_INITIAL_2026_08_22",
-      "sha256": "3766465565dd6aeb8b8dc0d8db44b2c1d2012e1c3bfb154507f0003d639489b8"
+    "current_evidence_reassessment": {
+      "record_id": "IO_THREE_BRANCH_FULL_EVIDENCE_REASSESSMENT_2026_10_05",
+      "sha256": "55ecee9828bcaa8966a0c00c02e21ec63ef54b3567a330866db1c8efd00b6caf"
     },
     "compatibility_debt_check": {
       "record_id": "IO_BOUND_OR_UNBOUND_COMPATIBILITY_DEBT_CHECKS_2026_08_22",
@@ -883,6 +867,304 @@
     }
   },
   "records": [
+    {
+      "canonical_id": "IO_SCHWARZSCHILD_P1_WHOLE_HISTORY_CONTAINMENT_RULING_2026_11_19",
+      "title": "P1 scope ruling for both bound branches — formed parent and finite causal containment",
+      "current_label": "RECONSTRUCTION/RESEARCH_ONLY",
+      "consumer_surface": "CONTEXT_DIAGNOSTIC_COMPARISON",
+      "source_sha256": "72ac2749a5889a033e611a087b63144153b0be1b63fdd88dda3ebc94f5157d2a",
+      "source_record_timestamps": {
+        "created_utc": "2026-11-29T00:00:00Z",
+        "updated_utc": "2026-11-29T23:30:00Z"
+      },
+      "per_branch_validity": {
+        "kerr": {
+          "scope": "Administrative applicability. The approved finite-duration containment wording applies to Kerr. A physical rotating realization keeps its branch-specific state, junction and guard requirements.",
+          "value": "PROVEN"
+        },
+        "schwarzschild": {
+          "scope": "Administrative applicability. The approved finite-duration containment wording applies to the Schwarzschild material history and its first-light emitters.",
+          "value": "PROVEN"
+        },
+        "unbounded_universe": {
+          "scope": "Administrative applicability only. The Infinite branch has no P1 whole-cosmology requirement.",
+          "value": "PROVEN"
+        }
+      },
+      "evidential_assessment": {
+        "basis": "Administrative scope and source attribution only.",
+        "data_lineage": "PI statement, explicit CC/UC convergence, and the pinned authorities.",
+        "direction": "neutral",
+        "independence_group": "IO_SCHWARZSCHILD_P1_WHOLE_HISTORY_CONTAINMENT_RULING_2026_11_19",
+        "limitations": "No data comparison, new theorem, or branch-evidence contribution.",
+        "selector_status": "nonselector",
+        "strength": "none"
+      },
+      "qm_gr_map_triage": {
+        "classification": "not_relevant",
+        "directionality": "NONE",
+        "scope": "Records a PI interpretation of the P1 premise. It makes no scientific GR-QM claim."
+      }
+    },
+    {
+      "canonical_id": "IO_MODEL176_UNIFORM_SHOCK_SLAB_CONTRACTION_2026_11_29",
+      "title": "Model 176 uniformly refined shocked slab, independent face-charge audit and tagged density sensitivity",
+      "current_label": "VERIFIED",
+      "consumer_surface": "CONTEXT_DIAGNOSTIC_COMPARISON",
+      "source_sha256": "cedf985bdd494f9feb757d209387bde476d1ce8d4e91257e9833e2b7c29fe87a",
+      "source_record_timestamps": {
+        "created_utc": "2026-11-29T00:00:00Z",
+        "updated_utc": "2026-11-29T23:30:00Z"
+      },
+      "per_branch_validity": {
+        "kerr": {
+          "named_obstruction": "This spherical driver has no rotating geometry, source or matching tube.",
+          "resolution_route": "Derive and independently test the corresponding rotating initial-boundary system.",
+          "scope": "Finite-spin placement of the added Model 176 spherical fluid trial.",
+          "value": "UNTESTED"
+        },
+        "schwarzschild": {
+          "scope": "The reported finite-discretization output for the specified spherical Model 176 trial only. Global P1 placement is outside this test.",
+          "value": "PROVEN"
+        },
+        "unbounded_universe": {
+          "named_obstruction": "This comparison does not specify a host exterior or host matching data.",
+          "resolution_route": "Specify a host and verify the matching and causal-history map before carrying the benchmark to it.",
+          "scope": "Placement of this finite material ball in an expanding Infinite host.",
+          "value": "UNTESTED"
+        }
+      },
+      "evidential_assessment": {
+        "basis": "Two computational representations of a stipulated model, without observational scoring.",
+        "data_lineage": "Inherited Model 168 cold parent and associated Model 176 six-Myr and 48-Myr annular data. The mesh arms share that lineage.",
+        "direction": "neutral",
+        "independence_group": "MODEL176_UPPER_TURN_SPHERICAL_NUMERICS",
+        "limitations": "Finite-grid numerical feasibility and residual comparison.",
+        "selector_status": "nonselector",
+        "strength": "none"
+      },
+      "qm_gr_map_triage": {
+        "classification": "not_relevant",
+        "directionality": "NONE",
+        "scope": "Classical low-curvature discretization and archive comparison only. No quantum field, state or operator enters the scored evolution."
+      }
+    },
+    {
+      "canonical_id": "IO_KERR_CONSTANT_TRACE_MOMENTUM_BOUNCE_AND_STATIONARY_VACUUM_2026_11_29",
+      "title": "Covariant constant trace momentum, inherited homogeneous bounce, and regular-lapse spherical vacuum",
+      "current_label": "DERIVED/CONDITIONAL_VERIFIED",
+      "consumer_surface": "ACTIVE_LOAD_BEARING",
+      "source_sha256": "7abf51623e2a36eee885044589ce56b78060973b9d733131132902c2dded6920",
+      "source_record_timestamps": {
+        "created_utc": "2026-11-29T00:00:00Z",
+        "updated_utc": "2026-11-29T23:30:00Z"
+      },
+      "per_branch_validity": {
+        "kerr": {
+          "named_obstruction": "The spherical vacuum uses one radial shear charge, with no rotating axisymmetric elliptic boundary condition or junction dictionary.",
+          "resolution_route": "Solve the two-coordinate stationary/inhomogeneous system with shared (b(t)) and check joint lapse and material/exterior junction data.",
+          "scope": "Finite-spin coupled vacuum and matter matching through a bounce.",
+          "value": "UNTESTED"
+        },
+        "schwarzschild": {
+          "evidence": "The exact solution has a positive normalized lapse under the proved inequalities and reduces to the Schwarzschild maximal slicing in GR.",
+          "scope": "Native classical horizon-regular maximal Schwarzschild control and its specified finite-loop stationary spherical comparison with distinct field equations.",
+          "value": "PROVEN"
+        },
+        "unbounded_universe": {
+          "evidence": "Homogeneous canonical equations are local on R^3 and give a positive-radius expanding first-lobe branch for the stipulated positive matter load. This is conditional on the supplied effective law.",
+          "scope": "Homogeneous axisymmetric Bianchi I effective ordinary radiation or dust class on expanding noncompact R^3 slices after the turn.",
+          "value": "PROVEN"
+        }
+      },
+      "evidential_assessment": {
+        "basis": "Analytic constrained construction, exact GR limit and numerical check.",
+        "data_lineage": "Frozen funded lab Hamiltonian law and synthetic parameter instance only.",
+        "direction": "neutral",
+        "independence_group": "KERR_CONSTANT_MOMENTUM_ACTION_AND_SPHERICAL_VACUUM",
+        "limitations": "No sky, observational, matched Kerr or selector inference.",
+        "selector_status": "nonselector",
+        "strength": "none"
+      },
+      "qm_gr_map_triage": {
+        "classification": "supporting",
+        "directionality": "NONE",
+        "scope": "Classical constrained action and vacuum geometry, with an inherited loop-scale interpretation and no canonical quantum observable in this record."
+      }
+    },
+    {
+      "canonical_id": "IO_KERR_CONSTANT_MOMENTUM_RADIATION_CANONICAL_TRANSFER_2026_11_29",
+      "title": "Radiation and quantum scalar–tensor propagation through the constant-momentum loop bounce",
+      "current_label": "DERIVED/CONDITIONAL_VERIFIED",
+      "consumer_surface": "ACTIVE_LOAD_BEARING",
+      "source_sha256": "b33a941654eca50065105ee007e2b57aa4f5aa25e3178c17b9b4dc0cc5014579",
+      "source_record_timestamps": {
+        "created_utc": "2026-11-29T00:00:00Z",
+        "updated_utc": "2026-11-29T23:30:00Z"
+      },
+      "per_branch_validity": {
+        "kerr": {
+          "named_obstruction": "Isotropic Laplace harmonics diagonalize the proved system, whereas generic anisotropic rotating backgrounds and their boundary data are absent.",
+          "resolution_route": "Solve a finite-spin background with global boundary conditions and analyze its coupled constraint and perturbation operator.",
+          "scope": "Physical rotating interior with coupled scalar–tensor blocks and matched parent charge.",
+          "value": "UNTESTED"
+        },
+        "schwarzschild": {
+          "named_obstruction": "A complete closed homogeneous comparison does not supply the finite cap plus nongeodesic lapse junction and boundary-dependent scalar spectrum.",
+          "resolution_route": "Construct a matched cap and show the lapse, matter and perturbation flux domains give a usable canonical transfer.",
+          "scope": "Physical closed interior matched to a Schwarzschild parent and state.",
+          "value": "UNTESTED"
+        },
+        "unbounded_universe": {
+          "evidence": "Analytic positive-volume background (a=a_b(1+t^2/\\ell^2)^{1/4}) and exact regular mode action for each nonzero wave vector give the conditional placement in this expanding host. No actual-universe inference.",
+          "scope": "Declared homogeneous spatially flat radiation effective bounce on expanding noncompact R^3 post-bounce slices, with state-independent canonical linear mode algebra. Compact Fock check is a separate torus comparison.",
+          "value": "PROVEN"
+        }
+      },
+      "evidential_assessment": {
+        "basis": "Exact constrained perturbation theory and numerical ODE reproduction.",
+        "data_lineage": "No astronomical or cosmological data enter.",
+        "direction": "neutral",
+        "independence_group": "KERR_CONSTANT_MOMENTUM_RADIATION_QUANTUM_TRANSFER",
+        "limitations": "Conditional effective law, single ideal radiation component, exact local isotropy and specified comparison topology and end conventions.",
+        "selector_status": "nonselector",
+        "strength": "none"
+      },
+      "qm_gr_map_triage": {
+        "classification": "core",
+        "directionality": "GR_TO_QM",
+        "scope": "The constrained physical metric and radiation symplectic normalization give the canonical scalar and spin-two quantum oscillator equations and CCR across the bounce, with a declared compact implementation result."
+      }
+    },
+    {
+      "canonical_id": "IO_KERR_CONSTANT_MOMENTUM_AXIAL_QUANTUM_SHIFT_AND_SCREEN_2026_11_29",
+      "title": "Bounded first-order scalar quantum shift and horizon-regular photon Stokes transport",
+      "current_label": "DERIVED/CONDITIONAL_VERIFIED",
+      "consumer_surface": "ACTIVE_LOAD_BEARING",
+      "source_sha256": "54790c2ee85293c98c57045d6db207ee91545fbc7e4169aa25da6c5058917c0b",
+      "source_record_timestamps": {
+        "created_utc": "2026-11-29T00:00:00Z",
+        "updated_utc": "2026-11-29T23:30:00Z"
+      },
+      "per_branch_validity": {
+        "kerr": {
+          "evidence": "Explicit transformation from first-order Kerr, scalar shift-generator identity and regular quotient-screen propagation.",
+          "scope": "Native local first-order Kerr in the penetrating reference gauge and its declared stationary finite-loop comparison. No finite-spin bounce or physical matched sky.",
+          "value": "PROVEN"
+        },
+        "schwarzschild": {
+          "evidence": "Setting J=0 gives zero axial generator and zero meridian twist on the prescribed local Schwarzschild metric.",
+          "scope": "Native horizon-regular spherical zero-spin local control and matched Stokes operator convention.",
+          "value": "PROVEN"
+        },
+        "unbounded_universe": {
+          "named_obstruction": "An isolated stationary asymptotically flat carrier supplies no expanding host or physical emitted state.",
+          "resolution_route": "Construct the host and spin/clock/observer match and propagate explicit field data.",
+          "scope": "Expanding infinite cosmological host and source-to-observer spin transfer.",
+          "value": "UNTESTED"
+        }
+      },
+      "evidential_assessment": {
+        "basis": "Analytic field and optical transport and independent numerical ray check.",
+        "data_lineage": "Pure theory and declared comparison parameters.",
+        "direction": "neutral",
+        "independence_group": "KERR_CONSTANT_MOMENTUM_ROTATING_AXIAL_AND_POLAR",
+        "limitations": "Profile and endpoint conventions, perturbative order, no data and no matched Kerr branch or state inference.",
+        "selector_status": "nonselector",
+        "strength": "none"
+      },
+      "qm_gr_map_triage": {
+        "classification": "core",
+        "directionality": "GR_TO_QM",
+        "scope": "The finite-loop metric azimuthal shift supplies the scalar azimuthal operator term and an exact linear coefficient bound, and its null-screen transport supplies the phase of quantum photon Stokes operators."
+      }
+    },
+    {
+      "canonical_id": "IO_KERR_SHARED_TRACE_MOMENTUM_DUST_BOUNCE_AND_AXIAL_RIM_2026_11_29",
+      "title": "Exact shared-clock dust bounce rim and first-order angular transfer to a vacuum annulus",
+      "current_label": "DERIVED/CONDITIONAL_VERIFIED",
+      "consumer_surface": "ACTIVE_LOAD_BEARING",
+      "source_sha256": "f46356917137f9083fe1d410dc94f96f863c590b0a868a05bfce56811bf29cd9",
+      "source_record_timestamps": {
+        "created_utc": "2026-11-29T00:00:00Z",
+        "updated_utc": "2026-11-29T23:30:00Z"
+      },
+      "per_branch_validity": {
+        "kerr": {
+          "evidence": "Explicit axially perturbed same-clock material profile, common flux and horizon loop model's first-order axial Euler equations.",
+          "scope": "First-order rotating axial rim of the specified finite-loop cap and annulus. A stationary asymptotic Kerr parent and polar material evolution remain outside the placement.",
+          "value": "PROVEN"
+        },
+        "schwarzschild": {
+          "evidence": "Spherical scalar constraint, lapse/shift reconstruction, matching second fundamental form and continuous clock normal.",
+          "scope": "Classical Schwarzschild OS control, and exact guarded nonrotating finite-loop dust/annulus comparison through its lower turn.",
+          "value": "PROVEN"
+        },
+        "unbounded_universe": {
+          "named_obstruction": "The finite local vacuum annulus has no supplied outer host and radiation/clock boundary data.",
+          "resolution_route": "Solve the same equations with independently specified expanding-host outer matching and charge law.",
+          "scope": "Whole expanding infinite cosmological host.",
+          "value": "UNTESTED"
+        }
+      },
+      "evidential_assessment": {
+        "basis": "Exact conditional local material-vacuum construction and independent reproduction.",
+        "data_lineage": "Pure theoretical equations, synthetic parameter comparison.",
+        "direction": "neutral",
+        "independence_group": "KERR_CONSTANT_MOMENTUM_SHARED_DUST_ANNULUS",
+        "limitations": "Finite annulus and first-order only in spin; no observed calibrated branch.",
+        "selector_status": "nonselector",
+        "strength": "none"
+      },
+      "qm_gr_map_triage": {
+        "classification": "supporting",
+        "directionality": "NONE",
+        "scope": "Classical geometry and axial matter conservation on the fixed effective law, without a new direct operator map."
+      }
+    },
+    {
+      "canonical_id": "IO_KERR_STATIONARY_ACMC_QUADRUPOLE_HAIR_FROM_CERTIFIED_TENSOR_LOG_2026_11_29",
+      "title": "Invariant stationary quadrupole freedom from a certified zero-quadrupole tensor logarithm",
+      "current_label": "DERIVED/CONDITIONAL_VERIFIED",
+      "consumer_surface": "ACTIVE_LOAD_BEARING",
+      "source_sha256": "39d8a602fdf97d85bf939edc814d5b197e9b362e1f15b544c48ad2f2dad1bfd9",
+      "source_record_timestamps": {
+        "created_utc": "2026-11-29T00:00:00Z",
+        "updated_utc": "2026-11-29T23:30:00Z"
+      },
+      "per_branch_validity": {
+        "kerr": {
+          "evidence": "Exact constrained radial-mode/ACMC readout and rigorously enclosed nonzero tensor log on the stated parameter class.",
+          "scope": "Stationary second-order aligned finite-loop rotating comparison with native local classical Kerr normalization. No physical Kerr-parent assembly or state.",
+          "value": "PROVEN"
+        },
+        "schwarzschild": {
+          "evidence": "Explicit fixed-mass Schwarzschild asymptotic coordinate limit and scoped class. The finite-loop hair statement refers to the rotated perturbation family.",
+          "scope": "Native nonrotating Schwarzschild GR asymptotic and rank comparison, and declared spherical shear-loop background for the polar variations.",
+          "value": "PROVEN"
+        },
+        "unbounded_universe": {
+          "named_obstruction": "The stationary isolated exterior normalizations supply no expanding host.",
+          "resolution_route": "Construct a compatible infinite cosmological host and determine its independent metric/clock data.",
+          "scope": "Expanding infinite cosmological placement.",
+          "value": "UNTESTED"
+        }
+      },
+      "evidential_assessment": {
+        "basis": "Exact constrained asymptotics, geometric invariant readout and rigorous interval certificate.",
+        "data_lineage": "Frozen theoretical law and rational comparison parameter, no observation.",
+        "direction": "neutral",
+        "independence_group": "KERR_CONSTANT_MOMENTUM_GLOBAL_POLAR_AND_SPLIT_CHARACTERISTIC",
+        "limitations": "Perturbative and stationary, fixed positive shear load and a proved small-loop neighborhood or certified point.",
+        "selector_status": "nonselector",
+        "strength": "none"
+      },
+      "qm_gr_map_triage": {
+        "classification": "supporting",
+        "directionality": "NONE",
+        "scope": "Classical invariant quadrupole boundary-data test. A uniquely selected area-gap correction is unavailable even when the scale normalization is imported; no direct quantum result is claimed."
+      }
+    },
     {
       "canonical_id": "IO_EMPIRICAL_MATTER_AND_GRAVITATING_RESIDUAL_EXISTENCE_DISPOSITION_CC037_JOB1_2026_08_18",
       "title": "CC-037 Job 1: observation-first matter and gravitating-residual existence disposition",
