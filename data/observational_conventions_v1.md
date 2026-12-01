@@ -124,19 +124,34 @@ This document establishes the standard going forward. Affected papers have been 
 
 ## Framework-internal constants (not observational, but standardized)
 
-These are derived within the framework from M_U and γ_BI. They are listed here for reference because they appear in σ-comparison chains.
+This table lists symbolic definitions and historical benchmark inputs used in the comparison chains. Numerical values from the Paper 1 and Q39 calculations retain their original mass assumptions.
 
 | Constant | Value | Source |
 |----------|-------|--------|
-| M_U | 4.50 × 10⁵³ kg | Observational input (Paper 1) |
+| M_U | M_U > 0 | Matched exterior gravitational mass, kept symbolic. The historical 4.50 × 10⁵³ kg input is retired from active premise use. See the [December 2026 note](#premise-3-revision--justification-note-december-2026). |
 | γ_BI | 0.2375 | LQG external (Bekenstein-Hawking entropy fit) |
-| r_s | 6.685 × 10²⁶ m | Derived (Paper 1) |
-| R_U | 4.302281527351925 × 10²⁶ m | DERIVED/CONDITIONAL_VERIFIED, R_U.BARYON_PHOTON_INVENTORY.Q39 |
+| r_s | 2GM_U/c² (historical example 6.685 × 10²⁶ m) | Schwarzschild radius |
+| R_U | 4.302281527351925 × 10²⁶ m | Historical Q39 comparison, DERIVED/CONDITIONAL_VERIFIED |
 | x = r_s/R_U | 1.5534883525673302 | DERIVED/CONDITIONAL_VERIFIED, R_U.BARYON_PHOTON_INVENTORY.Q39 |
 | K_gauge = ln(1+γ²) | 0.054873 | Derived (Paper 10/18) |
 | ⟨K⟩ = ln Δ | 1.72704 | Derived (Paper 18, CMP theorem) |
 | Δ = x⁴(1+γ²) | 5.6240 | Derived (Paper 9 / Paper 10) |
 | f_Γ = 1/(1+γ²) = e^(−K_gauge) | 0.9466 | Derived (Paper 32) |
+
+### Premise 3 Revision & Justification Note (December 2026)
+
+The IO paper series used an early working estimate of 4.50 × 10⁵³ kg, corresponding to a Schwarzschild radius r_s ≈ 70.6 billion light-years (Gly). The estimate was motivated by the scale of the observable universe, whose present particle horizon is about 46.5 Gly in standard cosmology. The particle horizon measures how far signals could have traveled since the early universe. Identifying it with a parent black hole’s event horizon or with the curvature radius of a closed slice requires a separate physical argument.
+
+The historical mass gives a concrete test of those added assumptions. On a present round closed FLRW slice, R₀ = c/(H₀√|Ωₖ,₀|). At H₀ = 67.4 km/s/Mpc, requiring R₀ ≤ r_s with the old mass implies |Ωₖ,₀| ≥ 0.042. Requiring that the same parent mass also bound homogeneous dust out to the equator gives |Ωₖ,₀| ≥ 0.156 at Ω_d,0 = 0.30. These are two conditional floors. Both exceed the small curvature inferred by Planck cosmic microwave background data with baryon acoustic oscillations (BAO) in nonflat ΛCDM, Ω_K = +0.0007 ± 0.0019 (68%). DESI DR2 also reported no significant preference for nonzero curvature in its fits. [Planck 2018, Eq. (47b)](https://arxiv.org/pdf/1807.06209#page=42) · [DESI DR2 BAO and cosmological constraints](https://arxiv.org/abs/2503.14738)
+
+P3 now keeps M_U > 0 symbolic. It denotes the matched exterior gravitational mass, using the Schwarzschild mass on the Schwarzschild-bound branch and M_ADM = M_U on the Kerr-bound branch. The interior observations used here supply no direct exterior mass measurement. In the equatorial dust comparison, at fixed H₀ and dust density fraction the curvature floor scales as M_U⁻²⁄³. A near-flatness bound can therefore give a conditional lower mass threshold while leaving the actual mass undetermined.
+
+The following conservative lower bounds assume a present round closed FLRW slice and H₀ = 67.4–73.0 km/s/Mpc. The curvature ceilings are reference inputs. They carry no confidence level of their own.
+
+- Radius containment (R₀ ≤ r_s): M_U ≥ 1.34 × 10⁵⁴ kg at |Ωₖ,₀| ≤ 0.0040 and M_U ≥ 1.90 × 10⁵⁴ kg at |Ωₖ,₀| ≤ 0.0020.
+- Equatorial dust budget: if Ω_d,0 = 0.30–0.315 is homogeneous pressureless matter and its Misner–Sharp mass contribution at the equator is bounded by M_U, then M_U ≥ 1.48 × 10⁵⁶ kg at |Ωₖ,₀| ≤ 0.0031 and M_U ≥ 2.86 × 10⁵⁶ kg at |Ωₖ,₀| ≤ 0.0020.
+
+These comparisons use spherical geometry and apply to slow-spin Kerr at leading spherical order if the same radius and mass identifications hold. Finite spin requires its own geometric comparison. The benchmarks depend on the slice, matter allocation and observational calibration. Earlier calculations retain 4.50 × 10⁵³ kg within their original scope and require revalidation for a different mass.
 
 ---
 

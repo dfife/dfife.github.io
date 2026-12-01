@@ -180,6 +180,8 @@ class EvidenceMonitorTests(unittest.TestCase):
             "DISPLAYED_DEPENDENT_CHILD_NO_EMPIRICAL_VOTE",
         )
         self.assertIn("M_U cancels", by_id["INV-04"]["limitations"])
+        self.assertIn("Current P3 keeps M_U > 0 symbolic", by_id["INV-04"]["limitations"])
+        self.assertIn("archived Paper 1 input M_U = 4.50e53 kg", by_id["INV-04"]["limitations"])
         self.assertEqual(
             by_id["INV-28"]["aggregate_treatment"],
             "EXCLUDED_COMPATIBILITY_IS_NOT_EVIDENCE",
@@ -212,7 +214,7 @@ class EvidenceMonitorTests(unittest.TestCase):
     def test_authority_hashes_are_present(self):
         self.assertEqual(
             self.data["authorities"]["program_registry"]["sha256"],
-            "fe80d8ef8cdcc3d283e35dcbfc7da88ba24e81728ddb8e521c03621ffb370b92",
+            "17debe137c4d6f66fe8afe18b640299c5306cc22cf729e97270da270c5d81d76",
         )
         for authority in self.data["authorities"].values():
             self.assertRegex(authority["sha256"], r"^[0-9a-f]{64}$")
@@ -226,7 +228,7 @@ class EvidenceMonitorTests(unittest.TestCase):
 
         timestamps = self.data["authority_timestamps"]
         self.assertEqual(
-            timestamps["program_registry_updated_at"], "2026-11-29T23:35:00Z"
+            timestamps["program_registry_updated_at"], "2026-12-01T17:22:32Z"
         )
         self.assertEqual(
             timestamps["latest_declared_per_record_updated_utc"],
@@ -260,7 +262,7 @@ class EvidenceMonitorTests(unittest.TestCase):
         self.assertIn("records without a declared update time", ui)
         page = (ROOT / "evidence-monitor.html").read_text()
         self.assertIn(
-            'assets/js/evidence-monitor.js?v=human-friendly-20261129', page
+            'assets/js/evidence-monitor.js?v=p3-20261201', page
         )
 
 

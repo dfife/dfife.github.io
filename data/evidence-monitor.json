@@ -8,8 +8,8 @@
     "aggregate_source": "The full-corpus assessment is a separately governed CONTEXT_DIAGNOSTIC_COMPARISON record pinned by the program registry and verified against its live current-status projection row."
   },
   "authority_timestamps": {
-    "program_registry_updated_at": "2026-11-29T23:35:00Z",
-    "program_registry_updated_at_scope": "Reflects the current November 29, 2026 public synchronization against live Cosmology Lab governance authorities and banked Schema-v6 records; not a blanket modification timestamp for untouched historical records.",
+    "program_registry_updated_at": "2026-12-01T17:22:32Z",
+    "program_registry_updated_at_scope": "This timestamps the current program and project-governance registry only. Each scientific record retains its own update metadata.",
     "latest_declared_per_record_updated_utc": "2026-11-29T23:30:00Z",
     "records_with_declared_updated_utc": 17,
     "records_without_declared_updated_utc": 3,
@@ -272,7 +272,7 @@
       "qualitative_strength": "very low structural/model-conditioned consistency",
       "aggregate_treatment": "DISPLAYED_DEPENDENT_CHILD_NO_EMPIRICAL_VOTE",
       "dependency_group": "S0.3_HORIZON_INVENTORY_Q39",
-      "limitations": "M_U=4.50e53 kg is an IO-native declared terminal, not an independent raw mass observation; R_U is derived after assuming the P1 Schwarzschild map; M_U cancels from the compressed R_U determination. No independent mass-versus-radius coincidence is established."
+      "limitations": "Current P3 keeps M_U > 0 symbolic. This historical row used the archived Paper 1 input M_U = 4.50e53 kg rather than an independent mass measurement. The calculation derived R_U using its Schwarzschild model assumptions, and M_U cancels from the compressed radius calculation. No independent mass-versus-radius coincidence is established."
     },
     {
       "evidence_id": "INV-05",
@@ -843,11 +843,11 @@
   "authorities": {
     "program_registry": {
       "record_id": "AUTOMATION_PROJECT_REGISTRY",
-      "sha256": "fe80d8ef8cdcc3d283e35dcbfc7da88ba24e81728ddb8e521c03621ffb370b92"
+      "sha256": "17debe137c4d6f66fe8afe18b640299c5306cc22cf729e97270da270c5d81d76"
     },
     "method_charter": {
       "record_id": "IO_CURRENT_WORKING_THEORY_AND_RESEARCH_METHOD_CHARTER_2026_07_22",
-      "sha256": "631197f731c1303d38b68ef9e72b460f12eb9941a97b64d60e7791494866194a"
+      "sha256": "dde8fdc4ec0af7c4557999dec5732a5c4868d761a75ea11be5802f28df322388"
     },
     "p1_containment_ruling": {
       "record_id": "IO_SCHWARZSCHILD_P1_WHOLE_HISTORY_CONTAINMENT_RULING_2026_11_19",

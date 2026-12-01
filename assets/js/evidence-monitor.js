@@ -329,7 +329,6 @@ function plainInventoryFinding(row) {
 function plainInventoryLimitations(row) {
   const replacements = {
     "INV-03": "All of these horizon results depend on the same parent bound-model assumption. One algebraic connection does not establish the proposed count-to-amplitude or thermalization steps.",
-    "INV-04": "The mass value was declared inside the model rather than measured independently, and the radius was then derived from the same Schwarzschild assumptions. This is not an independent observational coincidence.",
     "INV-06": "First-principles curved-spacetime QCD/electroweak derivation of the excited-state carrier remains open; counted under conditional theoretical explanatory support rather than as an independent empirical vote.",
     "INV-07": "This puts pressure only on the specific added acoustic observation map that was tested. It is not a numerical test of Schwarzschild, does not show that an Infinite model fits all data, and does not rule out P1–P3.",
     "INV-08": "Curvature sign does not determine topology, infinity, or a universe-scale horizon. The cosmic-background and galaxy-distance results share observations and model assumptions.",

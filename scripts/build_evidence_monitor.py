@@ -302,6 +302,26 @@ def build(db_path: Path, registry_path: Path) -> dict:
         "sha256": sha256(check_path),
     }
 
+    inventory = assessment.get("full_evidential_inventory") or []
+    charter = json.loads(AUTHORITY_PATHS["method_charter"].read_text(encoding="utf-8"))
+    p3 = charter["bound_branch_p1_p2_p3_policy"]["premise_definitions"]["P3"]
+    if p3["value_kg"] is None and p3["display_value"] == "M_U > 0":
+        inventory = [
+            {
+                **row,
+                "limitations": (
+                    "Current P3 keeps M_U > 0 symbolic. This historical row used the archived "
+                    "Paper 1 input M_U = 4.50e53 kg rather than an independent mass measurement. "
+                    "The calculation derived R_U using its Schwarzschild model assumptions, and "
+                    "M_U cancels from the compressed radius calculation. "
+                    "No independent mass-versus-radius coincidence is established."
+                ),
+            }
+            if row["evidence_id"] == "INV-04"
+            else row
+            for row in inventory
+        ]
+
     return {
         "schema_version": "IO_PUBLIC_EVIDENCE_MONITOR_v3",
         "projection_basis": {
@@ -357,7 +377,7 @@ def build(db_path: Path, registry_path: Path) -> dict:
             "assessment_source_sha256": sha256(assessment_path),
         },
         "dependency_hierarchy": assessment.get("dependency_hierarchy"),
-        "full_evidential_inventory": assessment.get("full_evidential_inventory"),
+        "full_evidential_inventory": inventory,
         "historical_archive_disposition": assessment.get("historical_archive_disposition"),
         "compatibility_checks": check_record.get("checks"),
         "next_bounded_research_actions": assessment.get("next_bounded_research_actions"),
