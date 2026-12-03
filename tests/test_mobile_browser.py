@@ -94,7 +94,7 @@ READER_HARNESS = b"""<!doctype html>
   <script>
     const pages = [
       "/", "/evidence-monitor.html", "/bridge-map.html",
-      "/papers.html", "/calculator.html", "/participate.html",
+      "/papers.html", "/papers/paper-36.html", "/calculator.html", "/participate.html",
       "/glossary.html", "/ask.html"
     ];
     const sizes = [
@@ -123,7 +123,7 @@ READER_HARNESS = b"""<!doctype html>
         : path === "/bridge-map.html"
           ? doc.querySelector(".grqm-unified-card")
           : path === "/papers.html"
-            ? doc.querySelectorAll(".paper-card").length === 35
+            ? doc.querySelectorAll(".paper-card").length === 36
             : doc.querySelector("main");
       if (!dynamicReady && attempts++ < 200) {
         window.setTimeout(inspect, 50);
@@ -164,7 +164,7 @@ READER_HARNESS = b"""<!doctype html>
         nav_min_target_height: Math.min(...navLinks.map(link => link.getBoundingClientRect().height)),
         table_internal_scroll_preserved: path === "/evidence-monitor.html" && table.scrollWidth > table.clientWidth && getComputedStyle(table).overflowX === "auto",
         paper_card_count: paperCards.length,
-        paper_cards_stacked: path === "/papers.html" && paperCards.length === 35 && paperGrid && paperCards[1].getBoundingClientRect().top > paperCards[0].getBoundingClientRect().top,
+        paper_cards_stacked: path === "/papers.html" && paperCards.length > 1 && paperGrid && paperCards[1].getBoundingClientRect().top > paperCards[0].getBoundingClientRect().top,
         overflowing_elements,
         all_links_keyboard_reachable: links.length > 0 && links.every(link => link.getAttribute("tabindex") !== "-1"),
         native_disclosures_valid: [...doc.querySelectorAll("details")].every(details => details.firstElementChild?.tagName === "SUMMARY"),
@@ -382,7 +382,7 @@ class EvidenceMonitorChromeRegression(unittest.TestCase):
         )
         payload = self.server.browser_result
         self.assertTrue(payload["complete"])
-        self.assertEqual(len(payload["results"]), 16)
+        self.assertEqual(len(payload["results"]), 18)
         for metrics in payload["results"]:
             with self.subTest(path=metrics["path"], viewport=metrics["viewport_width"]):
                 self.assertEqual(metrics["inner_width"], metrics["viewport_width"])
@@ -398,7 +398,7 @@ class EvidenceMonitorChromeRegression(unittest.TestCase):
                 if metrics["path"] == "/evidence-monitor.html":
                     self.assertTrue(metrics["table_internal_scroll_preserved"])
                 if metrics["path"] == "/papers.html":
-                    self.assertEqual(metrics["paper_card_count"], 35)
+                    self.assertEqual(metrics["paper_card_count"], 36)
                     self.assertTrue(metrics["paper_cards_stacked"])
                 if metrics["path"] == "/bridge-map.html":
                     self.assertGreaterEqual(metrics["rendered_node_count"], 12)

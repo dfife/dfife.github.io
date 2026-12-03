@@ -174,7 +174,7 @@ def top_level_specs() -> list[CardSpec]:
     return [
         CardSpec("home-share", "Main Portal", "The Interior Observer Framework", "The public portal for theorem-grade predictions, papers, bridge structure, and the live calculator surface.", "dfife.github.io/", (218, 172, 88)),
         CardSpec("bridge-map-share", "Interactive Map", "The Quantum Gravity Bridge Map", "Boundary-to-bulk crossings across the public 35-paper archive, aligned to the active closed-FRW branch through Paper 35.", "dfife.github.io/bridge-map.html", (111, 198, 214)),
-        CardSpec("papers-share", "Paper Archive", "Papers 1–35", "Short-form paper index with full-subtitle detail pages and direct Zenodo records for the Interior Observer Framework archive.", "dfife.github.io/papers.html", (218, 172, 88)),
+        CardSpec("papers-share", "Paper Archive", "Papers 1–36", "Short-form paper index with full-subtitle detail pages and direct Zenodo records for the Interior Observer Framework archive.", "dfife.github.io/papers.html", (218, 172, 88)),
         CardSpec("calculator-share", "Calculator", "IO Calculator Theorem Surface", "Zero fitted parameters, theorem-grade predictions, and machine-readable output provenance on the active public branch.", "dfife.github.io/calculator.html", (111, 198, 214)),
         CardSpec("calculator-theorems-share", "Reference Surface", "Calculator Theorem Nodes", "Public theorem dictionary for the calculator surface with self-contained statements, premises, proof outlines, and scope boundaries.", "dfife.github.io/calculator-theorems.html", (148, 206, 122)),
         CardSpec("resources-share", "Public Resources", "IO Framework Public Resources", "Public artifacts, reproducibility links, and outward-facing archive resources for the Interior Observer Framework.", "dfife.github.io/io-framework.html", (173, 183, 197)),
@@ -197,8 +197,8 @@ def paper_specs() -> Iterable[CardSpec]:
         yield CardSpec(
             slug=slug,
             kicker=paper["era"],
-            title=paper["short_form"],
-            subtitle=paper["meta_description"],
+            title=paper.get("social_title", paper["short_form"]),
+            subtitle=paper.get("social_description", paper["meta_description"]),
             path_label=f"dfife.github.io/{paper['paper_url']}",
             accent=accents[idx % len(accents)],
         )

@@ -4,6 +4,8 @@ import re
 import unittest
 from html.parser import HTMLParser
 from pathlib import Path
+from urllib.parse import urljoin, urlsplit
+import xml.etree.ElementTree as ET
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -269,9 +271,9 @@ class EvidenceMonitorTests(unittest.TestCase):
 class PreservationTests(unittest.TestCase):
     def test_all_paper_identities_urls_releases_and_hashes_are_preserved(self):
         papers = json.loads((ROOT / "data/papers.json").read_text())
-        self.assertEqual(len(papers), 35)
+        self.assertEqual(len(papers), 36)
         self.assertEqual(
-            canonical_paper_identity(papers),
+            canonical_paper_identity(papers[:35]),
             "b902858d37b202991c68ef6b8dbf0f0fa58cf2d0098a315ae67df88e2a6da2f3",
         )
         for number, paper in enumerate(papers, start=1):
@@ -283,6 +285,42 @@ class PreservationTests(unittest.TestCase):
             if paper.get("support_bundle_sha256"):
                 self.assertRegex(paper["support_bundle_sha256"], r"^[0-9a-f]{64}$")
                 self.assertTrue(paper.get("support_bundle"))
+
+    def test_paper36_citation_links_claims_and_sitemap(self):
+        relative = "papers/paper-36.html"
+        url = f"https://dfife.github.io/{relative}"
+        papers = json.loads((ROOT / "data/papers.json").read_text())
+        paper = papers[-1]
+        page = (ROOT / relative).read_text()
+        parser = PageParser()
+        parser.feed(page)
+        article = next(
+            item for document in parser.json_ld for item in json.loads(document)["@graph"]
+            if item["@type"] == "ScholarlyArticle"
+        )
+        self.assertEqual(article["url"], url)
+        self.assertEqual(article["version"], "1.0")
+        self.assertEqual(article["identifier"]["value"], "10.5281/zenodo.24765251")
+        self.assertIn(paper["doi"], article["sameAs"])
+        self.assertIn(f'content="{paper["zenodo"]}" name="citation_public_url"', page)
+        self.assertIn(paper["support_bundle"], parser.links)
+        self.assertIn(paper["doi"], parser.links)
+        self.assertEqual(
+            set(re.findall(r'id="(36\.[PTB][0-9]+[ab]?)"', page)),
+            {"36.P1", "36.P1a", "36.P1b", "36.P2", "36.P3", "36.P4"}
+            | {f"36.T{i}" for i in range(1, 12)}
+            | {f"36.B{i}" for i in range(1, 7)},
+        )
+        for href in parser.links + [article["image"]]:
+            target = urlsplit(urljoin(url, href))
+            if target.netloc == "dfife.github.io":
+                file = ROOT / (target.path.lstrip("/") or "index.html")
+                self.assertTrue(file.exists(), href)
+                if target.fragment:
+                    self.assertIn(f'id="{target.fragment}"', file.read_text(), href)
+        for sitemap in ("sitemap.xml", "sitemap-main.xml", "sitemap-papers.xml"):
+            entries = ET.parse(ROOT / sitemap).findall(".//{*}loc")
+            self.assertEqual([entry.text for entry in entries].count(url), 1, sitemap)
 
     def test_crossings_are_byte_identical(self):
         raw = (ROOT / "data/crossings.json").read_bytes()
@@ -436,7 +474,7 @@ class SiteContractTests(unittest.TestCase):
 
     def test_accessibility_navigation_and_json_ld(self):
         html_files = sorted(ROOT.glob("*.html")) + sorted((ROOT / "papers").glob("*.html"))
-        self.assertEqual(len(html_files), 51)
+        self.assertEqual(len(html_files), 52)
         for path in html_files:
             parser = PageParser()
             parser.feed(path.read_text())
@@ -580,8 +618,8 @@ class SiteContractTests(unittest.TestCase):
         bridge = (ROOT / "bridge-map.html").read_text()
         ask_script = (ROOT / "assets/js/ask.js").read_text()
 
-        self.assertIn("This archive preserves all 35 Interior Observer Framework papers", papers)
-        self.assertIn("Direct links to all 35 papers", papers)
+        self.assertIn("This archive preserves all 36 Interior Observer Framework papers", papers)
+        self.assertIn("Direct links to all 36 papers", papers)
         self.assertNotIn("Static crawl path", papers)
         self.assertNotIn("schema.org article metadata", papers)
 

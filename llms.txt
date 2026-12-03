@@ -14,11 +14,14 @@ Live evidence question in Ask IO: https://dfife.github.io/ask.html#current-evide
 
 ### Reading the papers
 
-Start with Paper 1 for the beginning of the first or a later cycle. Read Paper 32 for the end of the observer’s readout, the bulk’s fall, and the proposed return through a bounce. Papers 2–31 develop the intervening history, and Papers 33–35 organize and apply parts of it. Later papers can revise earlier claims. Use the current published versions for the papers and the Evidence Monitor for current public numbers, scope, and evidence.
+Start with Paper 1 for the beginning of the first or a later cycle. Read Paper 32 for the end of the observer’s readout, the bulk’s fall, and the proposed return through a bounce. Papers 2–31 develop the intervening history, and Papers 33–35 organize and apply parts of it. Paper 36 presents a conditional torsion–Dirac-neutrino dark-energy model under four explicit postulates. Later papers can revise earlier claims. Use the current published versions for the papers and the Evidence Monitor for current public numbers, scope, and evidence.
 
 - Paper 1: https://dfife.github.io/papers/paper-01.html
 - Paper 32: https://dfife.github.io/papers/paper-32.html
-- Current published versions: https://dfife.github.io/papers.html
+- Paper 36 (v1.0): https://dfife.github.io/papers/paper-36.html
+- Paper 36 Zenodo DOI: https://doi.org/10.5281/zenodo.24765250
+- Paper 36 reproducibility bundle: https://github.com/dfife/io-framework-public/releases/tag/paper36-v1.0
+- Current published versions (36 papers): https://dfife.github.io/papers.html
 - Current public numbers and scope: https://dfife.github.io/evidence-monitor.html
 
 The three scientific branches are evaluated under the same evidentiary standards:
