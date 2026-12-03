@@ -304,6 +304,10 @@ class PreservationTests(unittest.TestCase):
         self.assertIn(paper["doi"], article["sameAs"])
         self.assertIn(f'content="{paper["zenodo"]}" name="citation_public_url"', page)
         self.assertIn(paper["support_bundle"], parser.links)
+        self.assertIn(paper["support_bundle_asset"], parser.links)
+        self.assertEqual(paper["support_bundle_sha256"], "00e7aeb85f8db5b9037e427f6062e243d644127be9d2cbba1cf50c89b0e07238")
+        self.assertIn(f'paper36-v1.0.tar.gz</a> SHA-256 · {paper["support_bundle_sha256"]}', page)
+        self.assertIn('SHA256SUMS.txt</a> SHA-256 · cf33508e47bd58103dc73300edcfe1ea9e8960ae4a8f85c0555a4fc2ac5109cb', page)
         self.assertIn(paper["doi"], parser.links)
         self.assertEqual(
             set(re.findall(r'id="(36\.[PTB][0-9]+[ab]?)"', page)),
