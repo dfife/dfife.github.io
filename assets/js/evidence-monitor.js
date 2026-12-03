@@ -12,7 +12,7 @@ const RECORD_COPY = {
     unresolved: "Completing the numerical full-ball evolution all the way through Cut 25 and the lower finite-loop bounce.",
     why: "Sets the exact geometric boundary condition that every Schwarzschild simulation must satisfy.",
     publicHref: "papers.html",
-    publicLabel: "Browse the 35-paper Schwarzschild lifecycle archive →"
+    publicLabel: "Browse the published Schwarzschild lifecycle archive →"
   },
   IO_MODEL176_UNIFORM_SHOCK_SLAB_CONTRACTION_2026_11_29: {
     question: "How far has the relativistic Schwarzschild full-ball contraction model (Model 176) been evolved with verified mass conservation?",
@@ -260,24 +260,13 @@ function plainCodeText(value) {
 
 function plainInventoryCandidate(row) {
   const replacements = {
-    "INV-04": "the approximate universe-scale mass/radius alignment",
     "INV-06": "Paper 24's horizon SU(2) nuclear rate-dressing mechanism",
     "INV-07": "the Kerr acoustic angular-scale submodel comparison",
-    "INV-09": "Pantheon+ supernova relative-distance shape & DESI galaxy-distance context",
     "INV-10": "the Hubble tension between local and early-universe expansion estimates",
-    "INV-11": "the structure-growth tension",
-    "INV-12": "Paper 24's primordial Lithium-7 Spite-plateau derivation",
-    "INV-13": "the cosmic-background lensing-amplitude anomaly",
-    "INV-16": "the largest-angle cosmic-background anomalies",
-    "INV-18": "the cosmological neutrino-mass tension",
     "INV-20": "cosmic-background photon Stokes polarization rotation",
     "INV-22": "the disputed EDGES 21-centimetre absorption result",
     "INV-23": "observed visible matter and additional gravitating effects",
     "INV-24": "attempts to transfer the geometric dark-matter construction",
-    "INV-25": "Einstein–dust construction results",
-    "INV-26": "2026 Kerr covariant finite-loop bounce, frame-dragging & quadrupole-hair theorems",
-    "INV-27": "the 14 novel General Relativity ↔ Quantum Mechanics connections",
-    "INV-28": "the 20-item current model-compatibility register"
   };
   return replacements[row.evidence_id] || row.candidate;
 }
@@ -287,29 +276,19 @@ function plainInventoryFinding(row) {
     "INV-01": "The bound-model premise supplies a compact global boundary. An unbound model would have to add or replace that structure.",
     "INV-02": "A boundary-sourced state comes with the bound-model premise. An unbound model would need an equivalent extra source assumption.",
     "INV-03": "The bound-model premise supplies horizon and inventory relations that an unbound cosmology does not gain merely by containing a local black hole.",
-    "INV-04": "Inside the Schwarzschild universe model, the approximate mass–radius alignment is consistent with a bound interpretation.",
     "INV-05": "The closed bound model supplies a history and clock package that an unbound model would need to add separately.",
     "INV-06": "Paper 24's channel-resolved horizon SU(2) rate-dressing mechanism connects Lithium-7 suppression to interior compactness and γ_BI with fewer added postulates than an unbound analogue.",
     "INV-07": "One tested rotating bound acoustic submodel misses the reference angular scale by about 4.4%, putting pressure on that added observation map without ruling out P1–P3.",
     "INV-08": "Published curvature studies disagree: Planck primary spectra prefer closed geometry, while Planck lensing plus galaxy-distance results and DESI DR2 are nearer flat or open geometry.",
-    "INV-09": "A tested bound relative-distance submodel fares worse than its flat unbounded control on Pantheon+ supernova shape data, testing that added distance map rather than core bound premises.",
     "INV-10": "No current model-specific expansion-rate comparison or independently completed observer clock distinguishes the three models.",
-    "INV-11": "Paper 31 derives an algebraic Weyl lensing slip Σ_IO = x⁻¹/² = 0.8023, while empirical S_8 comparison awaits a completed closed-slice Boltzmann transfer solver.",
-    "INV-12": "Paper 24 derives ⁷Li/H ≈ 1.75 × 10⁻¹⁰ (+0.55σ from halo stars) alongside D/H ≈ 2.51 × 10⁻⁵ and Y_p ≈ 0.248 on the Schwarzschild home tree; counted under conditional theoretical explanatory support.",
-    "INV-13": "Historical tension may exist, but the lab does not yet have the complete cosmic-background angular-spectrum prediction needed to assign it to a model.",
     "INV-14": "No model-specific galaxy-formation probability or complete path from theory to measurement exists yet.",
     "INV-15": "No model-specific cluster-formation and measurement calculation exists yet.",
-    "INV-18": "The heavy neutrinos used in the baryogenesis work are not the same quantity as the late-time sum of active-neutrino masses.",
     "INV-19": "A possible preferred direction is not evidence without a predicted source-count pattern and magnitude.",
     "INV-20": "November 2026 theorem proves curved-spacetime frame-dragging rotates quantum photon Stokes operators by e^{±2iΔψ} with a dipole + octupole selection rule, while parent spin a_* remains unmeasured.",
     "INV-21": "A local underdensity cannot distinguish the universe’s global boundedness without a complete regional structure and clock model.",
     "INV-22": "The same local microphysics can be used in all three models, and none currently predicts the reported absorption profile.",
     "INV-23": "Observed matter and additional gravitating effects must be accommodated by every model; their existence does not show that geometry created them.",
     "INV-24": "The checked attempts to transfer the geometric dark-matter construction produced no relative simplicity advantage between models.",
-    "INV-25": "Relativistic full-ball contractions (Model 176 past 101.8 Myr) establish viable interior evolution without providing an observational vote by themselves.",
-    "INV-26": "November 2026 theorems establish a ghost-free 4D rotating loop bounce, Sine-Integral Planck rotational ceiling, shared-clock rim, and loop quadrupole hair; parent spin magnitude a_* remains open.",
-    "INV-27": "Fourteen novel GR ↔ QM equations establish mathematical consistency across spins 0, 1/2, 1, and 2 without acting as an empirical vote.",
-    "INV-28": "This register records model-by-model applicability across 20 current reviewed results. Compatibility is never converted into an empirical vote."
   };
   if (replacements[row.evidence_id]) return replacements[row.evidence_id];
   return String(row.discriminating_rationale)
@@ -332,16 +311,8 @@ function plainInventoryLimitations(row) {
     "INV-06": "First-principles curved-spacetime QCD/electroweak derivation of the excited-state carrier remains open; counted under conditional theoretical explanatory support rather than as an independent empirical vote.",
     "INV-07": "This puts pressure only on the specific added acoustic observation map that was tested. It is not a numerical test of Schwarzschild, does not show that an Infinite model fits all data, and does not rule out P1–P3.",
     "INV-08": "Curvature sign does not determine topology, infinity, or a universe-scale horizon. The cosmic-background and galaxy-distance results share observations and model assumptions.",
-    "INV-09": "Applies strictly to the tested homogeneous relative-distance submodel map under same-BBN/DESI controls, not to inhomogeneous closed-ball transport or core bound premises.",
-    "INV-12": "Schwarzschild has the fuller documented Paper 24 Lithium derivation (see the dedicated Lithium page); missing Kerr transport is an open calculation, never evidence against Kerr.",
-    "INV-13": "A complete cosmic-background angular-spectrum prediction has not yet been tested, so this item receives no weight in the current assessment.",
-    "INV-16": "The largest-angle statistics depend strongly on how the question and sky realization are selected after looking at the data.",
-    "INV-18": "The heavy neutrinos used in the baryogenesis work are not the same quantity as the late-time sum of active-neutrino masses; a diagnostic negative mass is not a physical mass.",
     "INV-20": "Central observer frame-dragging cancels at first order in spin; turning the Stokes dipole/octupole selection rule into a number requires calibrating parent spin a_*.",
     "INV-24": "Missing implementations count for nothing. The non-visible gravitating residual remains an empirical input, and its physical identity is open.",
-    "INV-26": "Parent and cycloid spin magnitudes remain numerically open until global rotating cap-to-sky transfer is completed. Mathematical validity in Kerr is compatibility, not empirical selection.",
-    "INV-27": "A gap in one local connection never stops the continuing GR–QM check; novel mathematical bridges verify consistency rather than voting for a winner.",
-    "INV-28": "The remaining open branch cells are unfinished mathematical checks, not incompatibilities. Row counts do not measure scientific weight."
   };
   return replacements[row.evidence_id] || row.limitations;
 }
@@ -377,7 +348,7 @@ function renderRecord(record) {
       : `<span>No separate public proof page is linked from this summary. <a class="section-link" href="papers.html">Browse published papers →</a></span>`;
   return `<article class="monitor-record reader-record">
     <div class="reader-result-heading"><p class="reader-question">${escapeHtml(copy.question)}</p><h3>${escapeHtml(copy.finding)}</h3></div>
-    <div class="reader-status-row"><span class="plain-status">${escapeHtml(humanScientificStatus(record.current_label))}</span><span class="plain-status">Used in the current research program</span><span class="plain-status">${escapeHtml(humanDirection(evidence.direction, evidence.strength))}</span><span class="plain-status">${escapeHtml(humanSelector(evidence.selector_status))}</span></div>
+    <div class="reader-status-row"><span class="plain-status">${escapeHtml(humanScientificStatus(record.current_label))}</span><span class="plain-status">${record.consumer_surface === "ACTIVE_LOAD_BEARING" ? "Active result" : "Contextual comparison"}</span><span class="plain-status">${escapeHtml(humanDirection(evidence.direction, evidence.strength))}</span><span class="plain-status">${escapeHtml(humanSelector(evidence.selector_status))}</span></div>
     <div class="reader-result-grid"><section><h4>Assumptions</h4><p>${escapeHtml(copy.assumptions)}</p></section><section><h4>Still unresolved</h4><p>${escapeHtml(copy.unresolved)}</p></section><section><h4>Why it matters</h4><p>${escapeHtml(copy.why)}</p></section></div>
     <p class="public-evidence-path"><strong>Public evidence path:</strong> ${publicProof}</p>
     <details class="reader-branch-details"><summary>Compare this result across the three models</summary><div class="monitor-branch-grid">${branches}</div></details>
@@ -407,7 +378,7 @@ function renderAssessment(data) {
   const structural = assessment.structural_economy;
   const sensitivity = assessment.sensitivity_audit.map((row) => `<tr><th scope="row">${escapeHtml(plainCodeText(row.perturbation))}</th><td>${escapeHtml(plainCodeText(row.empirical_posture))}</td><td>${escapeHtml(plainCodeText(row.structural_posture))}</td><td>${escapeHtml(plainCodeText(row.interpretation))}</td></tr>`).join("");
   document.getElementById("monitor-assessment").innerHTML = `
-    <article class="monitor-assessment-lead"><p class="section-kicker">Current reviewed reading (synchronized November 29, 2026)</p><h2>Unequal profiles: slight explanatory support for bound models; two submodel tests challenge added observation maps</h2><p class="monitor-assessment-summary">One acoustic-scale submodel slightly weakens a tested rotating bound model, and a relative-distance submodel favors its flat control on supernova shape—both testing added observation maps rather than core bound premises P1–P3. Separately, conditional theoretical explanation gives the bounded family a slight lean.</p><p><strong>Plain confidence:</strong> modest and non-combinable. Neither side selects a winning universe model.</p></article>
+    <article class="monitor-assessment-lead"><h2>${escapeHtml(data.overall.display)}</h2><p class="monitor-assessment-summary">${escapeHtml(assessment.public_summary)}</p><p><a class="section-link" href="papers/paper-36.html">Read Paper 36 and its assumptions →</a></p></article>
     <div class="monitor-axis-grid"><section class="monitor-axis-card"><h3>What drives the empirical submodel pressure?</h3><p>${escapeHtml(plainCodeText(empirical.interpretation))}</p><p><strong>Important counterweights:</strong></p><ul>${empirical.countervailing_or_mixed_groups.map((item) => `<li>${escapeHtml(plainCodeText(item))}</li>`).join("")}</ul></section><section class="monitor-axis-card"><h3>Conditional theoretical explanatory support</h3><p>${escapeHtml(plainCodeText(structural.interpretation))}</p></section></div>
     <div class="monitor-table-wrap"><table class="monitor-sensitivity-table"><caption>Does the conclusion change when an evidence group is removed?</caption><thead><tr><th>Check</th><th>Empirical result</th><th>Theoretical / structural axis</th><th>Meaning</th></tr></thead><tbody>${sensitivity}</tbody></table></div>
     <details class="technical-details"><summary>Technical assessment details</summary><dl><dt>Exact empirical display</dt><dd><code>${escapeHtml(empirical.display)}</code></dd><dt>Exact driver</dt><dd><code>${escapeHtml(empirical.driver)}</code></dd><dt>Exact structural root</dt><dd><code>${escapeHtml(structural.driver)}</code></dd><dt>Assessment source SHA256</dt><dd><code>${escapeHtml(assessment.assessment_source_sha256)}</code></dd></dl></details>`;
@@ -435,7 +406,7 @@ function renderCompatibilityChecks(data) {
 
 function renderSummary(data) {
   document.getElementById("monitor-summary").innerHTML = `<article class="monitor-summary-card"><span>Current compatibility results</span><strong>${data.summary.current_consumer_facing_records}</strong></article><article class="monitor-summary-card"><span>Evidence candidates reviewed</span><strong>${data.summary.full_inventory_rows}</strong></article><article class="monitor-summary-card"><span>Open compatibility questions</span><strong>${data.summary.compatibility_debt_cells}</strong></article><article class="monitor-summary-card"><span>Universe selector</span><strong>None</strong></article>`;
-  document.getElementById("monitor-overall").innerHTML = `<span class="monitor-overall-label">Current answer</span><strong>No winner selected</strong><span>Conditional theoretical explanation gives the bounded black-hole-universe family a slight lean, while two tested acoustic and relative-distance submodels favor their unbounded controls without ruling out P1–P3.</span>`;
+  document.getElementById("monitor-overall").innerHTML = `<span class="monitor-overall-label">Current answer</span><strong>No winner selected</strong><span>${escapeHtml(data.directional_assessment.public_summary)}</span>`;
   const timestamps = data.authority_timestamps;
   const projection = data.projection_basis;
   const missing = timestamps.records_without_declared_updated_utc_ids.map((id) => `<li><code>${escapeHtml(id)}</code></li>`).join("");

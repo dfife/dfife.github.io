@@ -9,6 +9,8 @@ The scientific program is the `BOUND_OR_UNBOUND_EVIDENCE_PROGRAM` (Bound-or-Unbo
 
 Show that we live in a bound universe. Walk the lifecycle of the black-hole universe laid out in Papers 1 to 35, from birth through life to death and rebirth, on both bound branches (the Kerr branch being the same lifecycle with spin added), and prove every step at theorem grade. Keep the unbound universe as context and counterweight: understood properly and weighed on the same scale by the same method, so that the case stands up to the people who live in that picture.
 
+The adopted objective describes the Papers 1–35 lifecycle. The published archive and this evidence reassessment now extend through Paper 36.
+
 Latest reviewed assessment: https://dfife.github.io/#latest-reviewed-assessment
 Live evidence question in Ask IO: https://dfife.github.io/ask.html#current-evidence-question
 
@@ -55,15 +57,12 @@ Do not add Schwarzschild and Kerr as two independent votes for “bound.” Pres
 
 ## Published evidence snapshot
 
-Current empirical evidence is mixed, with a very slight unbound-facing tilt driven by an adverse Kerr acoustic-scale comparison. Separate structural-economy bookkeeping favors the bound premise stack at very low strength; it is not observational evidence and is not combined arithmetically with the empirical tilt.
+The December 2026 assessment retains slight conditional explanatory support for the bound family and two scoped empirical comparisons favoring their specified comparison models. The refreshed empirical aggregate assigns no direction. The overall branch ranking remains open.
 
-- The empirical driver is one dependency group: `PLANCK_CMB_GEOMETRY/Q423`. Its `100 theta_*` result applies numerically only to the exact conditional Kerr stack. It is not a Schwarzschild numerical test and not positive proof that Infinite fits.
-- Omitting the Q423 group changes the empirical posture to mixed/no lean. Omitting the entire P1 structural family does not change the empirical tilt.
-- The favorable CC040 structural rows and Q39 descend from `S0=P1_BOUND_COSMOLOGICAL_CHASSIS`. They are subgroups of one structural-economy family, not independent confirmations. Q39 is very-low-strength model-conditioned consistency, not an independent observed mass-versus-radius coincidence.
-- All three compatibility checks were completed, but all three cells remain `UNTESTED` because their scientific proof obligations remain open. `UNTESTED` remains debt, not incompatibility.
-- No selector exists in this assessment. No probability, p-value, sigma, or winner is claimed.
-
-The public Evidence Monitor has three separate layers: (1) Directional Assessment plus sensitivity; (2) Full Evidential Inventory with included, excluded, and pending rows plus dependency hierarchy; and (3) the 13-row Structural Compatibility Register. Project lifecycle is separate from scientific-result relevance.
+- `PLANCK_CMB_GEOMETRY/Q423` and `PANTHEON_PLUS_SN_RELATIVE_DISTANCE_SHAPE_2026_08_25` test specific added acoustic and distance maps.
+- Paper 36 provides closed-FLRW CLASS and NuFIT comparisons on reused datasets, with a Planck PR4 product-likelihood approximation and a NuFIT projection composite. The fixed-curvature and near-flat comparisons have different local score differences. Native finite-spin transfer and independent tests remain open.
+- Six structural display items, including Paper 36, share one conditional family, `S0=P1_BOUND_COSMOLOGICAL_CHASSIS`. These items carry zero observational votes. The two bound models never supply separate votes for their shared mechanism.
+- The public Evidence Monitor provides the directional assessment and sensitivity, the full candidate inventory, and the selected compatibility register.
 
 ## Current versus historical data
 

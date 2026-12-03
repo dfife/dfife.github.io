@@ -137,10 +137,10 @@ class EvidenceMonitorTests(unittest.TestCase):
         )
         self.assertEqual(
             self.data["overall"]["display"],
-            "Mixed profile — slight conditional explanatory support for bound models; separate empirical submodel challenges",
+            "No current empirical direction is assigned. Q423, Q373 and Paper 36 remain scoped comparisons.",
         )
-        self.assertEqual(self.data["overall"]["direction"], "unbound")
-        self.assertEqual(self.data["overall"]["strength"], "slight")
+        self.assertEqual(self.data["overall"]["direction"], "indeterminate")
+        self.assertEqual(self.data["overall"]["strength"], "none")
         self.assertEqual(self.data["overall"]["selector_status"], "nonselector")
         self.assertEqual(
             self.data["summary"]["evidential_direction_counts"],
@@ -150,11 +150,11 @@ class EvidenceMonitorTests(unittest.TestCase):
         self.assertIn("separate layers", self.data["semantics"]["layer_rule"])
         assessment = self.data["directional_assessment"]
         self.assertEqual(
-            assessment["empirical"]["driver"], "Kerr acoustic-scale & Pantheon+ relative-distance submodels"
+            assessment["empirical"]["driver"], "No eligible empirical directional driver"
         )
         self.assertEqual(
             assessment["structural_economy"]["driver"],
-            "Shared bound-universe horizon & bounce premise family",
+            "S0=P1_BOUND_COSMOLOGICAL_CHASSIS",
         )
         self.assertEqual(
             assessment["structural_economy"]["independent_parent_groups"], 1
@@ -169,14 +169,16 @@ class EvidenceMonitorTests(unittest.TestCase):
 
     def test_full_inventory_dependence_exclusions_and_sensitivity(self):
         inventory = self.data["full_evidential_inventory"]
-        self.assertEqual(len(inventory), 28)
+        self.assertEqual(len(inventory), 33)
         by_id = {row["evidence_id"]: row for row in inventory}
         self.assertEqual(
             by_id["INV-07"]["aggregate_treatment"],
-            "INCLUDED_EMPIRICAL_ONE_GROUP",
+            "EXCLUDED_MIXED_AND_NO_TOPOLOGY_MAP",
         )
-        self.assertEqual(by_id["INV-07"]["direction"], "unbound")
-        self.assertIn("Kerr stack only", by_id["INV-07"]["limitations"])
+        self.assertEqual(by_id["INV-07"]["direction"], "indeterminate")
+        self.assertEqual(by_id["INV-09"]["direction"], "indeterminate")
+        self.assertEqual(self.data["directional_assessment"]["empirical"]["supporting_groups"], [])
+        self.assertIn("specified Kerr stack", by_id["INV-07"]["limitations"])
         self.assertEqual(
             by_id["INV-04"]["aggregate_treatment"],
             "DISPLAYED_DEPENDENT_CHILD_NO_EMPIRICAL_VOTE",
@@ -190,7 +192,13 @@ class EvidenceMonitorTests(unittest.TestCase):
         )
         root = self.data["dependency_hierarchy"]["structural_parent"]
         self.assertEqual(root["dependency_group"], "S0=P1_BOUND_COSMOLOGICAL_CHASSIS")
-        self.assertEqual(len(root["subgroups"]), 5)
+        self.assertEqual(len(root["subgroups"]), 6)
+        self.assertIn("S0.6_PAPER36_TORSION_DIRAC_NEUTRINO", root["subgroups"])
+        self.assertEqual(by_id["INV-29"]["aggregate_treatment"], "INCLUDED_STRUCTURAL_SUBGROUP_ONLY")
+        self.assertEqual(by_id["INV-30"]["direction"], "neutral")
+        self.assertIn("primary–lensing cross-covariance", by_id["INV-30"]["discriminating_rationale"])
+        self.assertIn("NuFIT 5.3 oscillation projections", by_id["INV-30"]["discriminating_rationale"])
+        self.assertEqual(self.data["program"]["published_paper_count"], 36)
         sensitivity = self.data["directional_assessment"]["sensitivity_audit"]
         self.assertGreaterEqual(len(sensitivity), 4)
         self.assertTrue(any(
@@ -214,10 +222,10 @@ class EvidenceMonitorTests(unittest.TestCase):
         )
 
     def test_authority_hashes_are_present(self):
-        self.assertEqual(
-            self.data["authorities"]["program_registry"]["sha256"],
-            "17debe137c4d6f66fe8afe18b640299c5306cc22cf729e97270da270c5d81d76",
-        )
+        authority = self.data["authorities"]["initial_qualitative_assessment"]
+        self.assertEqual(authority["record_id"], "IO_THREE_BRANCH_FULL_EVIDENCE_REASSESSMENT_2026_12_02")
+        self.assertEqual(authority["sha256"], self.data["directional_assessment"]["assessment_source_sha256"])
+        self.assertEqual(self.data["overall"]["record_ids"], [authority["record_id"]])
         for authority in self.data["authorities"].values():
             self.assertRegex(authority["sha256"], r"^[0-9a-f]{64}$")
 
@@ -229,15 +237,14 @@ class EvidenceMonitorTests(unittest.TestCase):
         self.assertIn("No per-record timestamp", basis["coverage_semantics"])
 
         timestamps = self.data["authority_timestamps"]
-        self.assertEqual(
-            timestamps["program_registry_updated_at"], "2026-12-01T17:22:32Z"
-        )
-        self.assertEqual(
-            timestamps["latest_declared_per_record_updated_utc"],
-            "2026-11-29T23:30:00Z",
-        )
-        self.assertEqual(timestamps["records_with_declared_updated_utc"], 17)
-        self.assertEqual(timestamps["records_without_declared_updated_utc"], 3)
+        self.assertRegex(timestamps["program_registry_updated_at"], r"^2026-12-0[23]T")
+        declared = [
+            row["source_record_timestamps"]["updated_utc"]
+            for row in self.data["records"] if row["source_record_timestamps"]["updated_utc"]
+        ]
+        self.assertEqual(timestamps["latest_declared_per_record_updated_utc"], max(declared))
+        self.assertEqual(timestamps["records_with_declared_updated_utc"], len(declared))
+        self.assertEqual(timestamps["records_without_declared_updated_utc"], len(self.data["records"]) - len(declared))
         self.assertIn("not a projection-coverage cutoff", timestamps["per_record_updated_utc_scope"])
 
         later_missing_id = (
@@ -264,7 +271,7 @@ class EvidenceMonitorTests(unittest.TestCase):
         self.assertIn("records without a declared update time", ui)
         page = (ROOT / "evidence-monitor.html").read_text()
         self.assertIn(
-            'assets/js/evidence-monitor.js?v=p3-20261201', page
+            'assets/js/evidence-monitor.js?v=20261202', page
         )
 
 
@@ -379,9 +386,9 @@ class SiteContractTests(unittest.TestCase):
         self.assertIn("not a fourth model", page)
         self.assertIn("never counted as two independent votes", page)
         self.assertIn("There is no clear answer yet", page)
-        self.assertIn("fragile, very slight tilt away", page)
-        self.assertIn("If that single comparison is removed, the tilt disappears", page)
-        self.assertIn("it does not show that the Infinite model is correct", page)
+        self.assertIn("Two specific acoustic and supernova tests", page)
+        self.assertIn("Paper 36’s closed-universe models", page)
+        self.assertIn("overall ranking remains open", page)
         self.assertNotIn("PLANCK_CMB_GEOMETRY/Q423", page)
         self.assertNotIn("S0=P1_BOUND_COSMOLOGICAL_CHASSIS", page)
         self.assertLess(len(page.splitlines()), 260)
@@ -421,7 +428,7 @@ class SiteContractTests(unittest.TestCase):
             self.assertIn("UNTESTED", text)
             self.assertIn("compatibility", text.lower())
             self.assertIn("evidential", text.lower())
-            self.assertIn("very slight unbound-facing", text)
+            self.assertIn("December 2026 assessment", text)
             self.assertIn("PLANCK_CMB_GEOMETRY/Q423", text)
             self.assertIn("S0=P1_BOUND_COSMOLOGICAL_CHASSIS", text)
             self.assertIn("not a fourth", text.lower())
@@ -549,7 +556,7 @@ class SiteContractTests(unittest.TestCase):
         self.assertIn("Technical details", page)
         self.assertIn("reader-friendly summary of the lab’s detailed internal research records", page)
         self.assertIn("No separate public proof page is linked from this summary", script)
-        self.assertIn("slightly weakens a tested rotating bound model", script)
+        self.assertIn("escapeHtml(assessment.public_summary)", script)
         self.assertNotIn(".toLowerCase())} change the relative evidence", script)
         self.assertNotIn("family family", script)
         self.assertNotIn("has no transported the", script)
@@ -559,7 +566,7 @@ class SiteContractTests(unittest.TestCase):
             "assumptions:",
             "unresolved:",
             "why:",
-            "Plain confidence",
+            "No winner selected",
             "Public evidence path",
         ):
             self.assertIn(phrase, script)
@@ -573,7 +580,8 @@ class SiteContractTests(unittest.TestCase):
             "Useful comparison, not evidence for a particular branch",
             "Applicability to this branch remains unresolved",
             "Does not determine whether the universe is bound or unbound",
-            "Used in the current research program",
+            "Active result",
+            "Contextual comparison",
         ):
             self.assertIn(translation, script)
 

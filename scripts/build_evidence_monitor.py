@@ -3,7 +3,7 @@
 
 This exporter is deliberately conservative. It publishes the governed
 full-corpus qualitative assessment and inventory as a separate layer from the
-current ACTIVE_LOAD_BEARING Structural Compatibility Register. It never infers
+selected public Structural Compatibility Register. It never infers
 a lean from branch compatibility or counts Schwarzschild and Kerr twice.
 """
 
@@ -153,25 +153,36 @@ def build(db_path: Path, registry_path: Path) -> dict:
         debt_snapshot.get("check_record", {}), "compatibility-debt check"
     )
 
-    connection = sqlite3.connect(db_path)
+    # Preserve the previously published selection. The internal surface flag
+    # alone does not authorize a new record for publication.
+    published_ids = [
+        record["canonical_id"]
+        for record in json.loads(DEFAULT_OUTPUT.read_text(encoding="utf-8"))["records"]
+    ]
+    if not published_ids or len(set(published_ids)) != len(published_ids):
+        raise RuntimeError("invalid existing public compatibility selection")
+    placeholders = ", ".join("?" for _ in published_ids)
+    connection = sqlite3.connect(db_path.resolve().as_uri() + "?mode=ro", uri=True)
     connection.row_factory = sqlite3.Row
     objective = resolve_objective(connection, program["scientific_objective"])
     rows = connection.execute(
-        """
+        f"""
         SELECT canonical_id, current_label, source_artifact, detail_json
         FROM mcp_current_status_projection
-        WHERE live = 1
-          AND json_extract(detail_json, '$.consumer_surface') = 'ACTIVE_LOAD_BEARING'
-        ORDER BY canonical_id
-        """
+        WHERE live = 1 AND status_count = 1 AND NOT quarantined AND NOT adjudication_pending
+          AND COALESCE(superseded_by, '') = '' AND canonical_id IN ({placeholders})
+        """,
+        published_ids,
     ).fetchall()
     aggregate_rows = connection.execute(
         """
         SELECT canonical_id, source_artifact, detail_json
         FROM mcp_current_status_projection
         WHERE live = 1
-          AND canonical_id LIKE 'BOUND_OR_UNBOUND_EVIDENCE_AGGREGATE%'
-        """
+          AND status_count = 1 AND NOT quarantined AND NOT adjudication_pending
+          AND COALESCE(superseded_by, '') = '' AND canonical_id = ?
+        """,
+        (assessment["canonical_id"],),
     ).fetchall()
     connection.close()
 
@@ -179,6 +190,8 @@ def build(db_path: Path, registry_path: Path) -> dict:
         raise RuntimeError(f"expected one live governed aggregate, found {len(aggregate_rows)}")
     aggregate_row = aggregate_rows[0]
     aggregate_detail = json.loads(aggregate_row["detail_json"])
+    if aggregate_detail.get("consumer_surface") != "CONTEXT_DIAGNOSTIC_COMPARISON":
+        raise RuntimeError("registry-pinned aggregate has the wrong consumer surface")
     if Path(aggregate_row["source_artifact"]) != assessment_path:
         raise RuntimeError("indexed aggregate does not match the registry-pinned assessment")
     if aggregate_detail.get("source_sha256") != sha256(assessment_path):
@@ -187,7 +200,11 @@ def build(db_path: Path, registry_path: Path) -> dict:
     records = []
     declared_record_updates = []
     records_without_declared_update = []
-    for row in rows:
+    by_id = {row["canonical_id"]: row for row in rows}
+    if len(by_id) != len(rows) or set(by_id) != set(published_ids):
+        raise RuntimeError("existing public compatibility selection lost a unique live source")
+    for record_id in published_ids:
+        row = by_id[record_id]
         detail = json.loads(row["detail_json"])
         if not detail.get("doctrine_metadata_complete"):
             raise RuntimeError(f"incomplete doctrine metadata: {row['canonical_id']}")
@@ -195,6 +212,9 @@ def build(db_path: Path, registry_path: Path) -> dict:
         record = json.loads(source.read_text(encoding="utf-8"))
         if sha256(source) != detail["source_sha256"]:
             raise RuntimeError(f"current-source SHA mismatch: {row['canonical_id']}")
+        surface = record.get("consumer_surface")
+        if surface not in {"ACTIVE_LOAD_BEARING", "CONTEXT_DIAGNOSTIC_COMPARISON"} or surface != detail.get("consumer_surface"):
+            raise RuntimeError(f"unqualified public register source: {record_id}")
         branch_vector = record.get("per_branch_validity", {})
         missing = [branch for branch in BRANCHES if branch not in branch_vector]
         if missing:
@@ -221,7 +241,7 @@ def build(db_path: Path, registry_path: Path) -> dict:
                 "canonical_id": row["canonical_id"],
                 "title": friendly_title(record, row["canonical_id"]),
                 "current_label": row["current_label"],
-                "consumer_surface": "ACTIVE_LOAD_BEARING",
+                "consumer_surface": surface,
                 "source_sha256": detail["source_sha256"],
                 "source_record_timestamps": {
                     "created_utc": record.get("created_utc"),
@@ -255,8 +275,16 @@ def build(db_path: Path, registry_path: Path) -> dict:
         for record in records
         for branch in record["per_branch_validity"].values()
     )
-    if debt_cells != debt_snapshot.get("cells_remaining_untested"):
-        raise RuntimeError("projected compatibility debt differs from the program registry")
+    public_cells = {
+        f"{record['canonical_id']}::{branch}": value["value"]
+        for record in records for branch, value in record["per_branch_validity"].items()
+    }
+    named_untested = sum(
+        public_cells.get(check["cell_id"]) == "UNTESTED"
+        for check in check_record.get("checks", [])
+    )
+    if named_untested != debt_snapshot.get("cells_remaining_untested"):
+        raise RuntimeError("named compatibility check debts differ from the program registry")
     if len(check_record.get("checks") or []) != debt_snapshot.get("checks_completed"):
         raise RuntimeError("completed compatibility-check count differs from the registry")
     project_posture = [
@@ -274,7 +302,7 @@ def build(db_path: Path, registry_path: Path) -> dict:
     structural = directional.get("structural_economy") or {}
     overall = {
         "status": "governed_qualitative_assessment_available",
-        "display": "Very slight unbound-facing empirical tilt",
+        "display": empirical.get("display"),
         "reason": directional.get("public_summary"),
         "record_ids": [aggregate_row["canonical_id"]],
         "direction": empirical.get("direction"),
@@ -289,7 +317,7 @@ def build(db_path: Path, registry_path: Path) -> dict:
                 if name == "program_registry"
                 else json.loads(path.read_text(encoding="utf-8")).get("artifact_id", path.stem)
             ),
-            "sha256": sha256(path),
+                "sha256": sha256(registry_path if name == "program_registry" else path),
         }
         for name, path in AUTHORITY_PATHS.items()
     }
@@ -302,7 +330,12 @@ def build(db_path: Path, registry_path: Path) -> dict:
         "sha256": sha256(check_path),
     }
 
-    inventory = assessment.get("full_evidential_inventory") or []
+    inventory = []
+    for entry in assessment.get("full_evidential_inventory") or []:
+        row = dict(entry)
+        if "branch_scope" in row:
+            row["branch_compatibility"] = row.pop("branch_scope")
+        inventory.append(row)
     charter = json.loads(AUTHORITY_PATHS["method_charter"].read_text(encoding="utf-8"))
     p3 = charter["bound_branch_p1_p2_p3_policy"]["premise_definitions"]["P3"]
     if p3["value_kg"] is None and p3["display_value"] == "M_U > 0":
@@ -326,7 +359,7 @@ def build(db_path: Path, registry_path: Path) -> dict:
         "schema_version": "IO_PUBLIC_EVIDENCE_MONITOR_v3",
         "projection_basis": {
             "membership_source": "mcp_current_status_projection",
-            "membership_predicate": "live = 1 AND consumer_surface = ACTIVE_LOAD_BEARING",
+            "membership_predicate": "Previously published selection, with a unique live current binding and its actual consumer surface.",
             "record_verification": "Each projected member is read from its current source_artifact and must match its indexed source_sha256.",
             "coverage_semantics": "Current projection membership and exact source identity define this public surface. No per-record timestamp is used as a coverage cutoff.",
             "aggregate_source": "The full-corpus assessment is a separately governed CONTEXT_DIAGNOSTIC_COMPARISON record pinned by the program registry and verified against its live current-status projection row.",
@@ -346,6 +379,7 @@ def build(db_path: Path, registry_path: Path) -> dict:
             "program_id": program["program_id"],
             "name": program["program_name"],
             "objective": objective,
+            "published_paper_count": len(json.loads(DEFAULT_OUTPUT.with_name("papers.json").read_text(encoding="utf-8"))),
             "operational_governance_container": program["operational_governance_container"],
             "equal_scientific_branches": program["equal_scientific_branches"],
             "gr_qm_crosscheck": program["gr_qm_crosscheck"],
@@ -379,12 +413,25 @@ def build(db_path: Path, registry_path: Path) -> dict:
         "dependency_hierarchy": assessment.get("dependency_hierarchy"),
         "full_evidential_inventory": inventory,
         "historical_archive_disposition": assessment.get("historical_archive_disposition"),
-        "compatibility_checks": check_record.get("checks"),
+        "compatibility_checks": [
+            {
+                "cell_id": check["cell_id"],
+                "outcome": check["outcome"],
+                "proof_obligation": check["proof_obligation"],
+                "result": check["result"],
+                "resolution_route": check["resolution_route"],
+                "source_record": {
+                    "artifact_id": check["source_record"]["artifact_id"],
+                    "precheck_sha256": check["source_record"]["precheck_sha256"],
+                },
+            }
+            for check in check_record.get("checks", [])
+        ],
         "next_bounded_research_actions": assessment.get("next_bounded_research_actions"),
         "public_surface_layers": [
             "Directional Assessment plus sensitivity",
             "Full Evidential Inventory with included, excluded, and pending items plus dependency hierarchy",
-            "Structural Compatibility Register of current ACTIVE_LOAD_BEARING results",
+            "Selected public Structural Compatibility Register, with active and context records typed separately",
         ],
         "project_posture": project_posture,
         "authorities": authorities,
